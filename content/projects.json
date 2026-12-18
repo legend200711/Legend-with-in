@@ -1,12 +1,11 @@
 {
   "seo": {
     "title": "Projects",
-    "description": "AI, technology and website projects by Chris Legend of Shadows, including Shadow Reaper Desktop, ULAS, Monica AI and Legends Hangout."
+    "description": "Projects by Chris Legend of Shadows."
   },
   "opening": {
     "title": ["The creator's laboratory"],
     "text": "AI, technology and website projects.",
-    "hint": "Choose one to open its file.",
     "image": {
       "src": "assets/img/art/lab-hall.webp",
       "alt": "A hooded figure with a lantern walks down a hall of glowing blue gateways toward a ring of light"
@@ -20,6 +19,7 @@
     {
       "id": "shadow-reaper-desktop",
       "title": "Shadow Reaper Desktop",
+      "hidden": true,
       "status": "",
       "description": "",
       "purpose": "",
@@ -37,6 +37,7 @@
     {
       "id": "ulas",
       "title": "Universal Legendary AI System (ULAS)",
+      "hidden": true,
       "status": "",
       "description": "",
       "purpose": "",
@@ -54,6 +55,7 @@
     {
       "id": "legendary-12",
       "title": "Legendary 12",
+      "hidden": true,
       "status": "",
       "description": "",
       "purpose": "",
@@ -71,6 +73,7 @@
     {
       "id": "fallen",
       "title": "FALLEN",
+      "hidden": true,
       "status": "",
       "description": "",
       "purpose": "",
@@ -88,6 +91,7 @@
     {
       "id": "monica-ai",
       "title": "Monica AI",
+      "hidden": true,
       "status": "",
       "description": "",
       "purpose": "",
@@ -102,6 +106,7 @@
     {
       "id": "chaos-ai",
       "title": "Chaos AI",
+      "hidden": true,
       "status": "",
       "description": "",
       "purpose": "",
@@ -119,6 +124,7 @@
     {
       "id": "shadow-nexus-social",
       "title": "Shadow Nexus Social",
+      "hidden": true,
       "status": "",
       "description": "",
       "purpose": "",
@@ -133,6 +139,7 @@
     {
       "id": "legends-hangout",
       "title": "Legends Hangout",
+      "hidden": true,
       "status": "",
       "description": "",
       "purpose": "",
@@ -147,6 +154,7 @@
     {
       "id": "the-legend-within",
       "title": "The Legend Within",
+      "hidden": true,
       "kind": "Website",
       "draft": true,
       "status": "",

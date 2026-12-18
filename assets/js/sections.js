@@ -603,7 +603,7 @@
     };
     /* a page is open when at least one section with content of its own appears on it */
     c.open = function (id) {
-      var p = c.page(id), f = p && c.files[p.content]; if (!p || p.id === "home" || c.preview || !f) return true;
+      var p = c.page(id), f = p && c.files[p.content]; if (!p || p.id === "home" || p.always || c.preview || !f) return true;      /* "always": true keeps a page in the menu while it is empty */
       if (id in open) return open[id];
       open[id] = true; return (open[id] = list(f.sections).some(function (s) { return s && !s.supporting && T[s.type] && T[s.type].counts !== false && c.shows(p.content, s); }));
     };
