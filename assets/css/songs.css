@@ -1,0 +1,29 @@
+/* SONGS: the sky itself is the page, and it answers the mood you choose */
+.sky{position:relative;isolation:isolate;overflow:hidden;min-height:max(100svh,980px);padding:calc(var(--bar) + 4svh) var(--gut) clamp(330px,46vw,480px)}
+.scene{position:absolute;inset:0;z-index:-1;--horizon:.15;--fig:clamp(220px,30vw,320px);overflow:hidden}
+.scene canvas{position:absolute;inset:0;width:100%;height:100%}
+.scene.no-gl{background:linear-gradient(#01030a,#0b1c50 85%,#02050f 85%,#000)}
+.scene::after{content:"";position:absolute;inset:auto 0 0;height:14%;background:linear-gradient(transparent,var(--black))}
+.scene-figure{position:absolute;right:clamp(8%,16vw,24%);bottom:calc(var(--horizon)*100% - 5px);height:var(--fig);aspect-ratio:.62}
+.scene-figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%}
+.scene-figure .mirror{top:100%;transform:scaleY(-1);transform-origin:50% 0;translate:0 100%;opacity:.45;filter:blur(3px);-webkit-mask:linear-gradient(transparent 30%,#000);mask:linear-gradient(transparent 30%,#000)}
+.sky{text-shadow:0 1px 18px rgba(1,2,7,.9),0 0 4px rgba(1,2,7,.6)}
+.sky h1{font-size:clamp(3.2rem,10.5vw,9.6rem);max-width:8ch}
+.sky>.lede{margin-top:18px}
+.mood-list{display:flex;flex-wrap:wrap;gap:2px 26px;margin:var(--s4) 0 var(--s3)}
+.mood-list button{background:none;border:0;padding:8px 0;min-height:48px;cursor:pointer;font:300 clamp(1.9rem,5vw,3.6rem)/1 var(--read);letter-spacing:-.025em;color:#9db3e6;transition:color .25s}
+.mood-list button:hover{color:#fff}
+.mood-list button[aria-selected=true]{color:#fff;box-shadow:inset 0 -3px var(--green)}
+.song-now{max-width:620px;min-height:190px}
+.song-now h2{font:italic 400 var(--t-xl)/1.18 var(--read);margin-bottom:18px;letter-spacing:-.01em}
+@media(min-width:1140px){
+  .sky{display:grid;grid-template-columns:7fr 6fr;align-content:start;gap:0 6%}
+  .sky h1,.sky>.lede{grid-column:1}
+  .sky [data-view]{grid-column:1/-1;display:grid;grid-template-columns:5fr 7fr;gap:6%}
+  .mood-list{flex-direction:column;align-items:flex-start}
+  .song-now{margin-top:var(--s4)}
+}
+.records{padding:var(--s5) var(--gut) 0;display:grid;gap:var(--s4) 6%}
+.records figure{overflow:hidden;aspect-ratio:13/10}.records figure img{width:100%;height:100%;object-fit:cover}
+.records h2{margin-bottom:24px}
+@media(min-width:700px){.records{grid-template-columns:6fr 5fr;align-items:center}.records figure{margin-left:calc(var(--gut)*-1)}}

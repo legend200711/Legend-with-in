@@ -1,0 +1,63 @@
+/* MENTAL HEALTH, the light through the shadows: quiet serif, lots of room,
+   and a page that slowly gets lighter as you read down it. */
+body{--page:#dfe8fb}
+main{font-family:var(--read);font-size:1.22rem;line-height:1.6;background:linear-gradient(#010207,#040b20 24%,#0a1c48 66%,#1d4386)}
+h2,h3{font-family:var(--read);font-weight:300;letter-spacing:-.025em;line-height:1.02}
+.shore{position:relative;min-height:100svh;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;text-align:center;align-items:center;padding:calc(var(--bar) + 7svh) var(--gut) clamp(22px,4svh,44px)}
+.shore>figure{position:absolute;inset:0;z-index:-2;view-transition-name:page-hero}
+.shore>figure img{width:100%;height:100%;object-fit:cover;object-position:50% 74%}
+.shore::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(1,2,7,.5),transparent 45%,transparent 66%,rgba(1,2,7,.82))}
+.shore h1{font:300 clamp(3.5rem,12.6vw,12rem)/.88 var(--read);letter-spacing:-.045em}
+.shore .lede{margin:22px auto 0;font-style:italic}
+.now-help{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 28px;font-family:var(--sans);font-size:1.0625rem}
+.now-help p{margin:0}
+
+.hope{padding:var(--s6) var(--gut) var(--s5)}
+.hope>p:not(.draft){font:300 clamp(2rem,5.9vw,5.6rem)/1.06 var(--read);letter-spacing:-.025em;max-width:13em;margin:0 0 .95em;text-wrap:balance}
+.hope>p:nth-child(even){margin-left:auto;text-align:right}
+.hope>p:nth-child(3){margin-left:12%}
+
+.part{padding:var(--s5) var(--gut);display:grid;gap:22px 7%}
+.part h2{font-size:clamp(2rem,4.8vw,4.2rem)}
+.part .points li::before{background:var(--green);height:2px}
+@media(min-width:700px){.part{grid-template-columns:5fr 7fr}.part.alt{grid-template-columns:7fr 5fr}.part.alt h2{order:2}}
+
+.post-table{position:relative;isolation:isolate;margin:var(--s5) 0;padding:clamp(60px,10vw,150px) var(--gut);min-height:min(88vw,900px);display:flex;align-items:flex-end;overflow:hidden}
+.post-table>figure{position:absolute;inset:0;z-index:-2}.post-table>figure img{width:100%;height:100%;object-fit:cover}
+.post-table::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(1,2,7,.2),rgba(1,2,7,.88) 82%),linear-gradient(transparent 60%,rgba(1,2,7,.75))}
+.post-table>div{margin-left:auto;width:min(100%,560px)}
+.post-table h2{font:500 clamp(2.8rem,7.4vw,6.4rem)/.84 var(--legend);letter-spacing:0}
+.post-table ul{list-style:none;margin-top:26px}
+.post-table li a{display:block;padding:15px 0;border-top:1px solid rgba(220,232,255,.35);text-decoration:none;font-style:italic;font-size:1.35rem;line-height:1.25}
+.post-table li a:hover{color:var(--green)}
+
+.weather{padding:var(--s5) var(--gut)}
+.weather h2{font-size:clamp(2rem,4.8vw,4.2rem);margin-bottom:22px}
+.weather div{font:300 clamp(2.5rem,8.6vw,8.2rem)/1 var(--read);letter-spacing:-.035em}
+.weather a{text-decoration:none;margin-right:.28em;display:inline-block;color:#b9ccf6;transition:color .25s}
+.weather a:hover,.weather a:focus-visible{color:#fff}
+
+.reading{padding:var(--s5) var(--gut)}
+.reading h2{font-size:clamp(2rem,4.8vw,4.2rem);margin-bottom:var(--s4)}
+.reading [data-view]{display:grid;gap:var(--s4)}
+.topic{text-decoration:none;display:block}
+.topic figure{aspect-ratio:8/5;overflow:hidden}.topic img{width:100%;height:100%;object-fit:cover}
+.topic h3{font-size:clamp(1.6rem,3vw,2.5rem);margin:18px 0 10px}
+.topic:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
+@media(min-width:700px){.reading [data-view]{grid-template-columns:7fr 5fr}.topic:nth-child(even){margin-top:22%}}
+
+/* dawn */
+.daylight{color:var(--ink);padding:clamp(300px,52vw,640px) var(--gut) var(--s6);--mist:#42557f;background:linear-gradient(#1d4386,#4f7fcb clamp(110px,19vw,250px),#b4cbf3 clamp(210px,37vw,460px),#dfe8fb clamp(290px,50vw,620px))}
+.daylight :focus-visible{outline-color:var(--ink)}
+.daylight a{text-decoration-color:var(--electric)}
+.daylight h2{font-size:clamp(2.4rem,7vw,6.6rem);max-width:11ch}
+.daylight>p{margin-top:22px}
+.lines{margin-top:var(--s4)}
+.lines>div{display:grid;gap:4px 5%;padding:22px 0;border-top:1px solid rgba(8,16,40,.35)}
+.lines strong{font:400 clamp(1.5rem,3.1vw,2.6rem)/1.1 var(--read);letter-spacing:-.02em}
+.lines span{font:400 1.0625rem/1.55 var(--sans);max-width:56ch}
+@media(min-width:700px){.lines>div{grid-template-columns:5fr 6fr;align-items:baseline}}
+.daylight .part{padding-inline:0;color:var(--ink)}.daylight .part h2{font-size:clamp(2rem,4.8vw,4.2rem)}
+.daylight .part .points li::before{background:var(--electric)}
+.daylight .todo b,.daylight .draft{color:#0a5c30}.daylight .todo,.daylight .draft{border-color:#0a8f48}
+.next{margin-top:0}

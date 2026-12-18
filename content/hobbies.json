@@ -32,77 +32,99 @@
       "text": "",
       "prompt": "The games you play, and who with.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/hobby-controller.webp",
+      "artAlt": ""
     },
     {
       "title": "Livestreaming",
       "text": "",
       "prompt": "What you stream and where people can watch.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/hobby-microphone.webp",
+      "artAlt": ""
     },
     {
       "title": "Music",
       "text": "",
       "prompt": "What you listen to when you are not making it.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/hobby-turntable.webp",
+      "artAlt": ""
     },
     {
       "title": "AI experimentation",
       "text": "",
       "prompt": "What you have been trying lately.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/hobby-network.webp",
+      "artAlt": ""
     },
     {
       "title": "Computer technology",
       "text": "",
       "prompt": "The hardware or setups you enjoy.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/hobby-keyboard.webp",
+      "artAlt": ""
     },
     {
       "title": "Programming",
       "text": "",
       "prompt": "What you like building for its own sake.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/hobby-code.webp",
+      "artAlt": ""
     },
     {
       "title": "Website development",
       "text": "",
       "prompt": "Sites you have made or want to make.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/story-facade.webp",
+      "artAlt": ""
     },
     {
       "title": "Photography",
       "text": "",
       "prompt": "What you like to photograph.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/hobby-camera.webp",
+      "artAlt": ""
     },
     {
       "title": "Creative projects",
       "text": "",
       "prompt": "Side projects that do not fit anywhere else.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/hobby-headphones.webp",
+      "artAlt": ""
     },
     {
       "title": "Learning new things",
       "text": "",
       "prompt": "What you are teaching yourself.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/hobby-books.webp",
+      "artAlt": ""
     },
     {
       "title": "Friends and community",
       "text": "",
       "prompt": "How you like to spend time together.",
       "image": "",
-      "imageAlt": ""
+      "imageAlt": "",
+      "art": "assets/img/art/community-table.webp",
+      "artAlt": ""
     }
   ]
 }

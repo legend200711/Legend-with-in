@@ -22,7 +22,9 @@
       ],
       "image": "",
       "imageAlt": "",
-      "draft": true
+      "draft": true,
+      "art": "assets/img/art/story-open-door.webp",
+      "artAlt": "A hooded figure with a lantern stands beside an open door full of light"
     },
     {
       "slug": "how-to-be-there-for-someone",
@@ -36,7 +38,9 @@
       ],
       "image": "",
       "imageAlt": "",
-      "draft": true
+      "draft": true,
+      "art": "assets/img/art/story-two-chairs.webp",
+      "artAlt": "Two chairs face each other with a lantern between them"
     },
     {
       "slug": "peer-support-and-professional-care",
@@ -50,7 +54,9 @@
       ],
       "image": "",
       "imageAlt": "",
-      "draft": true
+      "draft": true,
+      "art": "assets/img/art/story-two-lights.webp",
+      "artAlt": "Two people stand together near a tall street lamp, one of them holding a lantern"
     },
     {
       "slug": "a-website-with-nothing-behind-it",
@@ -64,7 +70,9 @@
       ],
       "image": "",
       "imageAlt": "",
-      "draft": true
+      "draft": true,
+      "art": "assets/img/art/story-facade.webp",
+      "artAlt": "The front of a house with lit windows, propped up from behind with nothing else there"
     }
   ]
 }

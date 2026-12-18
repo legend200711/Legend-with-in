@@ -1,0 +1,40 @@
+/* ONE PROJECT: a case study. Four arrangements, chosen by the project's place in the list. */
+body{background:#02050f}
+h1,h2{font-family:var(--tech);font-stretch:122%;letter-spacing:-.025em}
+.case header{position:relative;isolation:isolate;min-height:88svh;display:flex;align-items:flex-end;padding:calc(var(--bar) + 30px) var(--gut) var(--s4);overflow:hidden}
+.case header figure{position:absolute;inset:0;z-index:-1}
+.case header figure img{width:100%;height:100%;object-fit:cover;view-transition-name:page-hero}
+.case header figcaption{position:absolute;right:var(--gut);top:calc(var(--bar) + 10px);font-size:.9rem;color:var(--mist)}
+.case header::after{content:"";position:absolute;inset:auto 0 0;height:45%;z-index:-1;background:linear-gradient(transparent,#02050f)}
+.case h1{font-weight:900;font-size:clamp(2.4rem,9.4vw,9.6rem);line-height:.88;overflow-wrap:break-word;max-width:11ch}
+.case-body{display:grid;gap:var(--s4) 8%;padding:var(--s4) var(--gut) 0}
+.case h2{font-weight:750;font-size:1.25rem;line-height:1.2;margin-bottom:14px}
+.case-stage .btn{margin-top:28px}
+.case-facts section+section{margin-top:var(--s4)}
+.case-facts section p{font:400 var(--t-l)/1.5 var(--read)}
+.case-facts .todo{margin-top:var(--s3)}
+.case-shots{display:grid;gap:4px;margin-top:var(--s5);grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.case-shots a:first-child{grid-column:1/-1}.case-shots img{width:100%}
+@media(min-width:700px){
+  .case-body{grid-template-columns:5fr 7fr}
+  .case[data-v="1"] header{align-items:center;min-height:92svh}
+  .case[data-v="1"] header figure{inset:0 0 0 34%}
+  .case[data-v="1"] header::after{inset:0 auto 0 0;height:auto;width:60%;background:linear-gradient(90deg,#02050f 52%,transparent)}
+  .case[data-v="1"] .case-body{grid-template-columns:7fr 5fr}.case[data-v="1"] .case-stage{order:2}
+  .case[data-v="2"] header{display:grid;grid-template-columns:7fr 5fr;gap:6%;align-items:end;min-height:0}
+  .case[data-v="2"] header figure{position:relative;margin-left:calc(var(--gut)*-1);aspect-ratio:1;order:0}
+  .case[data-v="2"] header figcaption{position:static;margin:10px 0 0 var(--gut)}
+  .case[data-v="2"] header::after{display:none}
+  .case[data-v="2"] h1{font-size:clamp(2.2rem,6.4vw,6.8rem);margin-left:-22%;padding-bottom:12%}
+  .case[data-v="3"] header{align-items:flex-start;min-height:100svh}
+  .case[data-v="3"] header figure img{object-position:50% 100%}
+  .case[data-v="3"] .case-body{display:block;max-width:980px;margin-left:auto}
+  .case[data-v="3"] .case-stage{margin-bottom:var(--s4)}
+}
+.next-project{position:relative;display:flex;align-items:center;min-height:54svh;margin-top:var(--s6);padding:var(--s4) var(--gut);overflow:hidden;isolation:isolate;text-decoration:none}
+.next-project img{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;opacity:.75;transition:opacity .4s,transform 1s}
+.next-project:hover img{opacity:1;transform:scale(1.03)}
+.next-project span{font:850 clamp(2rem,7.4vw,7.2rem)/.92 var(--tech);font-stretch:122%;letter-spacing:-.025em;max-width:12ch}
+.next-project small{display:block;font:600 1.0625rem/1.4 var(--sans);letter-spacing:0;margin-bottom:12px}
+.case-back{padding:var(--s3) var(--gut) 0}
+.missing{min-height:80svh;padding:calc(var(--bar) + 12svh) var(--gut) 0}.missing h1{font-weight:850;font-size:clamp(2.2rem,7vw,6rem);line-height:.95;margin-bottom:22px}
