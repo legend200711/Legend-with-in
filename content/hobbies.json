@@ -1,130 +1,105 @@
 {
-  "currentlyInto": [
-    {
-      "label": "Playing",
-      "value": "",
-      "prompt": "A game you are into right now."
+  "seo": {
+    "title": "Hobbies",
+    "description": "What Chris Legend of Shadows does outside of work: gaming, livestreaming, music, AI experiments, photography and time with friends."
+  },
+  "opening": {
+    "title": ["Beyond", "the shadows"],
+    "text": "Games, streams, code for fun, and the people who make it better.",
+    "image": {
+      "src": "assets/img/art/hobby-controller.webp",
+      "alt": "A game controller with glowing blue and green controls"
     },
-    {
-      "label": "Listening to",
-      "value": "",
-      "prompt": "An artist, album or song on repeat."
-    },
-    {
-      "label": "Building",
-      "value": "",
-      "prompt": "The project on your desk this week."
-    },
-    {
-      "label": "Learning",
-      "value": "",
-      "prompt": "A skill or tool you are picking up."
-    },
-    {
-      "label": "Watching",
-      "value": "",
-      "prompt": "A show, film or channel."
-    }
+    "second": { "src": "assets/img/art/hobby-microphone.webp", "alt": "" }
+  },
+  "sections": [
+    { "id": "now", "type": "facts", "layout": "strip", "title": "Currently into", "from": "currently" },
+    { "id": "hobbies", "type": "showcase", "layout": "magazine", "from": "hobbies" }
+  ],
+  "currently": [
+    { "label": "Playing", "value": "", "prompt": "A game you are into right now." },
+    { "label": "Listening to", "value": "", "prompt": "An artist, album or song on repeat." },
+    { "label": "Building", "value": "", "prompt": "The project on your desk this week." },
+    { "label": "Learning", "value": "", "prompt": "A skill or tool you are picking up." },
+    { "label": "Watching", "value": "", "prompt": "A show, film or channel." }
   ],
   "hobbies": [
     {
       "title": "Gaming",
       "text": "",
       "prompt": "The games you play, and who with.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/hobby-controller.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-controller.webp", "alt": "" }
     },
     {
       "title": "Livestreaming",
       "text": "",
       "prompt": "What you stream and where people can watch.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/hobby-microphone.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-microphone.webp", "alt": "" }
     },
     {
       "title": "Music",
       "text": "",
       "prompt": "What you listen to when you are not making it.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/hobby-turntable.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-turntable.webp", "alt": "" }
     },
     {
       "title": "AI experimentation",
       "text": "",
       "prompt": "What you have been trying lately.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/hobby-network.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-network.webp", "alt": "" }
     },
     {
       "title": "Computer technology",
       "text": "",
       "prompt": "The hardware or setups you enjoy.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/hobby-keyboard.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-keyboard.webp", "alt": "" }
     },
     {
       "title": "Programming",
       "text": "",
       "prompt": "What you like building for its own sake.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/hobby-code.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-code.webp", "alt": "" }
     },
     {
       "title": "Website development",
       "text": "",
       "prompt": "Sites you have made or want to make.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/story-facade.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/story-facade.webp", "alt": "" }
     },
     {
       "title": "Photography",
       "text": "",
       "prompt": "What you like to photograph.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/hobby-camera.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-camera.webp", "alt": "" }
     },
     {
       "title": "Creative projects",
       "text": "",
       "prompt": "Side projects that do not fit anywhere else.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/hobby-headphones.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-headphones.webp", "alt": "" }
     },
     {
       "title": "Learning new things",
       "text": "",
       "prompt": "What you are teaching yourself.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/hobby-books.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-books.webp", "alt": "" }
     },
     {
       "title": "Friends and community",
       "text": "",
       "prompt": "How you like to spend time together.",
-      "image": "",
-      "imageAlt": "",
-      "art": "assets/img/art/community-table.webp",
-      "artAlt": ""
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/community-table.webp", "alt": "" }
     }
   ]
 }

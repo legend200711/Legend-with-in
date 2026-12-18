@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <title>Contact | The Legend Within</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Contact Chris Legend of Shadows about business, creative collaborations and projects by email or social media.">
+<meta name="description" content="Contact Chris Legend of Shadows about business, creative collaborations and projects.">
 <meta name="theme-color" content="#010207">
 <meta property="og:site_name" content="The Legend Within">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Contact | The Legend Within">
-<meta property="og:description" content="Contact Chris Legend of Shadows about business, creative collaborations and projects by email or social media.">
+<meta property="og:description" content="Contact Chris Legend of Shadows about business, creative collaborations and projects.">
 <meta property="og:url" content="https://legend200711.github.io/Legend-with-in/contact.html">
 <meta property="og:image" content="https://legend200711.github.io/Legend-with-in/assets/img/share.jpg">
 <meta property="og:image:alt" content="A hooded figure with a green lantern stands in dark water while lightning strikes behind">
@@ -18,13 +18,15 @@
 <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="assets/fonts/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=7">
-<link rel="stylesheet" href="assets/css/contact.css?v=7">
+<link rel="stylesheet" href="assets/css/site.css?v=60b64486">
+<link rel="stylesheet" href="assets/css/sections.css?v=0523489f">
+<link rel="stylesheet" href="assets/css/pages/contact.css?v=a7f0318a">
 <script>document.documentElement.classList.add("js")</script>
-<script src="assets/js/storm.js?v=7" defer></script>
-<script src="assets/js/app.js?v=7" defer></script>
+<script src="assets/js/storm.js?v=44eac7ed" defer></script>
+<script src="assets/js/sections.js?v=a7c989b2" defer></script>
+<script src="assets/js/app.js?v=8fb8ac49" defer></script>
 </head>
-<body>
+<body data-page="contact" data-files="home.json about.json mental-health.json letters.json songs.json projects.json hobbies.json services.json blog/index.json memories.json achievements.json community.json contact.json">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-in">
@@ -32,17 +34,14 @@
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <ul>
-        <li><a href="index.html"><span>Home</span><img src="assets/img/art/home-storm-dark-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="about.html"><span>About</span><img src="assets/img/art/about-doorway-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="mental-health.html"><span>Mental health</span><img src="assets/img/art/light-dock-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="projects.html"><span>Projects</span><img src="assets/img/art/lab-hall-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="hobbies.html"><span>Hobbies</span><img src="assets/img/art/hobby-controller-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="offer.html"><span>What I offer</span><img src="assets/img/art/hobby-microphone-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="blog.html"><span>Blog</span><img src="assets/img/art/story-open-door-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="gallery.html"><span>Memories</span><img src="assets/img/art/memories-darkroom-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="accomplishments.html"><span>Achievements</span><img src="assets/img/art/legacy-stairs-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="community.html"><span>Community</span><img src="assets/img/art/community-table-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="contact.html" aria-current="page"><span>Contact</span><img src="assets/img/art/contact-booth-800.webp" alt="" loading="lazy"></a></li>
+        <!-- menu -->
+        <li><a href="index.html"><span>Home</span><img src="assets/img/art/home-storm-dark-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="about.html"><span>About</span><img src="assets/img/art/about-doorway-800.webp" width="800" height="1091" alt="" loading="lazy" decoding="async" style="object-position:50% 66%"></a></li>
+        <li><a href="mental-health.html"><span>Mental health</span><img src="assets/img/art/light-dock-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="projects.html"><span>Projects</span><img src="assets/img/art/lab-hall-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="hobbies.html"><span>Hobbies</span><img src="assets/img/art/hobby-controller-800.webp" width="800" height="514" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="contact.html" aria-current="page"><span>Contact</span><img src="assets/img/art/contact-booth-800.webp" width="800" height="1067" alt="" loading="lazy" decoding="async" style="object-position:50% 46%"></a></li>
+        <!-- /menu -->
       </ul>
     </nav>
   </div>
@@ -50,40 +49,28 @@
 
 <main id="main" tabindex="-1">
 <div class="call">
-  <figure class="booth"><img src="assets/img/art/contact-booth.webp" srcset="assets/img/art/contact-booth-800.webp 800w, assets/img/art/contact-booth.webp 1020w" sizes="(min-width:900px) 46vw, 100vw" alt="A lit phone box stands in the rain at night while a hooded figure with a lantern walks up to it" fetchpriority="high" decoding="async"></figure>
+  <figure class="booth" data-picture="image" data-sizes="(min-width:900px) 46vw, 100vw"><img src="assets/img/art/contact-booth.webp" srcset="assets/img/art/contact-booth-800.webp 800w, assets/img/art/contact-booth.webp 1020w" sizes="(min-width:900px) 46vw, 100vw" width="1020" height="1360" alt="A lit phone box stands in the rain at night while a hooded figure with a lantern walks up to it" fetchpriority="high" decoding="async"></figure>
   <div class="reach">
-    <h1>Connect with Chris</h1>
-    <p class="lede">Ordinary email and social links. No forms, and nothing about you is collected here.</p>
-    <div data-view="contact"></div>
+    <h1 data-text="title">Connect with Chris</h1>
+    <p class="lede" data-text="text">Write to me by ordinary email. There are no forms here, and nothing about you is collected.</p>
+    <div data-slot="write"></div>
   </div>
 </div>
-<section class="urgent">
-  <h2>Need support today?</h2>
-  <div><p class="lede">I may not see a message in time. If you are in crisis in the US, call or text <a href="tel:988">988</a> now. Trained counselors answer day and night.</p><p style="margin-top:14px"><a class="link" href="mental-health.html#support">See all support lines</a></p></div>
-</section>
-<section class="elsewhere">
-  <h2>Find me elsewhere</h2>
-  <div data-view="social"></div>
-</section>
+<!-- Everything below the opening comes from content/contact.json. Add, change or remove sections there. -->
 </main>
 
 <footer class="foot">
   <div class="foot-in">
     <nav aria-label="Footer">
       <ul class="foot-links">
+        <!-- footer -->
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="mental-health.html">Mental health</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="hobbies.html">Hobbies</a></li>
-        <li><a href="offer.html">What I offer</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="gallery.html">Memories</a></li>
-        <li><a href="accomplishments.html">Achievements</a></li>
-        <li><a href="community.html">Community</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="letters.html">Letters</a></li>
-        <li><a href="songs.html">Songs</a></li>
+        <!-- /footer -->
       </ul>
     </nav>
     <div class="foot-help">

@@ -1,0 +1,147 @@
+{
+  "name": "The Legend Within",
+  "owner": "Chris Legend of Shadows",
+  "address": "https://legend200711.github.io/Legend-with-in/",
+  "email": "Nthntjrn@gmail.com",
+  "social": [
+    { "platform": "TikTok", "group": "social", "url": "", "handle": "" },
+    { "platform": "YouTube", "group": "social", "url": "", "handle": "" },
+    { "platform": "Streaming channel", "group": "social", "url": "", "handle": "" },
+    { "platform": "Spotify", "group": "music", "url": "", "handle": "" },
+    { "platform": "YouTube Music", "group": "music", "url": "", "handle": "" },
+    { "platform": "Apple Music", "group": "music", "url": "", "handle": "" },
+    { "platform": "Community project", "group": "community", "url": "", "handle": "" }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "file": "index.html",
+      "content": "home.json",
+      "menu": "Home",
+      "headline": "The Legend Within",
+      "note": "The entrance",
+      "image": "assets/img/art/home-storm-dark.webp",
+      "next": false
+    },
+    {
+      "id": "about",
+      "file": "about.html",
+      "content": "about.json",
+      "menu": "About",
+      "headline": "The human behind the legend",
+      "note": "My story",
+      "image": "assets/img/art/about-doorway.webp",
+      "focus": "50% 66%"
+    },
+    {
+      "id": "mental-health",
+      "file": "mental-health.html",
+      "content": "mental-health.json",
+      "menu": "Mental health",
+      "headline": "You are not alone",
+      "note": "Support and honest talk",
+      "image": "assets/img/art/light-dock.webp"
+    },
+    {
+      "id": "letters",
+      "file": "letters.html",
+      "content": "letters.json",
+      "menu": "Letters",
+      "headline": "Letters from the Shadows",
+      "note": "For hard nights",
+      "image": "assets/img/art/letters-desk.webp",
+      "place": "footer",
+      "under": "mental-health",
+      "next": "songs"
+    },
+    {
+      "id": "songs",
+      "file": "songs.html",
+      "content": "songs.json",
+      "menu": "Songs",
+      "headline": "A Song for the Moment",
+      "note": "Music",
+      "image": "assets/img/art/home-storm-lit.webp",
+      "place": "footer",
+      "under": "mental-health",
+      "next": "letters"
+    },
+    {
+      "id": "projects",
+      "file": "projects.html",
+      "content": "projects.json",
+      "menu": "Projects",
+      "headline": "The creator's laboratory",
+      "note": "AI and technology projects",
+      "image": "assets/img/art/lab-hall.webp",
+      "voice": "tech"
+    },
+    {
+      "id": "hobbies",
+      "file": "hobbies.html",
+      "content": "hobbies.json",
+      "menu": "Hobbies",
+      "headline": "Beyond the shadows",
+      "note": "Hobbies",
+      "image": "assets/img/art/hobby-controller.webp"
+    },
+    {
+      "id": "services",
+      "file": "offer.html",
+      "content": "services.json",
+      "menu": "What I offer",
+      "headline": "Let's create something",
+      "note": "What I offer",
+      "image": "assets/img/art/hobby-microphone.webp",
+      "voice": "tech",
+      "focus": "50% 25%"
+    },
+    {
+      "id": "blog",
+      "file": "blog.html",
+      "content": "blog/index.json",
+      "menu": "Blog",
+      "headline": "Stories from the Shadows",
+      "note": "Articles",
+      "image": "assets/img/art/story-open-door.webp"
+    },
+    {
+      "id": "memories",
+      "file": "gallery.html",
+      "content": "memories.json",
+      "menu": "Memories",
+      "headline": "The visual vault",
+      "note": "Photographs and memories",
+      "image": "assets/img/art/memories-darkroom.webp"
+    },
+    {
+      "id": "achievements",
+      "file": "accomplishments.html",
+      "content": "achievements.json",
+      "menu": "Achievements",
+      "headline": "The legacy",
+      "note": "Milestones and goals",
+      "image": "assets/img/art/legacy-stairs.webp"
+    },
+    {
+      "id": "community",
+      "file": "community.html",
+      "content": "community.json",
+      "menu": "Community",
+      "headline": "The people along the way",
+      "note": "Community and social",
+      "image": "assets/img/art/community-table.webp"
+    },
+    {
+      "id": "contact",
+      "file": "contact.html",
+      "content": "contact.json",
+      "menu": "Contact",
+      "headline": "Say hello",
+      "note": "Contact",
+      "image": "assets/img/art/contact-booth.webp",
+      "focus": "50% 46%",
+      "next": false
+    }
+  ]
+}

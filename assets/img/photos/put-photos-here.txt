@@ -1,1 +1,1 @@
-Your own photographs go here. Then list them in content/gallery.json. See README.md.
+Your own photographs go here. Then list them in content/memories.json. See content/GUIDE.md.

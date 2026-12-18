@@ -1,90 +1,71 @@
 {
-  "accomplishments": [
+  "seo": {
+    "title": "Achievements",
+    "description": "Milestones reached by Chris Legend of Shadows and the goals ahead in music, advocacy, technology and personal growth."
+  },
+  "opening": {
+    "title": ["The", "legacy"],
+    "text": "How far, and where next.",
+    "image": {
+      "src": "assets/img/art/legacy-stairs.webp",
+      "alt": "A hooded figure with a lantern climbs a long stair toward bright clouds"
+    }
+  },
+  "sections": [
+    { "id": "numbers", "type": "stats", "layout": "figures", "title": "In numbers", "from": "numbers" },
     {
-      "title": "Music releases",
-      "when": "",
-      "body": [],
-      "prompt": "A release: title, date and where to hear it."
+      "id": "accomplishments",
+      "type": "timeline",
+      "layout": "spine",
+      "title": "What I have done",
+      "from": "accomplishments"
     },
     {
-      "title": "Creative milestones",
+      "id": "goals",
+      "type": "timeline",
+      "layout": "stairs",
+      "title": "Where I am climbing",
+      "intro": "My future goals, one step at a time.",
+      "from": "goals"
+    }
+  ],
+  "numbers": [],
+  "accomplishments": [
+    { "when": "", "title": "Music releases", "text": [], "prompt": "A release: title, date and where to hear it." },
+    {
       "when": "",
-      "body": [],
+      "title": "Creative milestones",
+      "text": [],
       "prompt": "Something you made that you are proud of."
     },
     {
-      "title": "Spotify milestones",
       "when": "",
-      "body": [],
+      "title": "Spotify milestones",
+      "text": [],
       "prompt": "A number you can show, with the date you reached it."
     },
     {
-      "title": "AI projects",
       "when": "",
-      "body": [],
+      "title": "AI projects",
+      "text": [],
       "prompt": "An AI project that reached a real stage, and which one."
     },
-    {
-      "title": "Technology projects",
-      "when": "",
-      "body": [],
-      "prompt": "Something you built that works."
-    },
-    {
-      "title": "Website launches",
-      "when": "",
-      "body": [],
-      "prompt": "A site you put online, with its address."
-    },
-    {
-      "title": "Personal victories",
-      "when": "",
-      "body": [],
-      "prompt": "Something hard you got through."
-    },
-    {
-      "title": "Community milestones",
-      "when": "",
-      "body": [],
-      "prompt": "A moment your community shared."
-    }
+    { "when": "", "title": "Technology projects", "text": [], "prompt": "Something you built that works." },
+    { "when": "", "title": "Website launches", "text": [], "prompt": "A site you put online, with its address." },
+    { "when": "", "title": "Personal victories", "text": [], "prompt": "Something hard you got through." },
+    { "when": "", "title": "Community milestones", "text": [], "prompt": "A moment your community shared." }
   ],
   "goals": [
     {
-      "title": "Music ambitions",
       "when": "",
-      "body": [],
+      "title": "Music ambitions",
+      "text": [],
       "prompt": "What you want to write, record or release next."
     },
-    {
-      "title": "Mental health advocacy",
-      "when": "",
-      "body": [],
-      "prompt": "Who you want to reach, and how."
-    },
-    {
-      "title": "Creative development",
-      "when": "",
-      "body": [],
-      "prompt": "A skill or form you want to grow into."
-    },
-    {
-      "title": "Technology projects",
-      "when": "",
-      "body": [],
-      "prompt": "What you want to finish or launch."
-    },
-    {
-      "title": "Helping others",
-      "when": "",
-      "body": [],
-      "prompt": "What helping looks like in the next year."
-    },
-    {
-      "title": "Personal growth",
-      "when": "",
-      "body": [],
-      "prompt": "What you are working on in yourself."
-    }
+    { "when": "", "title": "Mental health advocacy", "text": [], "prompt": "Who you want to reach, and how." },
+    { "when": "", "title": "Creative development", "text": [], "prompt": "A skill or form you want to grow into." },
+    { "when": "", "title": "Technology projects", "text": [], "prompt": "What you want to finish or launch." },
+    { "when": "", "title": "Helping others", "text": [], "prompt": "What helping looks like in the next year." },
+    { "when": "", "title": "Personal growth", "text": [], "prompt": "What you are working on in yourself." }
   ]
 }

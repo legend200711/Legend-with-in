@@ -18,13 +18,15 @@
 <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="assets/fonts/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=7">
-<link rel="stylesheet" href="assets/css/offer.css?v=7">
+<link rel="stylesheet" href="assets/css/site.css?v=60b64486">
+<link rel="stylesheet" href="assets/css/sections.css?v=0523489f">
+<link rel="stylesheet" href="assets/css/pages/services.css?v=6aa91208">
 <script>document.documentElement.classList.add("js")</script>
-<script src="assets/js/storm.js?v=7" defer></script>
-<script src="assets/js/app.js?v=7" defer></script>
+<script src="assets/js/storm.js?v=44eac7ed" defer></script>
+<script src="assets/js/sections.js?v=a7c989b2" defer></script>
+<script src="assets/js/app.js?v=8fb8ac49" defer></script>
 </head>
-<body>
+<body data-page="services" data-files="home.json about.json mental-health.json letters.json songs.json projects.json hobbies.json services.json blog/index.json memories.json achievements.json community.json contact.json" class="voice-tech">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-in">
@@ -32,17 +34,14 @@
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <ul>
-        <li><a href="index.html"><span>Home</span><img src="assets/img/art/home-storm-dark-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="about.html"><span>About</span><img src="assets/img/art/about-doorway-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="mental-health.html"><span>Mental health</span><img src="assets/img/art/light-dock-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="projects.html"><span>Projects</span><img src="assets/img/art/lab-hall-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="hobbies.html"><span>Hobbies</span><img src="assets/img/art/hobby-controller-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="offer.html" aria-current="page"><span>What I offer</span><img src="assets/img/art/hobby-microphone-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="blog.html"><span>Blog</span><img src="assets/img/art/story-open-door-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="gallery.html"><span>Memories</span><img src="assets/img/art/memories-darkroom-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="accomplishments.html"><span>Achievements</span><img src="assets/img/art/legacy-stairs-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="community.html"><span>Community</span><img src="assets/img/art/community-table-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="contact.html"><span>Contact</span><img src="assets/img/art/contact-booth-800.webp" alt="" loading="lazy"></a></li>
+        <!-- menu -->
+        <li><a href="index.html"><span>Home</span><img src="assets/img/art/home-storm-dark-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="about.html"><span>About</span><img src="assets/img/art/about-doorway-800.webp" width="800" height="1091" alt="" loading="lazy" decoding="async" style="object-position:50% 66%"></a></li>
+        <li><a href="mental-health.html"><span>Mental health</span><img src="assets/img/art/light-dock-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="projects.html"><span>Projects</span><img src="assets/img/art/lab-hall-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="hobbies.html"><span>Hobbies</span><img src="assets/img/art/hobby-controller-800.webp" width="800" height="514" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="contact.html"><span>Contact</span><img src="assets/img/art/contact-booth-800.webp" width="800" height="1067" alt="" loading="lazy" decoding="async" style="object-position:50% 46%"></a></li>
+        <!-- /menu -->
       </ul>
     </nav>
   </div>
@@ -50,50 +49,27 @@
 
 <main id="main" tabindex="-1">
 <section class="pitch">
-  <h1><span>Let's</span> <span>create</span> <span>something</span></h1>
+  <h1 data-text="title" data-fit><span>Let&#39;s</span> <span>create</span> <span>something</span></h1>
   <div class="pitch-foot">
-    <p>Skills, ideas and time for the right project.</p>
-    <a class="btn" href="contact.html">Let's create something together</a>
+    <p data-text="text">Skills, ideas and time for the right project.</p>
+    <div data-links="links"><p class="actions"><a class="btn" href="contact.html">Let&#39;s create something together</a></p></div>
   </div>
 </section>
-<section class="services">
-  <h2>Ways we can work together</h2>
-  <div data-view="offers"></div>
-</section>
-<section class="work">
-  <h2>Things I am building</h2>
-  <div data-view="offer-work"></div>
-  <p style="margin-top:26px"><a class="link" href="projects.html">Visit the laboratory</a></p>
-</section>
-<section class="start">
-  <h2>Start with a sentence or two</h2>
-  <p class="lede">Not sure where your idea fits? Describe it in your own words. That is enough to begin.</p>
-  <a class="btn" href="contact.html">Let's create something together</a>
-</section>
+<!-- Everything below the opening comes from content/services.json. Add, change or remove sections there. -->
 </main>
-
-<a class="next" data-morph href="blog.html">
-  <img src="assets/img/art/story-open-door.webp" srcset="assets/img/art/story-open-door-800.webp 800w, assets/img/art/story-open-door.webp 1360w" sizes="100vw" alt="" loading="lazy" decoding="async">
-  <span><small>Next: the blog</small>Stories from the Shadows</span>
-</a>
 
 <footer class="foot">
   <div class="foot-in">
     <nav aria-label="Footer">
       <ul class="foot-links">
+        <!-- footer -->
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="mental-health.html">Mental health</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="hobbies.html">Hobbies</a></li>
-        <li><a href="offer.html">What I offer</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="gallery.html">Memories</a></li>
-        <li><a href="accomplishments.html">Achievements</a></li>
-        <li><a href="community.html">Community</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="letters.html">Letters</a></li>
-        <li><a href="songs.html">Songs</a></li>
+        <!-- /footer -->
       </ul>
     </nav>
     <div class="foot-help">

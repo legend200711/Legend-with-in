@@ -1,1 +1,1 @@
-Project screenshots and featured images go here. Then add them in content/projects.json. See README.md.
+Project screenshots and pictures go here. Then add them in content/projects.json. See content/GUIDE.md.

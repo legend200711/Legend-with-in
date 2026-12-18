@@ -1,0 +1,27 @@
+{
+  "seo": {
+    "title": "Memories",
+    "description": "Photographs and memories from Chris Legend of Shadows: music, studio, gaming, technology, family and special moments."
+  },
+  "opening": {
+    "title": ["The visual vault"],
+    "text": "Photographs and memories from along the way.",
+    "image": {
+      "src": "assets/img/art/memories-darkroom.webp",
+      "alt": "Photographic prints hang on wires in a blue darkroom under a single bulb"
+    }
+  },
+  "sections": [{"id": "photographs", "type": "gallery", "layout": "wall", "from": "photos"}],
+  "categories": [
+    "Personal Life",
+    "Family and Friends",
+    "Music",
+    "Studio",
+    "Gaming",
+    "Technology",
+    "Special Moments",
+    "Accomplishments",
+    "Creative Projects"
+  ],
+  "photos": []
+}

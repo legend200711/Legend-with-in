@@ -1,14 +1,61 @@
 {
-  "featured": [
-    { "title": "", "note": "", "audio": "", "links": [{ "label": "Spotify", "url": "" }, { "label": "YouTube", "url": "" }] }
+  "seo": {
+    "title": "A Song for the Moment",
+    "description": "Music from Chris Legend of Shadows for pain, depression, anxiety, healing, hope, strength and never giving up."
+  },
+  "opening": { "title": ["A Song for the Moment"] },
+  "sections": [
+    {
+      "id": "moods",
+      "type": "moods",
+      "layout": "sky",
+      "intro": "Choose how it feels. The weather changes with you.",
+      "from": "moods",
+      "prompt": "A song of yours for each feeling: the title, why it fits, and a Spotify or YouTube link, or an mp3 in assets/audio."
+    },
+    {
+      "id": "featured",
+      "type": "music",
+      "layout": "records",
+      "title": "Featured music",
+      "image": { "src": "assets/img/art/hobby-turntable.webp", "alt": "A record spinning on a turntable in blue light" },
+      "from": "featured",
+      "links": [{"label": "Where to listen", "url": "community.html#listen"}],
+      "prompt": "Your featured songs: title, a line about each, and where to listen."
+    }
   ],
-  "themes": [
-    { "id": "pain", "name": "Pain", "storm": 1, "line": "For when it hurts and you want someone to know it.", "songs": [{ "title": "", "note": "", "audio": "", "links": [{ "label": "Spotify", "url": "" }] }] },
-    { "id": "depression", "name": "Depression", "storm": 0.85, "line": "For the heavy days, when getting up is the whole achievement.", "songs": [] },
+  "moods": [
+    {
+      "id": "pain",
+      "name": "Pain",
+      "storm": 1,
+      "line": "For when it hurts and you want someone to know it.",
+      "songs": []
+    },
+    {
+      "id": "depression",
+      "name": "Depression",
+      "storm": 0.85,
+      "line": "For the heavy days, when getting up is the whole achievement.",
+      "songs": []
+    },
     { "id": "anxiety", "name": "Anxiety", "storm": 0.7, "line": "For a mind that will not slow down.", "songs": [] },
-    { "id": "healing", "name": "Healing", "storm": 0.4, "line": "For getting better, at whatever speed it happens.", "songs": [] },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "storm": 0.4,
+      "line": "For getting better, at whatever speed it happens.",
+      "songs": []
+    },
     { "id": "hope", "name": "Hope", "storm": 0.05, "line": "For the first light after a long night.", "songs": [] },
     { "id": "strength", "name": "Strength", "storm": 0.3, "line": "For standing back up.", "songs": [] },
-    { "id": "never-giving-up", "name": "Never giving up", "storm": 0.15, "line": "For the one who is still here.", "songs": [] }
-  ]
+    {
+      "id": "never-giving-up",
+      "name": "Never giving up",
+      "storm": 0.15,
+      "line": "For the one who is still here.",
+      "songs": []
+    }
+  ],
+  "featured": []
 }

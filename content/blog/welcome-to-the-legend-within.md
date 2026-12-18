@@ -4,9 +4,9 @@ The Legend Within is the home of Chris Legend of Shadows: the music, the technol
 
 ## What you will find here
 
-- **The story.** [About me](about.html) is a biography in chapters. Some are still being written.
+- **The story.** [About me](about.html) is my biography, told in chapters.
 - **The work.** [Projects](projects.html) shows what is being built and is honest about what is not finished.
-- **The support.** [You are not alone](mental-health.html) has letters of encouragement, songs for hard moments, and real crisis lines.
+- **The support.** [You are not alone](mental-health.html) has letters of encouragement and real crisis lines.
 - **The writing.** This blog will cover life, music, technology, gaming, and lessons learned along the way.
 
 ## What it will not do

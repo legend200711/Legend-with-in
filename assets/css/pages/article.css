@@ -10,18 +10,11 @@ main :focus-visible{outline-color:var(--electric)}.pager :focus-visible{outline-
 .essay-head>div{background:var(--paper);position:relative;margin:-110px 0 0;padding:clamp(26px,4vw,56px) var(--gut) 0;max-width:1180px;width:92%}
 .essay-head h1{font-size:clamp(3rem,9.4vw,8.6rem);line-height:.82;margin:10px 0 24px}
 .stand{font:italic 400 var(--t-xl)/1.2 var(--read);letter-spacing:-.01em;max-width:30ch;margin-bottom:22px}
-.essay-head .draft{border-color:#0a8f48;margin-top:18px}
+.essay-head .draft{margin-top:18px}
 .essay{padding:var(--s4) var(--gut) 0;display:grid;gap:30px}
-.prose{font:400 1.32rem/1.66 var(--read);max-width:35em}
-.prose>*+*{margin-top:1.1em}.prose p{margin-bottom:0;max-width:none}
+.prose{font-size:1.32rem}
 .prose.cap>p:first-child::first-letter{font:500 5.1em/.7 var(--legend);float:left;padding:.07em .09em 0 0;color:var(--electric)}
-.prose h2{font-size:clamp(2.1rem,4vw,3.3rem);line-height:.92;margin-top:1.4em}.prose h3{font-size:1.7rem;margin-top:1.4em}
-.prose h2+*,.prose h3+*{margin-top:.6em}
-.prose blockquote{margin:1.6em 0;font:300 clamp(1.7rem,3.8vw,2.9rem)/1.16 var(--read);letter-spacing:-.02em;color:#12348f}
-.prose ul,.prose ol{padding-left:1.2em}.prose li+li{margin-top:.5em}.prose li::marker{color:var(--electric)}
-.prose hr{border:0;border-top:1px solid var(--hair);width:30%;margin:2em 0}
-.prose code{background:#d5e0f7;padding:.08em .3em;font-size:.86em}
-.prose img{width:100%}
+.prose blockquote{color:#12348f}.prose code,.prose pre{background:#d5e0f7}
 .share{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:baseline;font-family:var(--sans)}
 .share h2{font:650 1rem/1.4 var(--sans);letter-spacing:0}
 .share button,.share a{background:none;border:0;padding:10px 0;min-height:44px;cursor:pointer;text-decoration:underline;text-decoration-color:var(--electric);text-underline-offset:.2em}
@@ -36,9 +29,6 @@ main :focus-visible{outline-color:var(--electric)}.pager :focus-visible{outline-
 @media(min-width:700px){.pager{grid-auto-flow:column;grid-auto-columns:1fr}}
 .related{padding:var(--s5) var(--gut)}
 .related>h2{font-size:clamp(2.3rem,5vw,4.4rem);margin-bottom:18px}
-.related ul{list-style:none;margin-bottom:20px}
-.related li a{display:grid;gap:6px 5%;padding:24px 0;border-top:1px solid var(--hair);text-decoration:none}
-.related h3{font-size:clamp(1.7rem,3vw,2.6rem)}.related li p{font:400 1.14rem/1.5 var(--read);margin:0}
-.related li a:hover h3{color:var(--electric)}
-@media(min-width:700px){.related li a{grid-template-columns:6fr 5fr;align-items:baseline}}
+.related ul{margin-bottom:20px}
+.related .headlines a:hover h3{color:var(--electric)}
 .missing{min-height:90svh;padding:calc(var(--bar) + 12svh) var(--gut) 0;background:var(--black);color:var(--ice)}.missing h1{font-size:var(--t-2xl);margin-bottom:20px}

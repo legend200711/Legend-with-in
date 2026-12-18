@@ -1,0 +1,14 @@
+/* CONTACT: one lit phone box in the rain, and a plain way to write */
+.call{display:grid}
+.booth{position:relative;height:74svh;overflow:hidden;view-transition-name:page-hero}
+.booth img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.booth::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(transparent,var(--black))}
+.reach{padding:0 var(--gut);position:relative;margin-top:-12svh}
+.reach h1{font-size:clamp(3.8rem,14.4vw,11rem);line-height:.8;margin-bottom:22px}
+@media(min-width:900px){
+  .call{grid-template-columns:5fr 6fr}
+  .booth{position:sticky;top:0;height:100svh}
+  .booth::after{inset:0 0 0 auto;height:auto;width:30%;background:linear-gradient(90deg,transparent,var(--black))}
+  .reach{margin:0;padding:calc(var(--bar) + 10svh) var(--gut) var(--s5) 0}
+  .reach h1{margin-left:-1.05em;position:relative;z-index:1}
+}

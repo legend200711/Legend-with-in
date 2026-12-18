@@ -1,0 +1,9 @@
+/* PROJECTS, the creator's laboratory: engineered type and a hall of light */
+body{--page:#02050f;background:#02050f}
+.hall{position:relative;min-height:100svh;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:0 var(--gut) var(--s4)}
+.hall>figure{position:absolute;inset:0;z-index:-2;view-transition-name:page-hero}.hall>figure img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hall::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 46%,rgba(2,5,15,.8) 76%,#02050f)}
+@media(min-aspect-ratio:5/4){.hall>figure img{transform:scale(1.46) translateX(15.4%);transform-origin:50% 58%}}
+.hall h1{font-size:clamp(2.2rem,9.3vw,9.4rem);font-weight:900;font-stretch:125%}
+.hall-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;margin-top:24px;padding-top:16px;border-top:1px solid rgba(130,165,255,.5)}
+.hall-foot p{margin:0}
