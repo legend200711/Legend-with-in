@@ -1,28 +1,144 @@
 {
+  "values": [
+    "Mental health awareness",
+    "Helping other people",
+    "Music and technology",
+    "Making my own things"
+  ],
   "chapters": [
-    { "id": "who-i-am", "title": "Who I am", "draft": true,
-      "body": ["I'm Chris Legend of Shadows. I make music, build technology projects, and speak openly about mental health.", "This is the place where all of that meets: the work, the story, and the person behind the name."],
-      "prompt": "Anything else you want people to know first. How would you introduce yourself to someone you just met?", "photos": [{ "src": "", "alt": "", "caption": "" }] },
-    { "id": "background", "title": "My background", "body": [], "prompt": "Where you come from and what shaped you early on. Share only what you are comfortable making public.", "photos": [] },
-    { "id": "life-journey", "title": "My life journey", "body": [], "prompt": "The road from there to here, in your own words. The turning points can also go on the timeline.", "photos": [] },
-    { "id": "family", "title": "My family and important relationships", "body": [], "prompt": "The people who matter most. Ask them before you use their names or photographs.", "photos": [] },
-    { "id": "challenges", "title": "My personal challenges", "body": [], "prompt": "What you have been through and what it taught you. You decide how much to share.", "photos": [] },
-    { "id": "music", "title": "How music became part of my life", "body": [], "prompt": "The first song, the first instrument or recording, the moment music became yours.", "photos": [] },
-    { "id": "creative-journey", "title": "My creative journey", "body": [], "prompt": "How you went from listening and imagining to making things.", "photos": [] },
-    { "id": "direction", "title": "Finding my direction", "body": [], "prompt": "When you knew what you wanted to do, or how you are still working it out.", "photos": [] },
-    { "id": "what-matters", "title": "What matters to me", "draft": true,
-      "body": ["Mental health awareness. Helping other people. Music and technology, and what happens when one person keeps learning both."],
-      "prompt": "Put these in your own words, and add what is missing.", "photos": [] },
-    { "id": "today", "title": "Where I am today", "body": [], "prompt": "What your life and work look like right now.", "photos": [] },
-    { "id": "future", "title": "My future", "body": [], "prompt": "Where you are heading, and why.", "photos": [] }
+    {
+      "id": "who-i-am",
+      "title": "Who I am",
+      "draft": true,
+      "body": [
+        "I'm Chris Legend of Shadows. I make music, build technology projects, and speak openly about mental health.",
+        "This is the place where all of that meets: the work, the story, and the person behind the name."
+      ],
+      "prompt": "Anything else you want people to know first. How would you introduce yourself to someone you just met?",
+      "photos": [
+        {
+          "src": "",
+          "alt": "",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "background",
+      "title": "My background",
+      "body": [],
+      "prompt": "Where you come from and what shaped you early on. Share only what you are comfortable making public.",
+      "photos": []
+    },
+    {
+      "id": "life-journey",
+      "title": "My life journey",
+      "body": [],
+      "prompt": "The road from there to here, in your own words. The turning points can also go on the timeline.",
+      "photos": []
+    },
+    {
+      "id": "family",
+      "title": "My family and important relationships",
+      "body": [],
+      "prompt": "The people who matter most. Ask them before you use their names or photographs.",
+      "photos": []
+    },
+    {
+      "id": "challenges",
+      "title": "My personal challenges",
+      "body": [],
+      "prompt": "What you have been through and what it taught you. You decide how much to share.",
+      "photos": []
+    },
+    {
+      "id": "music",
+      "title": "How music became part of my life",
+      "body": [],
+      "prompt": "The first song, the first instrument or recording, the moment music became yours.",
+      "photos": []
+    },
+    {
+      "id": "creative-journey",
+      "title": "My creative journey",
+      "body": [],
+      "prompt": "How you went from listening and imagining to making things.",
+      "photos": []
+    },
+    {
+      "id": "direction",
+      "title": "Finding my direction",
+      "body": [],
+      "prompt": "When you knew what you wanted to do, or how you are still working it out.",
+      "photos": []
+    },
+    {
+      "id": "what-matters",
+      "title": "What matters to me",
+      "draft": true,
+      "body": [
+        "Mental health awareness. Helping other people. Music and technology, and what happens when one person keeps learning both."
+      ],
+      "prompt": "Put these in your own words, and add what is missing.",
+      "photos": []
+    },
+    {
+      "id": "today",
+      "title": "Where I am today",
+      "body": [],
+      "prompt": "What your life and work look like right now.",
+      "photos": []
+    },
+    {
+      "id": "future",
+      "title": "My future",
+      "body": [],
+      "prompt": "Where you are heading, and why.",
+      "photos": []
+    }
   ],
   "timeline": [
-    { "title": "Beginnings", "when": "", "body": [], "prompt": "Where the story starts: a year or an age, and what was happening." },
-    { "title": "Music arrives", "when": "", "body": [], "prompt": "When music became part of your life." },
-    { "title": "A hard chapter", "when": "", "body": [], "prompt": "A challenge you are willing to share, and what carried you through it." },
-    { "title": "Becoming Legend of Shadows", "when": "", "body": [], "prompt": "Where the name came from and what it means to you." },
-    { "title": "Building with technology", "when": "", "body": [], "prompt": "When you started building software, websites or AI projects." },
-    { "title": "Speaking up", "when": "", "body": [], "prompt": "When you began talking openly about mental health." },
-    { "title": "Today", "when": "", "body": [], "prompt": "Where you are now." }
+    {
+      "title": "Beginnings",
+      "when": "",
+      "body": [],
+      "prompt": "Where the story starts: a year or an age, and what was happening."
+    },
+    {
+      "title": "Music arrives",
+      "when": "",
+      "body": [],
+      "prompt": "When music became part of your life."
+    },
+    {
+      "title": "A hard chapter",
+      "when": "",
+      "body": [],
+      "prompt": "A challenge you are willing to share, and what carried you through it."
+    },
+    {
+      "title": "Becoming Legend of Shadows",
+      "when": "",
+      "body": [],
+      "prompt": "Where the name came from and what it means to you."
+    },
+    {
+      "title": "Building with technology",
+      "when": "",
+      "body": [],
+      "prompt": "When you started building software, websites or AI projects."
+    },
+    {
+      "title": "Speaking up",
+      "when": "",
+      "body": [],
+      "prompt": "When you began talking openly about mental health."
+    },
+    {
+      "title": "Today",
+      "when": "",
+      "body": [],
+      "prompt": "Where you are now."
+    }
   ]
 }

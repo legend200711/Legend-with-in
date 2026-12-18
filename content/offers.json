@@ -11,7 +11,9 @@
       ],
       "experience": "",
       "projects": [],
-      "contact": "creative"
+      "contact": "creative",
+      "art": "assets/img/art/project-ulas.webp",
+      "artAlt": ""
     },
     {
       "id": "music",
@@ -24,7 +26,9 @@
       ],
       "experience": "",
       "projects": [],
-      "contact": "creative"
+      "contact": "creative",
+      "art": "assets/img/art/hobby-microphone.webp",
+      "artAlt": ""
     },
     {
       "id": "websites",
@@ -37,7 +41,9 @@
       ],
       "experience": "",
       "projects": [],
-      "contact": "projects"
+      "contact": "projects",
+      "art": "assets/img/art/story-facade.webp",
+      "artAlt": ""
     },
     {
       "id": "tech-sharing",
@@ -50,7 +56,9 @@
       ],
       "experience": "",
       "projects": [],
-      "contact": "business"
+      "contact": "business",
+      "art": "assets/img/art/hobby-keyboard.webp",
+      "artAlt": ""
     },
     {
       "id": "brainstorming",
@@ -63,7 +71,9 @@
       ],
       "experience": "",
       "projects": [],
-      "contact": "creative"
+      "contact": "creative",
+      "art": "assets/img/art/project-nexus.webp",
+      "artAlt": ""
     },
     {
       "id": "advocacy",
@@ -76,7 +86,9 @@
       ],
       "experience": "",
       "projects": [],
-      "contact": "business"
+      "contact": "business",
+      "art": "assets/img/art/story-two-chairs.webp",
+      "artAlt": ""
     },
     {
       "id": "digital",
@@ -89,7 +101,9 @@
       ],
       "experience": "",
       "projects": [],
-      "contact": "projects"
+      "contact": "projects",
+      "art": "assets/img/art/project-legendary-12.webp",
+      "artAlt": ""
     }
   ]
 }

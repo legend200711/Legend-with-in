@@ -1,0 +1,38 @@
+/* ACHIEVEMENTS, the legacy: climb the stair, read the line, then keep climbing */
+.ascent{position:relative;min-height:112svh;isolation:isolate;overflow:hidden;padding:calc(var(--bar) + 3svh) var(--gut) var(--s5);display:flex;flex-direction:column;justify-content:space-between}
+.ascent>figure{position:absolute;inset:0;z-index:-2;view-transition-name:page-hero}.ascent>figure img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.ascent::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(1,2,7,.55),transparent 34%,transparent 62%,var(--black))}
+.ascent h1{font-size:clamp(5rem,24vw,21rem);display:flex;justify-content:space-between}
+.ascent .lede{align-self:flex-end;text-align:right}
+@media(min-width:1000px){.ascent{min-height:100svh;height:100svh}.ascent>figure{inset:0 30%}.ascent::before{background:linear-gradient(90deg,var(--black) 30%,transparent 42%,transparent 58%,var(--black) 70%),linear-gradient(transparent 80%,var(--black))}.ascent h1{font-size:min(19vw,40svh);margin:auto 0}}
+.record{padding:var(--s5) var(--gut) 0}
+.record>h2{margin-bottom:var(--s4)}
+.deeds{list-style:none;position:relative}
+.deeds::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:1px;background:linear-gradient(transparent,#3a5596 6%,#3a5596 94%,transparent)}
+.deeds li{position:relative;padding:0 0 var(--s3) 44px}
+.deeds li::before{content:"";position:absolute;left:0;top:26px;width:17px;height:17px;background:var(--black);border:2px solid #5b7fd6;border-radius:50%;transition:background .3s,box-shadow .3s}
+.deeds li:has([open])::before{background:var(--green);border-color:var(--green);box-shadow:0 0 34px 6px rgba(45,255,134,.4)}
+.deeds summary{list-style:none;cursor:pointer;padding:12px 0}.deeds summary::-webkit-details-marker{display:none}
+.deeds h3{font-size:clamp(2.3rem,6.6vw,6.2rem);line-height:.86;color:#8fa9e4;transition:color .3s}
+.deeds summary:hover h3,.deeds [open] h3{color:#fff}
+.deeds .when,.climb .when{display:block;font:600 1.1rem/1.4 var(--sans);margin-bottom:6px}
+.deeds details>div{padding:6px 0 20px;font:400 1.2rem/1.55 var(--read)}
+@media(min-width:700px){
+  .deeds::before{left:50%}
+  .deeds li{width:50%;padding:0 5.5% var(--s4) 0;text-align:right}
+  .deeds li::before{left:auto;right:-9px}
+  .deeds li:nth-child(even){margin-left:50%;padding:0 0 var(--s4) 5.5%;text-align:left}
+  .deeds li:nth-child(even)::before{left:-8px;right:auto}
+  .deeds li+li{margin-top:-30px}
+  .deeds li:nth-child(odd) p{margin-left:auto}
+  .deeds li:nth-child(odd) .todo{margin-left:auto;border-left:0;border-right:2px dashed var(--green);padding:2px 14px 2px 0}
+}
+.ahead{padding:var(--s6) var(--gut) 0}
+.ahead>h2{margin-bottom:12px}
+.ahead>p{margin-bottom:var(--s4)}
+.climb{list-style:none;display:flex;flex-direction:column-reverse}
+.climb li{margin-left:calc(var(--i)*3%);padding:18px 0 clamp(26px,4vw,52px) 18px;border-top:2px solid var(--electric);background:linear-gradient(rgba(42,102,255,.2),transparent 70%);display:grid;gap:8px 5%}
+.climb li:last-child{border-color:var(--green);background:linear-gradient(rgba(45,255,134,.13),transparent 70%)}
+.climb h3{font-size:clamp(2rem,4.8vw,4.4rem);line-height:.9}
+.climb li>div{font:400 1.14rem/1.55 var(--read)}
+@media(min-width:700px){.climb li{margin-left:calc(var(--i)*8%);grid-template-columns:5fr 6fr}}
