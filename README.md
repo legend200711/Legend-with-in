@@ -1,0 +1,108 @@
+# The Legend Within
+
+The personal website and blog of Chris Legend of Shadows.
+Plain HTML, CSS and JavaScript. No server, no database, no accounts, no build step.
+
+## Put it online with GitHub Pages
+
+1. On GitHub, create a new public repository named `the-legend-within`.
+2. Choose **Add file > Upload files** and upload everything in this folder, keeping the folders as they are. `index.html` must sit at the top level. Include the file named `.nojekyll`; without it, blog posts may not load. Phones and Macs often hide files that start with a dot. If you cannot see it, choose **Add file > Create new file**, type `.nojekyll` as the name, and save it empty.
+3. Open **Settings > Pages**. Under **Branch**, choose `main` and `/ (root)`, then **Save**.
+4. After a minute or two the site is at `https://YOUR-USERNAME.github.io/the-legend-within/`.
+5. Replace `https://YOUR-USERNAME.github.io/the-legend-within/` with your real address in every `.html` file, `sitemap.xml` and `robots.txt`. Search engines and link previews use it. On a computer, press `.` on your repository page to open an editor with find-and-replace across all files.
+
+Opening `index.html` by double-clicking will not work, because browsers block pages from reading files that way. To test on a computer, run `python3 -m http.server` in this folder and open `http://localhost:8000`.
+
+## Edit the site
+
+Everything you change lives in `content`. On GitHub, open a file, tap the pencil, edit, and choose **Commit changes**.
+
+| To change | Edit |
+| --- | --- |
+| Email address, portrait, hero artwork, preview mode | `content/site.json` |
+| Biography chapters and life timeline | `content/biography.json` |
+| Mental health chapters | `content/mental-health.json` |
+| Letters from the Shadows | `content/letters.json` |
+| A Song for the Moment, featured music | `content/songs.json` |
+| Crisis lines | `content/support.json` |
+| Projects | `content/projects.json` |
+| Hobbies and Currently into | `content/hobbies.json` |
+| What I offer | `content/offers.json` |
+| Photographs | `content/gallery.json` |
+| Accomplishments and goals | `content/achievements.json` |
+| Social links, Green Heart Family | `content/social-links.json` |
+| Blog list / blog articles | `content/blog-posts.json` / `content/posts/` |
+
+Rules for these files: keep the quote marks, put a comma between items and none after the last one. To use a quote mark inside text, write `\"`. If something breaks, the page names the file and the mistake. Text in `"body"` is a list, one entry per paragraph:
+
+    "body": ["First paragraph.", "Second paragraph."]
+
+## Preview mode, and going live
+
+While `"previewMode": true` is set in `content/site.json`, the site shows:
+
+- dashed boxes marked **Chris to add**, for things only you can write
+- **Draft for Chris to approve** labels, on words written for you
+
+When you have read and approved a draft, delete its `"draft": true,` line. When you are ready for visitors, set `"previewMode": false`. Empty boxes disappear, and any draft you have not approved is hidden, articles included.
+
+Share the address widely only after you have done this.
+
+## Publish a blog article
+
+1. Create `content/posts/my-article-name.md`. Use lowercase letters and dashes.
+2. Write it. `## Heading`, `**bold**`, `*italic*`, `- list item`, `> quote`, `[link](https://example.com)` and `![description](assets/img/photo.jpg)` all work. Leave an empty line between paragraphs.
+3. Add an entry to the `posts` list in `content/blog-posts.json`:
+
+       {
+         "slug": "my-article-name",
+         "title": "My article name",
+         "date": "2027-01-15",
+         "category": "Personal Thoughts",
+         "summary": "One sentence about it.",
+         "tags": ["music"],
+         "image": "",
+         "imageAlt": ""
+       },
+
+`slug` must match the file name without `.md`, and `category` must match one in the `categories` list. Reading time, search, filters, related articles and previous/next links are worked out for you. Optionally add the new address to `sitemap.xml`.
+
+When an article link is shared on social media, the preview card shows the site's general title and picture, because those services do not run JavaScript. The link itself opens the right article.
+
+## Add photographs
+
+Put pictures in `assets/img`. Make them about 1600 pixels wide and under 400 KB so pages stay fast. Then in `content/gallery.json`:
+
+    { "src": "assets/img/studio-night.jpg", "alt": "A microphone in a dark studio", "caption": "Late night in the studio", "date": "2026-11-02", "category": "Studio", "wide": false },
+
+`alt` describes the picture for people who cannot see it. Photographs often carry hidden location data, so remove it first, and ask before posting other people.
+
+An empty `image` anywhere gets its own lightning artwork, drawn from the item's name.
+
+Portrait: set `"portrait"` in `content/site.json`. `"heroArtwork"` replaces the hooded figure on the homepage; a PNG with a transparent background works best.
+
+## Add music
+
+In `content/songs.json` give a song a `title`, an optional `note`, and links. For playback on the site, put an mp3 you own the rights to in `assets/audio` and set `"audio": "assets/audio/song.mp3"`. A play button appears.
+
+## Crisis lines
+
+Details in `content/support.json` were checked on 17 December 2026. Check them again every few months.
+
+## Add a page later, such as live chat
+
+Copy `contact.html`, rename it, and replace what is inside `<main>`. Then list it in `content/site.json`:
+
+    "extraPages": [{ "title": "Live chat", "url": "chat.html" }]
+
+It appears in the menu and footer of every page. A chat service would live in that one page, separate from the rest.
+
+## What is where
+
+- `*.html`: one file per page, plus `article.html` (shows any blog article) and `404.html`
+- `assets/css/site.css`: the whole design, with colours at the top
+- `assets/js/storm.js`: the lightning scene
+- `assets/js/app.js`: loads content, menus, gallery, blog, music player
+- `assets/fonts`: Saira, Hanken Grotesk and Newsreader, under the SIL Open Font License
+
+The site stores one thing in a visitor's browser: whether they turned the storm effects off. Preview mode also remembers if you hid its note.
