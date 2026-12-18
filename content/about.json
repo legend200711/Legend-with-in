@@ -1,27 +1,224 @@
 {
   "seo": {
     "title": "About",
-    "description": "Meet the person behind Chris Legend of Shadows: his background, life journey, struggles and lessons, music, technology, hobbies, beliefs and goals."
+    "description": "Meet the person behind Chris Legend of Shadows: three years that changed his life, how music became his voice, how he discovered website building, and his fascination with artificial intelligence."
   },
   "opening": {
-    "title": ["The human", "behind", "the legend"],
-    "text": "Meet the person. My life, my experiences, and what I care about.",
+    "title": [
+      "The person",
+      "behind",
+      "the name"
+    ],
+    "text": "Chris Legend of Shadows. The world behind the name.",
     "image": {
-      "src": "assets/img/art/about-doorway.webp",
-      "alt": "A hooded figure with a green lantern stands before a tall doorway full of light"
+      "src": "assets/img/art/story-open-door.webp",
+      "tall": "assets/img/art/about-doorway.webp",
+      "alt": "A hooded figure with a green lantern stands beside an open door full of light"
     }
   },
   "sections": [
     {
       "id": "who-i-am",
-      "type": "text",
-      "layout": "minimal",
+      "type": "image-text",
+      "layout": "portrait",
       "title": "Who I am",
       "text": [
         "I'm Chris, also known as Chris Legend of Shadows. I'm a music creator, website builder, technology enthusiast, and mental health advocate.",
         "I use creativity to express my life experiences, build things that bring ideas to life, and encourage people who may be going through difficult times."
       ],
-      "prompt": "Anything else you want people to know first. How would you introduce yourself to someone you just met?"
+      "prompt": "Your own photograph goes in image, in assets/img/photos/. Until then this section shows only the words.",
+      "image": {
+        "src": "",
+        "alt": ""
+      }
+    },
+    {
+      "id": "three-years",
+      "type": "image-text",
+      "layout": "cinematic",
+      "title": "Three years that changed my life.",
+      "text": [
+        "*A story that's still being written.*",
+        "There is a real person behind my music, my creativity and this website."
+      ],
+      "points": [
+        "Personal struggles and difficult experiences.",
+        "Health challenges.",
+        "Emotional battles.",
+        "Times when life felt overwhelming.",
+        "The changes I've experienced as a person.",
+        "Learning to keep moving forward through difficult chapters."
+      ],
+      "image": {
+        "src": "assets/img/art/home-storm-empty-dark.webp",
+        "tall": "assets/img/art/home-storm-empty-tall-dark.webp",
+        "alt": "Dark water at night under a stormy sky, with blue fires burning along the far shore"
+      }
+    },
+    {
+      "id": "difficult-chapters",
+      "type": "timeline",
+      "layout": "spine",
+      "title": "The difficult chapters",
+      "intro": "Open one at a time.",
+      "items": [
+        {
+          "title": "Personal struggles",
+          "draft": true,
+          "text": [
+            "There were days when everything felt heavier than it should. Some of what I went through I'm still learning how to put into words."
+          ],
+          "prompt": "Your words about these years, as much or as little as you want to share."
+        },
+        {
+          "title": "Health challenges",
+          "draft": true,
+          "text": [
+            "My health tested me. It changed what my days looked like and taught me patience I didn't know I had."
+          ],
+          "prompt": "Only what you are comfortable making public."
+        },
+        {
+          "title": "Emotional battles",
+          "draft": true,
+          "text": [
+            "Some of the hardest fights happened where nobody could see them. I learned that struggling quietly is still struggling, and it still counts."
+          ]
+        },
+        {
+          "title": "When life felt overwhelming",
+          "draft": true,
+          "text": [
+            "There were times when it all arrived at once and I didn't know where to start. Getting through the day was the whole achievement."
+          ]
+        },
+        {
+          "title": "How I changed",
+          "draft": true,
+          "text": [
+            "I'm not the same person I was three years ago. Some of that change hurt, and some of it made me who I am now."
+          ]
+        },
+        {
+          "title": "Learning to keep moving forward",
+          "draft": true,
+          "text": [
+            "I didn't have every answer, and I still don't. I kept going anyway, one step and one difficult chapter at a time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "type": "image-text",
+      "layout": "split",
+      "side": "left",
+      "title": "When words weren't enough, music became my voice.",
+      "text": [
+        "I started using music to express things I couldn't always explain in ordinary conversation.",
+        "The experiences, ideas, lyrics and creative direction come from me. AI helps me develop and produce my musical vision."
+      ],
+      "points": [
+        "Turning personal experiences into songs.",
+        "Expressing emotions through lyrics.",
+        "Creating music inspired by real-life struggles.",
+        "Exploring different genres and sounds.",
+        "Using AI to help bring my musical ideas to life."
+      ],
+      "image": {
+        "src": "assets/img/art/hobby-microphone.webp",
+        "alt": "A microphone glowing in blue light in a dark room"
+      },
+      "links": [
+        {
+          "label": "Discover my music",
+          "url": "songs.html"
+        }
+      ]
+    },
+    {
+      "id": "websites",
+      "type": "image-text",
+      "layout": "split",
+      "side": "right",
+      "title": "From an idea in my head to something the world can see.",
+      "text": [
+        "My imagination and my interest in technology led me into building websites. Then I discovered that I could also help other people bring their website ideas to life."
+      ],
+      "points": [
+        "Coming up with website ideas.",
+        "Exploring designs and layouts.",
+        "Learning how websites work.",
+        "Using AI to help develop code.",
+        "Turning ideas into functional websites."
+      ],
+      "image": {
+        "src": "assets/img/art/hobby-code.webp",
+        "alt": "Lines of code glowing blue on a dark screen"
+      },
+      "links": [
+        {
+          "label": "Website building with Chris",
+          "url": "offer.html"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "type": "text",
+      "layout": "column",
+      "look": "grid",
+      "title": "My ideas. My imagination. AI helps bring them to life.",
+      "text": [
+        "One thing that fascinates me is how far artificial intelligence can go. The more I explore it, the more I realize that the possibilities are almost endless. I can have an idea in my head and use AI to help turn that idea into something real. It opened doors for my creativity, from making music inspired by my life to designing and building websites. I'm constantly learning, experimenting, and discovering new things. For me, AI isn't about replacing creativity. It's about giving imagination another way to come alive."
+      ],
+      "points": [
+        "AI-assisted music creation.",
+        "AI artwork and visual creativity.",
+        "AI-assisted website development.",
+        "Exploring new technology.",
+        "Experimenting with creative possibilities.",
+        "Learning new things through AI.",
+        "Discovering what is possible when human imagination and technology work together."
+      ]
+    },
+    {
+      "id": "imagination",
+      "type": "quote",
+      "layout": "featured",
+      "quote": [
+        "For me, AI isn't about replacing creativity.",
+        "It's about giving imagination another way to come alive."
+      ],
+      "background": {
+        "src": "assets/img/art/hobby-network.webp",
+        "alt": "Glowing blue and green nodes joined by lines of light"
+      },
+      "links": [
+        {
+          "label": "AI and my creativity",
+          "url": "ai-creativity.html"
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "type": "chapters",
+      "layout": "book",
+      "from": "chapters",
+      "title": "The person behind the name"
+    },
+    {
+      "id": "values",
+      "type": "list",
+      "layout": "giant",
+      "title": "The things that matter most to me",
+      "points": [
+        "Mental health awareness",
+        "Helping other people",
+        "Music and technology",
+        "Making my own things"
+      ]
     },
     {
       "id": "background",
@@ -29,25 +226,11 @@
       "layout": "split",
       "title": "My background",
       "text": [],
-      "image": { "src": "", "alt": "" },
+      "image": {
+        "src": "",
+        "alt": ""
+      },
       "prompt": "Where you come from and what shaped you early on. Share only what you are comfortable making public."
-    },
-    { "id": "story", "type": "chapters", "layout": "book", "from": "chapters" },
-    {
-      "id": "interests",
-      "type": "showcase",
-      "layout": "magazine",
-      "title": "My hobbies",
-      "from": "hobbies.json#hobbies",
-      "limit": 4,
-      "links": [{"label": "All my interests", "url": "hobbies.html"}]
-    },
-    {
-      "id": "values",
-      "type": "list",
-      "layout": "giant",
-      "title": "What I believe in",
-      "points": ["Mental health awareness", "Helping other people", "Music and technology", "Making my own things"]
     },
     {
       "id": "timeline",
@@ -63,7 +246,10 @@
       "layout": "portrait",
       "title": "My family and important relationships",
       "text": [],
-      "image": { "src": "", "alt": "" },
+      "image": {
+        "src": "",
+        "alt": ""
+      },
       "prompt": "The people who matter most. Ask them before you use their names or photographs."
     },
     {
@@ -72,9 +258,18 @@
       "layout": "mosaic",
       "title": "Worth keeping",
       "from": "memories.json#photos",
-      "categories": ["Personal Life", "Family and Friends", "Special Memories"],
+      "categories": [
+        "Personal Life",
+        "Family and Friends",
+        "Special Memories"
+      ],
       "limit": 3,
-      "links": [{"label": "Open the visual vault", "url": "gallery.html"}]
+      "links": [
+        {
+          "label": "Open the visual vault",
+          "url": "gallery.html"
+        }
+      ]
     },
     {
       "id": "goals",
@@ -82,84 +277,112 @@
       "layout": "stairs",
       "title": "What I want to accomplish",
       "from": "achievements.json#goals",
-      "links": [{"label": "Accomplishments and goals", "url": "accomplishments.html"}]
+      "links": [
+        {
+          "label": "Accomplishments and goals",
+          "url": "accomplishments.html"
+        }
+      ]
     },
     {
-      "id": "future",
+      "id": "next-chapter",
       "type": "text",
       "layout": "column",
-      "title": "What the future means to me",
-      "text": [],
-      "links": [{"label": "See where I am heading", "url": "accomplishments.html#goals"}],
-      "prompt": "Where you are heading, and why."
+      "title": "The next chapter",
+      "text": [
+        "My journey is still unfolding. I'm still learning, creating, exploring technology, making music, building websites, and discovering new possibilities."
+      ]
+    },
+    {
+      "id": "not-finished",
+      "type": "quote",
+      "layout": "featured",
+      "quote": [
+        "I'm not defined by the difficult chapters I've experienced.",
+        "I'm also defined by the things I've learned, the ideas I've created, and the possibilities I continue to explore.",
+        "I don't know exactly what the next chapter holds, but I know I'm not finished creating."
+      ],
+      "background": {
+        "src": "assets/img/art/legacy-stairs.webp",
+        "alt": "A hooded figure with a lantern climbs a long stair toward bright clouds"
+      }
+    },
+    {
+      "id": "the-legend-within",
+      "type": "list",
+      "layout": "giant",
+      "points": [
+        "This is my story.",
+        "This is my journey.",
+        "This is the Legend Within."
+      ]
     }
   ],
   "chapters": [
     {
-      "id": "life-journey",
-      "title": "My life journey",
+      "id": "personality",
+      "title": "My personality",
       "text": [],
       "images": [],
-      "prompt": "The road from there to here, in your own words. The turning points can also go on the timeline."
+      "prompt": "How you would describe yourself, and how the people who know you would."
     },
     {
-      "id": "experiences",
-      "title": "Experiences that shaped me",
+      "id": "interests",
+      "title": "My hobbies and interests",
       "text": [],
       "images": [],
-      "prompt": "The moments or people that changed the way you see things."
-    },
-    {
-      "id": "challenges",
-      "title": "My struggles and lessons",
-      "text": [],
-      "images": [],
-      "prompt": "What you have been through and what it taught you. You decide how much to share."
+      "prompt": "What you do for fun, beyond what is on the Hobbies page.",
+      "links": [
+        {
+          "label": "All my interests",
+          "url": "hobbies.html"
+        }
+      ]
     },
     {
       "id": "music",
-      "title": "My love for music",
+      "title": "My love of music",
       "text": [],
       "images": [],
-      "prompt": "The first song, the first instrument or recording, the moment music became yours."
+      "prompt": "The first song that mattered to you, what you listen to, what music means to you."
     },
     {
       "id": "technology",
-      "title": "My interest in AI and technology",
+      "title": "My interest in technology and AI",
       "text": [],
       "images": [],
       "prompt": "When technology and AI caught your interest, and what you like building with them, websites included."
     },
     {
-      "id": "creative-journey",
-      "title": "My creative journey",
+      "id": "gaming",
+      "title": "Gaming and livestreaming",
       "text": [],
       "images": [],
-      "prompt": "How you went from listening and imagining to making things."
+      "prompt": "The games you play, what you stream, and where people can watch."
     },
     {
-      "id": "direction",
-      "title": "Finding my direction",
+      "id": "creative-journey",
+      "title": "My creativity",
       "text": [],
       "images": [],
-      "prompt": "When you knew what you wanted to do, or how you are still working it out."
+      "prompt": "How your ideas start, and what you love making."
+    },
+    {
+      "id": "goals",
+      "title": "My personal goals",
+      "text": [],
+      "images": [],
+      "prompt": "What you want to achieve next, in your own words."
     },
     {
       "id": "what-matters",
-      "title": "What matters to me",
+      "title": "The things that matter most to me",
       "draft": true,
       "text": [
         "Mental health awareness. Helping other people. Music and technology, and what happens when one person keeps learning both."
       ],
       "images": [],
       "prompt": "Put these in your own words, and add what is missing."
-    },
-    {
-      "id": "today",
-      "title": "Where I am today",
-      "text": [],
-      "images": [],
-      "prompt": "What your life and work look like right now."
     }
   ],
   "timeline": [
@@ -169,7 +392,12 @@
       "text": [],
       "prompt": "Where the story starts: a year or an age, and what was happening."
     },
-    { "when": "", "title": "Music arrives", "text": [], "prompt": "When music became part of your life." },
+    {
+      "when": "",
+      "title": "Music arrives",
+      "text": [],
+      "prompt": "When music became part of your life."
+    },
     {
       "when": "",
       "title": "A hard chapter",
@@ -194,6 +422,11 @@
       "text": [],
       "prompt": "When you began talking openly about mental health."
     },
-    { "when": "", "title": "Today", "text": [], "prompt": "Where you are now." }
+    {
+      "when": "",
+      "title": "Today",
+      "text": [],
+      "prompt": "Where you are now."
+    }
   ]
 }
