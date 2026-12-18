@@ -85,6 +85,9 @@
     "assets/img/favicon.png": [64,64],
     "assets/img/favicon.svg": [64,64],
     "assets/img/icon-180.png": [180,180],
+    "assets/img/icon-192.png": [192,192],
+    "assets/img/icon-512.png": [512,512],
+    "assets/img/icon-maskable-512.png": [512,512],
     "assets/img/projects/the-legend-within.jpg": [1440,900],
     "assets/img/share.jpg": [1200,630]
   },
