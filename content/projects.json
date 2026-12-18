@@ -1,11 +1,11 @@
 {
   "seo": {
     "title": "Projects",
-    "description": "AI and technology projects by Chris Legend of Shadows, including Shadow Reaper Desktop, ULAS, Monica AI and Legends Hangout."
+    "description": "AI, technology and website projects by Chris Legend of Shadows, including Shadow Reaper Desktop, ULAS, Monica AI and Legends Hangout."
   },
   "opening": {
     "title": ["The creator's laboratory"],
-    "text": "AI and technology projects.",
+    "text": "AI, technology and website projects.",
     "hint": "Choose one to open its file.",
     "image": {
       "src": "assets/img/art/lab-hall.webp",
@@ -143,6 +143,28 @@
       "screenshots": [],
       "links": [],
       "art": { "src": "assets/img/art/project-hangout.webp", "alt": "Concept artwork: eight chairs around a blue fire" }
+    },
+    {
+      "id": "the-legend-within",
+      "title": "The Legend Within",
+      "kind": "Website",
+      "draft": true,
+      "status": "",
+      "description": "My personal website: who I am, my music, my mental health advocacy, my blog and my website-building work, in one place.",
+      "purpose": "",
+      "features": [
+        "A page of its own for each part of my life and work",
+        "A blog where every article has its own reading page",
+        "Pages that build themselves from simple content files",
+        "Email buttons that open the visitor's own email app",
+        "No accounts, no tracking and no database"
+      ],
+      "technologies": ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+      "goals": "",
+      "progress": [],
+      "image": { "src": "assets/img/projects/the-legend-within.jpg", "alt": "Screenshot of the homepage of The Legend Within" },
+      "screenshots": [],
+      "links": [{ "label": "Visit the website", "url": "index.html" }]
     }
   ]
 }

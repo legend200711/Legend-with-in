@@ -1,17 +1,40 @@
 {
   "seo": {
     "title": "You are not alone",
-    "description": "Mental health advocacy from Chris Legend of Shadows: honest talk, encouragement, and crisis lines you can reach right now."
+    "description": "Why Chris Legend of Shadows speaks out about mental health: personal experience, encouragement, Letters from the Shadows, music, and crisis lines you can reach right now."
   },
   "opening": {
     "title": ["You are not alone."],
-    "text": "The light through the shadows. Stay as long as you like.",
+    "text": "Why I speak out about mental health. I am an advocate and a supportive listener, not a licensed mental health professional.",
     "image": {
       "src": "assets/img/art/light-dock.webp",
       "alt": "Two figures stand side by side at the end of a wooden dock, a green lantern between them, the horizon just starting to glow"
     }
   },
   "sections": [
+    {
+      "id": "why-i-speak-out",
+      "type": "text",
+      "layout": "split",
+      "title": "Why I speak out",
+      "text": [
+        "I have experienced difficult times myself. I use my voice, my experiences, and my music to encourage other people who are going through difficult times, so they know they are not alone.",
+        "I am a mental health advocate and a supportive listener. I am not a licensed mental health professional. If you need care or are in crisis, the [support lines below](#support) have trained people ready to help."
+      ]
+    },
+    {
+      "id": "behind-closed-doors",
+      "type": "quote",
+      "layout": "featured",
+      "quote": [
+        "You never know what someone is fighting behind closed doors.",
+        "Sometimes all somebody needs is someone who will listen."
+      ],
+      "background": {
+        "src": "assets/img/art/story-two-chairs.webp",
+        "alt": "Two chairs face each other with a lantern between them"
+      }
+    },
     {
       "id": "messages-of-hope",
       "type": "quote",
@@ -53,6 +76,32 @@
       "prompt": "Particular moments you want to share because they might help someone else feel less alone."
     },
     {
+      "id": "depression-and-anxiety",
+      "type": "text",
+      "layout": "column",
+      "title": "Depression and anxiety awareness",
+      "draft": true,
+      "text": [
+        "Depression and anxiety are common, and they are real health conditions, not weakness or laziness. They can affect sleep, energy, concentration and how you see yourself.",
+        "They are also treatable. Talking to a doctor, therapist or counselor is a good first step, and many people feel better with the right support."
+      ],
+      "points": [
+        "Feeling sad, empty or hopeless most of the time, for two weeks or more.",
+        "Losing interest in things you used to enjoy.",
+        "Worry that is hard to control and gets in the way of daily life.",
+        "Changes in sleep, appetite or energy."
+      ],
+      "prompt": "General awareness. Add anything from your own experience in your own words."
+    },
+    {
+      "id": "lessons",
+      "type": "text",
+      "layout": "minimal",
+      "title": "Lessons I have learned",
+      "text": [],
+      "prompt": "Personal lessons from hard times that might help someone else."
+    },
+    {
       "id": "letters",
       "type": "letters",
       "layout": "desk",
@@ -87,14 +136,15 @@
       ],
       "prompt": "What music has done for you."
     },
-    { "id": "songs", "type": "moods", "layout": "words", "title": "A Song for the Moment" },
+    { "id": "songs", "type": "moods", "layout": "words", "title": "A Song for the Moment", "intro": "Music connected to mental health." },
     {
       "id": "featured-music",
       "type": "music",
       "layout": "list",
       "title": "Featured music",
       "from": "songs.json#featured",
-      "limit": 3
+      "limit": 3,
+      "links": [{"label": "Discover my music", "url": "songs.html"}]
     },
     {
       "id": "listening-sessions",
@@ -109,7 +159,7 @@
       "type": "articles",
       "layout": "pair",
       "title": "Reading for a quiet hour",
-      "category": "Mental Health Awareness",
+      "category": "Mental Health",
       "limit": 4
     },
     {
@@ -119,7 +169,7 @@
       "look": "dawn",
       "title": "Support you can reach right now",
       "text": [
-        "I offer peer support. I am not a licensed mental health professional. These services have trained people ready to help."
+        "I am a mental health advocate and supportive listener, not a licensed mental health professional. These services have trained people ready to help."
       ],
       "from": "support",
       "checked": "2026-12-17"

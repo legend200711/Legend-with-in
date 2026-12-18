@@ -1,37 +1,77 @@
 {
   "seo": {
-    "title": "What I offer",
-    "description": "Ways to work with Chris Legend of Shadows: music collaboration, AI-assisted creative projects, website prototyping, brainstorming and more."
+    "title": "Website building",
+    "description": "Need a website? Chris Legend of Shadows builds personal, business, artist, portfolio, blog, community and creative project websites. Email him to talk about your idea."
   },
   "opening": {
-    "title": ["Let's", "create", "something"],
-    "text": "Skills, ideas and time for the right project.",
-    "links": [{"label": "Let's create something together", "url": "contact.html"}]
+    "title": ["Need a website?", "Let's bring your", "idea to life."],
+    "text": "Personal, business, artist, portfolio, blog, community and creative websites.",
+    "links": [{"label": "Email me about your website", "url": "mailto:?subject=Website%20Building%20Inquiry&body=Hi%20Chris%2C%0A%0AWhat%20kind%20of%20website%20I%20want%3A%0A%0AWhat%20I%20want%20it%20to%20accomplish%3A%0A%0AFeatures%20I%20need%3A%0A%0AIdeas%20or%20examples%20I%20want%20to%20share%3A%0A"}, {"label": "See websites I have built", "url": "#portfolio"}]
   },
   "sections": [
+    {
+      "id": "idea",
+      "type": "text",
+      "layout": "split",
+      "title": "Have an idea for a website?",
+      "text": [
+        "Have an idea for a website but don't know where to start? I enjoy building websites and helping people turn their ideas into something real.",
+        "Whether you're looking for a personal website, business website, portfolio, blog, or another creative online project, you can reach out to me and discuss what you're looking for.",
+        "Send me an email and tell me about your idea. Let's talk about what we can create together."
+      ]
+    },
+    {
+      "id": "kinds",
+      "type": "list",
+      "layout": "columns",
+      "title": "Websites I can help build",
+      "points": [
+        "Personal websites",
+        "Business websites",
+        "Artist and music websites",
+        "Portfolio websites",
+        "Blogs",
+        "Community websites",
+        "Creative project websites",
+        "Custom website ideas"
+      ]
+    },
+    {
+      "id": "portfolio",
+      "type": "projects",
+      "layout": "grid",
+      "title": "Websites I have built",
+      "intro": "Each one opens its own page, with what it does and a link to visit it.",
+      "kind": "Website"
+    },
+    {
+      "id": "what-to-send",
+      "type": "text",
+      "layout": "column",
+      "look": "ice",
+      "title": "What to tell me in your email",
+      "text": ["A few sentences is enough to start. If you can, tell me:"],
+      "points": [
+        "What kind of website you want.",
+        "What you want your website to accomplish.",
+        "What features you need.",
+        "Any ideas or examples you want to share."
+      ]
+    },
     {
       "id": "services",
       "type": "services",
       "layout": "accordion",
-      "title": "Ways we can work together",
+      "title": "Other ways we can work together",
       "from": "services"
-    },
-    {
-      "id": "work",
-      "type": "projects",
-      "layout": "trio",
-      "supporting": true,
-      "title": "Things I am building",
-      "limit": 3,
-      "links": [{"label": "Visit the laboratory", "url": "projects.html"}]
     },
     {
       "id": "start",
       "type": "call-to-action",
-      "layout": "plate",
-      "title": "Start with a sentence or two",
-      "text": ["Not sure where your idea fits? Describe it in your own words. That is enough to begin."],
-      "links": [{"label": "Let's create something together", "url": "contact.html"}]
+      "layout": "band",
+      "title": "Email me about your website",
+      "text": ["Your email app opens with the subject already filled in. Nothing is collected on this site."],
+      "links": [{"label": "Email me about your website", "url": "mailto:?subject=Website%20Building%20Inquiry&body=Hi%20Chris%2C%0A%0AWhat%20kind%20of%20website%20I%20want%3A%0A%0AWhat%20I%20want%20it%20to%20accomplish%3A%0A%0AFeatures%20I%20need%3A%0A%0AIdeas%20or%20examples%20I%20want%20to%20share%3A%0A"}]
     }
   ],
   "services": [
@@ -58,7 +98,7 @@
       "help": ["Talking through themes and direction", "Sharing ideas and feedback on a track"],
       "experience": "",
       "projects": [],
-      "reason": "creative",
+      "reason": "music",
       "image": { "src": "", "alt": "" },
       "art": { "src": "assets/img/art/hobby-microphone.webp", "alt": "" }
     },
@@ -70,7 +110,7 @@
       "help": ["Planning pages and content", "Building a first version to react to"],
       "experience": "",
       "projects": [],
-      "reason": "projects",
+      "reason": "website",
       "image": { "src": "", "alt": "" },
       "art": { "src": "assets/img/art/story-facade.webp", "alt": "" }
     },
@@ -82,7 +122,7 @@
       "help": ["Answering questions without jargon", "Pointing you to a good place to start"],
       "experience": "",
       "projects": [],
-      "reason": "business",
+      "reason": "general",
       "image": { "src": "", "alt": "" },
       "art": { "src": "assets/img/art/hobby-keyboard.webp", "alt": "" }
     },
@@ -106,7 +146,7 @@
       "help": ["Taking part in awareness projects", "Sharing messages of encouragement with a community"],
       "experience": "",
       "projects": [],
-      "reason": "business",
+      "reason": "general",
       "image": { "src": "", "alt": "" },
       "art": { "src": "assets/img/art/story-two-chairs.webp", "alt": "" }
     },
@@ -118,7 +158,7 @@
       "help": ["Breaking a big idea into steps", "Building and testing early versions"],
       "experience": "",
       "projects": [],
-      "reason": "projects",
+      "reason": "website",
       "image": { "src": "", "alt": "" },
       "art": { "src": "assets/img/art/project-legendary-12.webp", "alt": "" }
     }

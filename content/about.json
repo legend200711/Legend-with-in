@@ -1,11 +1,11 @@
 {
   "seo": {
     "title": "About",
-    "description": "The story of Chris Legend of Shadows: background, music, challenges, creative work and what comes next."
+    "description": "Meet the person behind Chris Legend of Shadows: his background, life journey, struggles and lessons, music, technology, hobbies, beliefs and goals."
   },
   "opening": {
     "title": ["The human", "behind", "the legend"],
-    "text": "The world behind the name starts with a person.",
+    "text": "Meet the person. My life, my experiences, and what I care about.",
     "image": {
       "src": "assets/img/art/about-doorway.webp",
       "alt": "A hooded figure with a green lantern stands before a tall doorway full of light"
@@ -17,10 +17,9 @@
       "type": "text",
       "layout": "minimal",
       "title": "Who I am",
-      "draft": true,
       "text": [
-        "I'm Chris Legend of Shadows. I make music, build technology projects, and speak openly about mental health.",
-        "This is the place where all of that meets: the work, the story, and the person behind the name."
+        "I'm Chris, also known as Chris Legend of Shadows. I'm a music creator, website builder, technology enthusiast, and mental health advocate.",
+        "I use creativity to express my life experiences, build things that bring ideas to life, and encourage people who may be going through difficult times."
       ],
       "prompt": "Anything else you want people to know first. How would you introduce yourself to someone you just met?"
     },
@@ -35,10 +34,19 @@
     },
     { "id": "story", "type": "chapters", "layout": "book", "from": "chapters" },
     {
+      "id": "interests",
+      "type": "showcase",
+      "layout": "magazine",
+      "title": "My hobbies",
+      "from": "hobbies.json#hobbies",
+      "limit": 4,
+      "links": [{"label": "All my interests", "url": "hobbies.html"}]
+    },
+    {
       "id": "values",
       "type": "list",
       "layout": "giant",
-      "title": "What matters to me",
+      "title": "What I believe in",
       "points": ["Mental health awareness", "Helping other people", "Music and technology", "Making my own things"]
     },
     {
@@ -64,15 +72,23 @@
       "layout": "mosaic",
       "title": "Worth keeping",
       "from": "memories.json#photos",
-      "categories": ["Personal Life", "Family and Friends", "Special Moments"],
+      "categories": ["Personal Life", "Family and Friends", "Special Memories"],
       "limit": 3,
       "links": [{"label": "Open the visual vault", "url": "gallery.html"}]
+    },
+    {
+      "id": "goals",
+      "type": "timeline",
+      "layout": "stairs",
+      "title": "What I want to accomplish",
+      "from": "achievements.json#goals",
+      "links": [{"label": "Accomplishments and goals", "url": "accomplishments.html"}]
     },
     {
       "id": "future",
       "type": "text",
       "layout": "column",
-      "title": "My future",
+      "title": "What the future means to me",
       "text": [],
       "links": [{"label": "See where I am heading", "url": "accomplishments.html#goals"}],
       "prompt": "Where you are heading, and why."
@@ -87,18 +103,32 @@
       "prompt": "The road from there to here, in your own words. The turning points can also go on the timeline."
     },
     {
+      "id": "experiences",
+      "title": "Experiences that shaped me",
+      "text": [],
+      "images": [],
+      "prompt": "The moments or people that changed the way you see things."
+    },
+    {
       "id": "challenges",
-      "title": "My personal challenges",
+      "title": "My struggles and lessons",
       "text": [],
       "images": [],
       "prompt": "What you have been through and what it taught you. You decide how much to share."
     },
     {
       "id": "music",
-      "title": "How music became part of my life",
+      "title": "My love for music",
       "text": [],
       "images": [],
       "prompt": "The first song, the first instrument or recording, the moment music became yours."
+    },
+    {
+      "id": "technology",
+      "title": "My interest in AI and technology",
+      "text": [],
+      "images": [],
+      "prompt": "When technology and AI caught your interest, and what you like building with them, websites included."
     },
     {
       "id": "creative-journey",

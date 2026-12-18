@@ -1,77 +1,138 @@
 {
   "seo": {
-    "title": "The Legend Within | Chris Legend of Shadows",
-    "description": "The world behind the name. Music, technology projects, mental health advocacy and the personal story of Chris Legend of Shadows."
+    "title": "Meet Chris | Chris Legend of Shadows",
+    "description": "Meet Chris Legend of Shadows: music creator, website builder, technology enthusiast and mental health advocate. The person behind the music. The story behind the legend."
   },
   "opening": {
-    "title": ["The Legend", "Within"],
-    "name": "Chris Legend of Shadows",
-    "tagline": "The world behind the name",
-    "text": "Music, technology, and honest talk about mental health, from one person who keeps moving forward.",
-    "links": [{"label": "Explore my world", "url": "#world"}, {"label": "Discover my story", "url": "about.html"}],
+    "title": ["Meet Chris", "Legend of Shadows"],
+    "tagline": "The person behind the music. The story behind the legend.",
+    "text": "Music creator, website builder, technology enthusiast and mental health advocate.",
+    "links": [{"label": "Get to know me", "url": "#world"}, {"label": "Need a website?", "url": "offer.html"}],
     "character": { "src": "", "alt": "" }
   },
   "sections": [
     {
       "id": "world",
-      "type": "quote",
+      "type": "image-text",
       "layout": "portrait",
-      "quote": [
-        "Behind every song is a story.",
-        "Behind every story is a person.",
-        "And behind every shadow is a reason to keep moving forward."
+      "title": "Welcome to my world",
+      "text": [
+        "I'm Chris, also known as **Chris Legend of Shadows**. I'm a music creator, website builder, technology enthusiast, and mental health advocate.",
+        "I use creativity to express my life experiences, build things that bring ideas to life, and encourage people who may be going through difficult times.",
+        "This website is where you can get to know me, explore my work, discover my music, read my experiences, and learn how I may be able to help you."
       ],
       "image": {
         "src": "assets/img/art/about-doorway.webp",
         "alt": "Artwork: a hooded figure with a lantern standing in a tall, bright doorway"
       },
-      "text": [],
-      "links": [{"label": "Read my story", "url": "about.html"}]
+      "links": [{"label": "Read my story", "url": "about.html"}],
+      "prompt": "Your portrait goes in image: a photograph of you, in assets/img/photos/."
     },
     {
-      "id": "support",
-      "type": "image-text",
-      "layout": "cinematic",
-      "voice": "quiet",
-      "title": "You are not alone",
-      "text": ["If tonight is heavy, start here. There are people you can reach at any hour."],
-      "image": {
-        "src": "assets/img/art/light-dock.webp",
-        "alt": "Two figures stand side by side at the end of a wooden dock, a green lantern between them"
-      },
-      "links": [{"label": "Find support", "url": "mental-health.html"}, {"label": "Read a letter", "url": "letters.html"}]
+      "id": "four-sides",
+      "type": "doors",
+      "layout": "mosaic",
+      "title": "Where to begin",
+      "pages": [
+        { "page": "about", "headline": "Meet the person", "note": "Discover my life, experiences, and interests." },
+        { "page": "mental-health", "headline": "My mental health journey", "note": "Learn why mental health awareness matters to me." },
+        { "page": "songs", "headline": "My music", "note": "Discover the AI-assisted music I create from my personal experiences and emotions." },
+        { "page": "services", "headline": "Website building", "note": "Need a website? Learn about my work and email me to discuss your ideas." }
+      ]
     },
     {
-      "id": "laboratory",
-      "type": "projects",
-      "layout": "reel",
-      "title": "From the laboratory",
-      "intro": "AI and technology projects, each with a room of its own.",
-      "links": [{"label": "See them all", "url": "projects.html"}]
+      "id": "updates",
+      "type": "articles",
+      "layout": "headlines",
+      "title": "Latest updates",
+      "category": ["Personal Life", "Announcements"],
+      "limit": 3,
+      "links": [{"label": "All updates", "url": "blog.html"}]
     },
     {
       "id": "stories",
       "type": "articles",
       "layout": "journal",
-      "title": "Stories from the Shadows",
+      "title": "From the blog",
       "limit": 4,
-      "links": [{"label": "All stories", "url": "blog.html"}]
+      "links": [{"label": "Read the blog", "url": "blog.html"}]
     },
     {
-      "id": "explore",
-      "type": "doors",
-      "layout": "mosaic",
-      "title": "Keep exploring",
-      "pages": [
-        "achievements",
-        "memories",
-        "hobbies",
-        "letters",
-        "community",
-        "contact",
-        { "page": "services", "plain": true },
-        "songs"
-      ]
+      "id": "music",
+      "type": "music",
+      "layout": "records",
+      "title": "My music",
+      "intro": "Songs made with AI-assisted tools, from my own experiences and emotions.",
+      "image": { "src": "assets/img/art/hobby-turntable.webp", "alt": "A record spinning on a turntable in blue light" },
+      "from": "songs.json#featured",
+      "limit": 4,
+      "links": [{"label": "Discover my music", "url": "songs.html"}]
+    },
+    {
+      "id": "websites",
+      "type": "projects",
+      "layout": "reel",
+      "title": "Websites I have built",
+      "kind": "Website",
+      "links": [{"label": "Need a website?", "url": "offer.html"}]
+    },
+    {
+      "id": "building",
+      "type": "projects",
+      "layout": "trio",
+      "title": "What I am building",
+      "limit": 3,
+      "links": [{"label": "See every project", "url": "projects.html"}]
+    },
+    {
+      "id": "hobbies",
+      "type": "showcase",
+      "layout": "magazine",
+      "title": "When I am not working",
+      "from": "hobbies.json#hobbies",
+      "limit": 4,
+      "links": [{"label": "All my interests", "url": "hobbies.html"}]
+    },
+    {
+      "id": "photos",
+      "type": "gallery",
+      "layout": "strip",
+      "title": "Photographs",
+      "from": "memories.json#photos",
+      "limit": 8,
+      "links": [{"label": "See them all", "url": "gallery.html"}]
+    },
+    {
+      "id": "accomplishments",
+      "type": "timeline",
+      "layout": "list",
+      "title": "Recent accomplishments",
+      "from": "achievements.json#accomplishments",
+      "limit": 3,
+      "links": [{"label": "Accomplishments and goals", "url": "accomplishments.html"}]
+    },
+    {
+      "id": "message",
+      "type": "quote",
+      "layout": "featured",
+      "by": "Chris",
+      "quote": [
+        "Behind every song is a story.",
+        "Behind every story is a person.",
+        "And behind every shadow is a reason to keep moving forward."
+      ],
+      "background": {
+        "src": "assets/img/art/light-dock.webp",
+        "alt": "Two figures stand side by side at the end of a wooden dock, a green lantern between them"
+      }
+    },
+    {
+      "id": "contact",
+      "type": "call-to-action",
+      "layout": "band",
+      "title": "Let's talk",
+      "text": ["Send me an email and tell me about your idea. Let's talk about what we can create together."],
+      "links": [{"label": "Email me", "url": "mailto:?subject=Hello%20Chris"}, {"label": "All the ways to reach me", "url": "contact.html"}]
     }
   ]
 }

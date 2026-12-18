@@ -1,11 +1,11 @@
 {
   "seo": {
     "title": "Achievements",
-    "description": "Milestones reached by Chris Legend of Shadows and the goals ahead in music, advocacy, technology and personal growth."
+    "description": "Accomplishments and projects of Chris Legend of Shadows: music milestones, website projects, AI projects, creative work, personal victories and future goals."
   },
   "opening": {
     "title": ["The", "legacy"],
-    "text": "How far, and where next.",
+    "text": "Things I have accomplished, things I am building, and where I am going.",
     "image": {
       "src": "assets/img/art/legacy-stairs.webp",
       "alt": "A hooded figure with a lantern climbs a long stair toward bright clouds"
@@ -21,6 +21,14 @@
       "from": "accomplishments"
     },
     {
+      "id": "building",
+      "type": "projects",
+      "layout": "reel",
+      "supporting": true,
+      "title": "Things I am building",
+      "links": [{"label": "See every project", "url": "projects.html"}]
+    },
+    {
       "id": "goals",
       "type": "timeline",
       "layout": "stairs",
@@ -31,7 +39,7 @@
   ],
   "numbers": [],
   "accomplishments": [
-    { "when": "", "title": "Music releases", "text": [], "prompt": "A release: title, date and where to hear it." },
+    { "when": "", "title": "Music milestones", "text": [], "prompt": "A release or a first: title, date and where to hear it." },
     {
       "when": "",
       "title": "Creative milestones",
@@ -50,8 +58,8 @@
       "text": [],
       "prompt": "An AI project that reached a real stage, and which one."
     },
-    { "when": "", "title": "Technology projects", "text": [], "prompt": "Something you built that works." },
-    { "when": "", "title": "Website launches", "text": [], "prompt": "A site you put online, with its address." },
+    { "when": "", "title": "Technology experiments", "text": [], "prompt": "Something you tried or built that works." },
+    { "when": "", "title": "Website projects", "text": [], "prompt": "A site you built and put online, with its address." },
     { "when": "", "title": "Personal victories", "text": [], "prompt": "Something hard you got through." },
     { "when": "", "title": "Community milestones", "text": [], "prompt": "A moment your community shared." }
   ],

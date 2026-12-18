@@ -83,6 +83,8 @@
      a section that is hidden, or an article or project that does not exist. Dead links are never drawn. */
   function dest(u, c) {
     u = safeUrl(u); if (!u || !c) return u;
+    /* "mailto:?subject=..." writes to the address in site-settings.json, so it only has to be changed in one place */
+    if (/^mailto:(\?|$)/i.test(u)) return has(c.site && c.site.email) ? "mailto:" + c.site.email + u.slice(7) : "";
     var m = u.match(/^([\w-]+\.html)?(?:\?([^#]*))?(?:#(.*))?$/); if (!m || (!m[1] && !m[3])) return u;
     var page = m[1] ? c.byFile[m[1]] : null, find = function (k) { var q = (m[2] || "").match(new RegExp("(?:^|&)" + k + "=([^&]*)")); return q && decodeURIComponent(q[1]); };
     if (m[1] === "article.html") return articles(c).some(function (a) { return a.slug === find("post"); }) ? u : "";
@@ -348,17 +350,18 @@
   T.projects = {
     says: "Your projects. Each opens its own page.",
     layouts: { rooms: "every project in a differently shaped room", reel: "large frames you slide sideways", feature: "one project at a time, filling the screen", grid: "an even grid, for when there are many", trio: "three pictures of different heights" },
-    fields: { from: "from", only: "only", limit: "number", links: LINKS },
-    item: { "id!": "id", "title!": "line", status: "line", description: "text", purpose: "text", technologies: "points", goals: "text", progress: [{ when: "line", "title!": "line", text: "text" }], image: "image", art: "image", screenshots: "images", links: LINKS, video: "any", featured: "flag", sections: "sections", draft: "flag", hidden: "flag" }, from: "projects.json#projects", wants: ["description", "status"],
+    fields: { from: "from", only: "only", kind: "line", limit: "number", links: LINKS },
+    item: { "id!": "id", "title!": "line", kind: "line", status: "line", description: "text", purpose: "text", features: "points", technologies: "points", goals: "text", progress: [{ when: "line", "title!": "line", text: "text" }], image: "image", art: "image", screenshots: "images", links: LINKS, video: "any", featured: "flag", sections: "sections", draft: "flag", hidden: "flag" }, from: "projects.json#projects", wants: ["description", "status"],
     draw: function (s, c, L) {
       var l = live(c.list(s.from || T.projects.from), c).filter(function (p) { return has(p.id) && has(p.title); }), H = under(s), links = actions(s.links, c, true);
       if (s.only === "featured") l = l.filter(function (p) { return p.featured; }); else if (s.only === "others") l = l.filter(function (p) { return !p.featured; }); else if (has(s.only)) l = list(s.only).map(function (id) { return project(id, c); }).filter(Boolean);
+      if (has(s.kind)) l = l.filter(function (p) { return list(s.kind).map(function (k) { return String(k).toLowerCase(); }).indexOf(String(p.kind || "").toLowerCase()) >= 0; });
       l = cut(l, s); if (!l.length) return no(s.only === "featured" ? 'no project is marked "featured"' : "no projects yet");
       var pic = function (p, z) { return cover(p, c, { sizes: z }); }, first = function (p) { return has(p.description) ? inline(list(p.description).filter(has)[0], c) : ""; };
       if (L === "reel") return top(s, c, links) + '<div class="reel" tabindex="0" role="region" aria-label="Projects">' + l.map(function (p) { return '<a class="frame" data-morph href="' + projectUrl(p) + '"><span class="shot">' + pic(p, "(min-width:700px) 60vw, 82vw") + "</span><strong>" + esc(p.title) + "</strong>" + (has(p.status) ? "<span>" + esc(p.status) + "</span>" : "") + "</a>"; }).join("") + "</div>" + (l.length > 1 ? steps() : "");
       if (L === "trio") return top(s, c) + '<div class="trio">' + l.map(function (p) { return '<a data-morph href="' + projectUrl(p) + '"><span class="shot lit">' + pic(p, "(min-width:700px) 40vw, 100vw") + "</span>" + esc(p.title) + "</a>"; }).join("") + "</div>" + links;
       if (L === "feature") return top(s, c) + l.map(function (p) { return '<article class="star" id="' + esc(p.id) + '"><a data-morph href="' + projectUrl(p) + '"><span class="shot lit">' + pic(p, "100vw") + "</span><" + H + ">" + esc(p.title) + "</" + H + "></a>" + (first(p) || has(p.status) || p.draft ? '<div class="exhibit-notes">' + (first(p) || p.draft ? "<div>" + mark(p, c) + (first(p) ? "<p>" + first(p) + "</p>" : "") + "</div>" : "") + (has(p.status) ? "<div>" + stages(p) + "</div>" : "") + "</div>" : "") + "</article>"; }).join("") + links;
-      if (L === "grid") return top(s, c) + '<div class="plates">' + l.map(function (p) { return '<a data-morph href="' + projectUrl(p) + '"><span class="shot lit">' + pic(p, "(min-width:1140px) 32vw, (min-width:700px) 48vw, 100vw") + "</span><" + H + ">" + esc(p.title) + "</" + H + ">" + (first(p) ? "<p>" + first(p) + "</p>" : "") + (has(p.status) ? "<small>" + esc(p.status) + "</small>" : "") + "</a>"; }).join("") + "</div>" + links;
+      if (L === "grid") return top(s, c) + '<div class="plates">' + l.map(function (p) { return '<a data-morph href="' + projectUrl(p) + '"><span class="shot lit">' + pic(p, "(min-width:1140px) 32vw, (min-width:700px) 48vw, 100vw") + "</span><" + H + ">" + esc(p.title) + "</" + H + ">" + (first(p) ? "<p>" + first(p) + "</p>" : "") + (has(p.status) || has(p.kind) ? "<small>" + esc(p.status || p.kind) + "</small>" : "") + "</a>"; }).join("") + "</div>" + links;
       return top(s, c) + '<div class="rooms">' + l.map(function (p) {
         var n = mark(p, c) + (first(p) ? "<p>" + first(p) + "</p>" : "") + stages(p);
         return '<article class="exhibit' + (p.title.length > 20 ? " long" : "") + '" style="--n:' + Math.max(8, p.title.length) + '" id="' + esc(p.id) + '"><a data-morph href="' + projectUrl(p) + '"><span class="shot lit">' + pic(p, "(min-width:700px) 75vw, 100vw") + "</span><" + H + ">" + esc(p.title) + "</" + H + "></a>" + (n ? '<div class="exhibit-notes">' + n + "</div>" : "") + "</article>";
@@ -398,7 +401,7 @@
   T.articles = {
     says: "Blog articles, newest first.",
     layouts: { "front-page": "the blog itself: a cover story, filters, search and everything else", magazine: "covers of different sizes", journal: "one large story with headlines beside it", pair: "two columns of stories", headlines: "titles only" },
-    fields: { category: "line", only: "only", limit: "number", links: LINKS },
+    fields: { category: "points", only: "only", limit: "number", links: LINKS },
     item: { "slug!": "id", "title!": "line", "date!": "date", category: "line", "summary!": "line", tags: "points", image: "image", art: "image", draft: "flag", hidden: "flag" }, from: "blog/index.json#articles",
     draw: function (s, c, L) {
       var l = articles(c); if (has(s.category)) l = l.filter(function (a) { return list(s.category).indexOf(a.category) >= 0; });
@@ -549,11 +552,11 @@
     says: "Your email address and the reasons people might write. Uses the visitor's own email app; nothing is collected.",
     layouts: { ways: "the address large, then each reason" },
     fields: { items: "items", from: "from" },
-    item: { "id!": "id", "title!": "line", text: "line", subject: "line", email: "line", hidden: "flag" }, from: "contact.json#reasons",
+    item: { "id!": "id", "title!": "line", text: "line", subject: "line", body: "text", button: "line", email: "line", hidden: "flag" }, from: "contact.json#reasons",
     draw: function (s, c) {
       var e = String(c.site.email || "").trim(), l = taken(s, c, "contact").filter(function (q) { return has(q.title) && (has(q.email) || e); });
       if (!e && !l.length) return no("no email address yet");
-      return { bare: true, html: (e ? '<p><a class="mail" href="mailto:' + esc(e) + '">' + esc(e).replace("@", "<wbr>@") + "</a></p>" : "") + (l.length ? '<h2 class="vh">Reasons to write</h2><div class="ways">' + l.map(function (q) { return '<div id="' + esc(q.id) + '"><h3>' + esc(q.title) + "</h3><p>" + inline(q.text || "", c) + '</p><a class="link" href="mailto:' + esc(q.email || e) + "?subject=" + encodeURIComponent(q.subject || q.title) + '">Email about this</a></div>'; }).join("") + "</div>" : "") };
+      return { bare: true, html: (e ? '<p><a class="mail" href="mailto:' + esc(e) + '">' + esc(e).replace("@", "<wbr>@") + "</a></p>" : "") + (l.length ? '<h2 class="vh">Reasons to write</h2><div class="ways">' + l.map(function (q) { return '<div id="' + esc(q.id) + '"><h3>' + esc(q.title) + "</h3><p>" + inline(q.text || "", c) + '</p><a class="link" href="mailto:' + esc(q.email || e) + "?subject=" + encodeURIComponent(q.subject || q.title) + (has(q.body) ? "&amp;body=" + encodeURIComponent(list(q.body).filter(has).join("\n\n")) : "") + '">' + esc(q.button || "Email about this") + "</a></div>"; }).join("") + "</div>" : "") };
     }
   };
 
@@ -625,7 +628,7 @@
     var all = live(c.list("projects.json#projects"), c).filter(function (p) { return has(p.id) && has(p.title); }), i = all.map(function (p) { return p.id; }).indexOf(id), p = all[i];
     if (!p) return { title: "Project not found", html: '<div class="missing"><h1>That project is not here</h1><p>It may have been renamed.</p><a class="btn" href="projects.html">See all projects</a></div>' };
     var row = function (t, v) { return has(v) ? "<section><h2>" + t + "</h2>" + words(v, c) + "</section>" : ""; }, n = all.length > 1 ? all[(i + 1) % all.length] : null, links = actions(p.links, c);
-    var facts = row("What it is", p.description) + row("Why it exists", p.purpose) + row("Built with", has(p.technologies) ? list(p.technologies).filter(has).join(", ") : "") + row("Where it is going", p.goals);
+    var facts = row("Type", p.kind) + row("What it is", p.description) + row("Why it exists", p.purpose) + (has(p.features) ? "<section><h2>Features</h2>" + points(p.features, c) + "</section>" : "") + row("Built with", has(p.technologies) ? list(p.technologies).filter(has).join(", ") : "") + row("Where it is going", p.goals);
     var stage = has(p.status) || links ? '<div class="case-stage">' + (has(p.status) ? "<h2>Development</h2>" + stages(p) : "") + links + "</div>" : "";
     var more = [{ id: "progress", type: "timeline", layout: "list", title: "Progress so far", items: p.progress }, { id: "video", type: "video", layout: "wide", video: p.video }, { id: "screenshots", type: "gallery", layout: "mosaic", title: "Screenshots", images: p.screenshots }].concat(list(p.sections));
     return {

@@ -1,11 +1,11 @@
 {
   "seo": {
     "title": "Contact",
-    "description": "Contact Chris Legend of Shadows about business, creative collaborations and projects."
+    "description": "Email Chris Legend of Shadows about a website you want built, music collaboration, a creative project or anything else, and find him on social media."
   },
   "opening": {
     "title": ["Connect with Chris"],
-    "text": "Write to me by ordinary email. There are no forms here, and nothing about you is collected.",
+    "text": "Write to me by ordinary email. Each button opens your own email app with the subject filled in. There are no forms here, and nothing about you is collected.",
     "image": {
       "src": "assets/img/art/contact-booth.webp",
       "alt": "A lit phone box stands in the rain at night while a hooded figure with a lantern walks up to it"
@@ -27,24 +27,33 @@
   ],
   "reasons": [
     {
-      "id": "business",
-      "title": "Business inquiries",
-      "text": "Opportunities, partnerships and professional questions.",
-      "subject": "Business inquiry",
+      "id": "website",
+      "title": "Website building",
+      "text": "Need a website? Tell me what kind of website you want, what it should accomplish, the features you need, and any ideas or examples.",
+      "subject": "Website Building Inquiry",
+      "body": ["Hi Chris,", "What kind of website I want:", "What I want it to accomplish:", "Features I need:", "Ideas or examples I want to share:"],
+      "button": "Email me about your website",
+      "email": ""
+    },
+    {
+      "id": "general",
+      "title": "General inquiries",
+      "text": "Questions, opportunities, or just saying hello.",
+      "subject": "General inquiry",
+      "email": ""
+    },
+    {
+      "id": "music",
+      "title": "Music collaboration",
+      "text": "Ideas for working on music together.",
+      "subject": "Music collaboration",
       "email": ""
     },
     {
       "id": "creative",
-      "title": "Creative collaborations",
-      "text": "Music, writing, visuals, or an idea that needs a second mind.",
-      "subject": "Creative collaboration",
-      "email": ""
-    },
-    {
-      "id": "projects",
-      "title": "Project inquiries",
-      "text": "Questions about something in the portfolio, or a project you want to start.",
-      "subject": "Project inquiry",
+      "title": "Creative projects",
+      "text": "Writing, visuals, or an idea that needs a second mind.",
+      "subject": "Creative project inquiry",
       "email": ""
     }
   ]

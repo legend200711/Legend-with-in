@@ -1,27 +1,86 @@
 {
   "seo": {
-    "title": "A Song for the Moment",
-    "description": "Music from Chris Legend of Shadows for pain, depression, anxiety, healing, hope, strength and never giving up."
+    "title": "My music",
+    "description": "The music of Chris Legend of Shadows: songs made with AI-assisted tools from his own life experiences, emotions, struggles and stories. Listen on Spotify, YouTube, YouTube Music and more."
   },
-  "opening": { "title": ["A Song for the Moment"] },
+  "opening": {
+    "title": ["My music"],
+    "text": "My life through song."
+  },
   "sections": [
     {
       "id": "moods",
       "type": "moods",
       "layout": "sky",
-      "intro": "Choose how it feels. The weather changes with you.",
+      "intro": "Songs connected to mental health. Choose how it feels and the weather changes with you.",
       "from": "moods",
       "prompt": "A song of yours for each feeling: the title, why it fits, and a Spotify or YouTube link, or an mp3 in assets/audio."
+    },
+    {
+      "id": "story",
+      "type": "text",
+      "layout": "statement",
+      "text": ["I use AI-assisted music creation as a creative tool to turn my personal life experiences, emotions, struggles, and stories into music. The songs have personal meaning behind them."]
     },
     {
       "id": "featured",
       "type": "music",
       "layout": "records",
-      "title": "Featured music",
+      "title": "Featured songs",
       "image": { "src": "assets/img/art/hobby-turntable.webp", "alt": "A record spinning on a turntable in blue light" },
       "from": "featured",
-      "links": [{"label": "Where to listen", "url": "community.html#listen"}],
-      "prompt": "Your featured songs: title, a line about each, and where to listen."
+      "prompt": "Your featured songs: title, a line about what each is about, and where to listen."
+    },
+    {
+      "id": "how-its-made",
+      "type": "text",
+      "layout": "split",
+      "title": "How my music is made",
+      "text": [
+        "The experiences, emotions and stories in these songs are mine. AI-assisted music tools help me bring the musical ideas to life.",
+        "These songs are made with AI-assisted tools. They are not traditionally recorded or performed."
+      ],
+      "prompt": "Add your own songwriting and creative process: where an idea starts, what you write yourself, and how you use AI to shape it."
+    },
+    {
+      "id": "journey",
+      "type": "image-text",
+      "layout": "overlap",
+      "title": "My music journey",
+      "text": [],
+      "image": { "src": "assets/img/art/hobby-headphones.webp", "alt": "Headphones resting in blue light" },
+      "prompt": "How music became part of your life, and why you started creating your own."
+    },
+    {
+      "id": "releases",
+      "type": "music",
+      "layout": "list",
+      "title": "Albums and releases",
+      "from": "releases",
+      "prompt": "Each album, EP or single: title, release date, a line about it, and where to listen."
+    },
+    {
+      "id": "milestones",
+      "type": "timeline",
+      "layout": "spine",
+      "title": "Music milestones",
+      "from": "milestones",
+      "prompt": "A music milestone: a release, a number of streams, a first. Only what really happened, with the date."
+    },
+    {
+      "id": "listen",
+      "type": "social",
+      "layout": "mosaic",
+      "title": "Listen everywhere",
+      "groups": ["music"]
+    },
+    {
+      "id": "collaborate",
+      "type": "call-to-action",
+      "layout": "quiet",
+      "title": "Music collaboration",
+      "text": ["Have an idea for working on music together? Send me an email."],
+      "links": [{"label": "Email me about music", "url": "mailto:?subject=Music%20collaboration"}]
     }
   ],
   "moods": [
@@ -57,5 +116,7 @@
       "songs": []
     }
   ],
-  "featured": []
+  "featured": [],
+  "releases": [],
+  "milestones": []
 }
