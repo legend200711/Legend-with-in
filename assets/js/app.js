@@ -74,18 +74,30 @@
   }
 
   /* ---------- reusable pieces ---------- */
+  /* One chapter on screen at a time, like turning pages. Each has its own address: about.html#music */
   function chapters(el, list, file) {
-    var out = visible(list).map(function (c) {
+    list = visible(list);
+    var id = function (c) { return "read-" + c.id; };
+    el.innerHTML = '<div class="reader"><nav class="index" aria-label="Chapters">' + list.map(function (c) { return '<a href="#' + esc(c.id) + '">' + esc(c.title) + "</a>"; }).join("") + '</nav><div class="pages">' + list.map(function (c, i) {
       var body = draftTag(c) + paras(c.body), need = c.prompt ? todo(c.prompt, file) : "";
       if (has(c.points)) body += '<ul class="bullets">' + c.points.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>";
       (c.photos || []).forEach(function (p) { if (has(p.src)) body += '<figure><img src="' + esc(safeUrl(p.src)) + '" alt="' + esc(p.alt) + '" loading="lazy">' + (has(p.caption) ? "<figcaption>" + esc(p.caption) + "</figcaption>" : "") + "</figure>"; });
       if (!body && !need) body = '<p class="muted">This chapter is still being written.</p>';
-      return '<section class="chapter" id="' + esc(c.id) + '"><h2>' + esc(c.title) + "</h2>" + body + need + "</section>";
-    }).join("");
-    el.innerHTML = '<div class="chapters"><nav class="index" aria-label="On this page">' + visible(list).map(function (c) { return '<a href="#' + esc(c.id) + '">' + esc(c.title) + "</a>"; }).join("") + "</nav><div>" + out + "</div></div>";
-    var links = $$(".index a", el);
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { if (a.hash === "#" + e.target.id) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); }); }); }, { rootMargin: "-25% 0px -65%" });
-    $$(".chapter", el).forEach(function (s) { io.observe(s); });
+      var a = list[i - 1], b = list[i + 1];
+      return '<section class="chapter" id="' + esc(id(c)) + '" tabindex="-1" hidden><p class="muted count">' + (i + 1) + " of " + list.length + "</p><h2>" + esc(c.title) + "</h2>" + body + need +
+        '<div class="turn">' + (a ? '<a class="btn" href="#' + esc(a.id) + '">Back</a>' : "") + (b ? '<a class="btn solid" href="#' + esc(b.id) + '">Next: ' + esc(b.title) + "</a>" : "") + "</div></section>";
+    }).join("") + "</div></div>";
+    var links = $$(".index a", el), pages = $$(".chapter", el);
+    function show(h, move) {
+      var n = list.findIndex(function (c) { return c.id === h; }); if (n < 0) { if (move && h) return; n = 0; }
+      pages.forEach(function (p, i) { p.hidden = i !== n; });
+      links.forEach(function (a, i) { if (i === n) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+      var bar = $(".index", el); bar.scrollLeft = links[n].offsetLeft - bar.clientWidth / 2 + links[n].offsetWidth / 2;
+      if (move) { $(".reader", el).scrollIntoView(); pages[n].focus({ preventScroll: true }); }
+      countTodos();
+    }
+    addEventListener("hashchange", function () { show(location.hash.slice(1), true); });
+    var start = location.hash.slice(1); show(start, list.some(function (c) { return c.id === start; }));
   }
 
   function timeline(el, list, file, name) {
@@ -195,7 +207,7 @@
         var t = d.themes[i], s = (t.songs || []).filter(function (x) { return has(x.title); });
         b.forEach(function (x, j) { x.setAttribute("aria-selected", j === i); x.tabIndex = j === i ? 0 : -1; });
         p.setAttribute("aria-labelledby", b[i].id);
-        p.innerHTML = "<h3>" + esc(t.line) + "</h3>" + (s.length ? '<ul class="tracks">' + s.map(track).join("") + "</ul>" : todo("A song of yours for " + t.name.toLowerCase() + ": the title, why it fits, and a Spotify or YouTube link (or an mp3 in assets/audio).", "songs.json") || '<p class="muted">Songs for this moment are on the way.</p>');
+        p.innerHTML = "<h2>" + esc(t.line) + "</h2>" + (s.length ? '<ul class="tracks">' + s.map(track).join("") + "</ul>" : todo("A song of yours for " + t.name.toLowerCase() + ": the title, why it fits, and a Spotify or YouTube link (or an mp3 in assets/audio).", "songs.json") || '<p class="muted">Songs for this moment are on the way.</p>');
         if (focus) b[i].focus(); TLW_storm.weather(t.storm); syncPlay(); countTodos();
       }
       b.forEach(function (x, i) { x.onclick = function () { pick(i); }; x.onkeydown = function (e) { var k = { ArrowRight: i + 1, ArrowLeft: i - 1 }[e.key]; if (k !== undefined) { e.preventDefault(); pick((k + b.length) % b.length, true); } }; });
@@ -225,10 +237,10 @@
       var l = visible(d.offers);
       el.innerHTML = l.map(function (o) {
         var ex = (o.projects || []).map(function (p) { return '<a href="projects.html#' + esc(p.id) + '">' + esc(p.title) + "</a>"; }).join(", ");
-        return '<article class="offer" id="' + esc(o.id) + '"><div><h2>' + esc(o.title) + '</h2></div><div>' + draftTag(o) + paras(o.description) + '<h3>What I can help with</h3><ul class="bullets">' + o.help.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" +
+        return '<details class="proj" name="offer" id="' + esc(o.id) + '"><summary>' + art(o.title, { w: 300, h: 224 }) + "<h2>" + esc(o.title) + '</h2><i class="plus"></i></summary><div class="offer-body">' + draftTag(o) + paras(o.description) + '<h3>What I can help with</h3><ul class="bullets">' + o.help.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" +
           (has(o.experience) ? "<h3>Relevant experience</h3>" + paras(o.experience) : SITE.previewMode ? "<h3>Relevant experience</h3>" + todo("What you have actually done in this area. Only list what you can stand behind.", "offers.json") : "") +
           (ex ? "<h3>Project examples</h3><p>" + ex + "</p>" : SITE.previewMode ? "<h3>Project examples</h3>" + todo("Projects that show this, by their id from projects.json.", "offers.json") : "") +
-          '<p style="margin-top:22px"><a href="contact.html#' + esc(o.contact || "business") + '">Ask about ' + esc(o.title.charAt(0) === "A" && o.title.charAt(1) === "I" ? o.title : o.title.charAt(0).toLowerCase() + o.title.slice(1)) + "</a></p></div></article>";
+          '<p style="margin-top:22px"><a href="contact.html#' + esc(o.contact || "business") + '">Ask about ' + esc(o.title.charAt(0) === "A" && o.title.charAt(1) === "I" ? o.title : o.title.charAt(0).toLowerCase() + o.title.slice(1)) + "</a></p></div></details>";
       }).join("") || '<p class="lead">Details are being confirmed. <a href="contact.html">Get in touch</a> to talk about an idea.</p>';
     }); },
     "blog-latest": function (el) { return posts().then(function (d) { el.innerHTML = d.posts.length ? postCard(d.posts[0], true) + '<div class="cards">' + d.posts.slice(1, 4).map(function (p) { return postCard(p); }).join("") + "</div>" : "<p>The first article is on its way.</p>"; }); },
@@ -333,7 +345,7 @@
   burger.onclick = function () { menu(!root.classList.contains("menu-open")); };
   addEventListener("keydown", function (e) { if (e.key === "Escape" && root.classList.contains("menu-open")) { menu(false); burger.focus(); } });
   nav.addEventListener("click", function (e) { if (e.target.closest("a")) menu(false); });
-  matchMedia("(min-width:1140px)").addEventListener("change", function () { menu(false); });
+  matchMedia("(min-width:700px)").addEventListener("change", function () { menu(false); });
   var up = $(".to-top");
   function onScroll() { top.classList.toggle("solid", scrollY > 40); up.classList.toggle("on", scrollY > innerHeight); if (pb) pb.classList.toggle("on", scrollY > 240); }
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
@@ -341,8 +353,10 @@
   function fxLabel() { $$(".fx-toggle").forEach(function (b) { b.textContent = TLW_storm.isStill() ? "Turn the storm effects on" : "Turn the storm effects off"; }); }
   $$(".fx-toggle").forEach(function (b) { b.onclick = function () { TLW_storm.setStill(!TLW_storm.isStill()); fxLabel(); }; }); fxLabel();
 
+  var here = $(".nav [aria-current]"), row = $(".nav ul"); if (here && row.scrollWidth > row.clientWidth) row.scrollLeft = here.offsetLeft - row.clientWidth / 2 + here.offsetWidth / 2;
+  $$(".door").forEach(function (d, i) { d.classList.add("pop"); d.style.setProperty("--d", (i % 4) * 70 + "ms"); });
   var rio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); rio.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8%" });
-  $$(".reveal").forEach(function (x) { rio.observe(x); });
+  $$(".reveal,.pop").forEach(function (x) { rio.observe(x); });
 
   load("site.json").then(function (s) {
     SITE = s;
@@ -357,6 +371,6 @@
     }));
   }).then(function () {
     countTodos(); root.classList.add("ready");
-    if (location.hash && !$(".proj")) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+    if (location.hash && !$(".proj,.reader")) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
   });
 })();

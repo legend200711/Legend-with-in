@@ -18,17 +18,17 @@
 <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="assets/fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/site.css?v=4">
 <script>document.documentElement.classList.add("js")</script>
-<script src="assets/js/storm.js" defer></script>
-<script src="assets/js/app.js" defer></script>
+<script src="assets/js/storm.js?v=4" defer></script>
+<script src="assets/js/app.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><svg viewBox="0 0 20 28" aria-hidden="true"><path d="M12 0L1 16h7L5 28 19 10h-8z" fill="#39ff88"/></svg>The Legend Within</a>
-    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span>Menu</span><i></i><i></i></button>
     <nav class="nav" id="nav" aria-label="Main">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -49,11 +49,11 @@
 
 <main id="main" tabindex="-1">
 <section class="stage page-head">
-  <div class="scene" data-storm="0.75" data-people="2"></div>
+  <div class="scene" data-storm="0.75" data-people="2" data-prop="heart"></div>
   <div class="wrap">
     <h1>YOU ARE NOT ALONE.</h1>
     <p class="lead">Two people in the same storm is already better than one.</p>
-    <div class="btns"><a class="btn reach" href="#support">Get support now</a><a class="btn" href="#letters">Read a letter</a></div>
+    <div class="btns"><a class="btn reach" href="#support">Get support now</a><a class="btn" href="letters.html">Read a letter</a></div>
   </div>
 </section>
 
@@ -72,22 +72,12 @@
   </div>
 </section>
 
-<section class="sec mid" id="letters">
+<section class="sec mid doors-sec">
   <div class="wrap">
-    <div class="head reveal">
-      <div><h2>Letters from the Shadows</h2><p>Messages of encouragement. Open the one you need.</p></div>
+    <div class="doors duo">
+      <a class="door c-ice" href="letters.html"><img src="assets/img/icons/letters.svg" alt="" width="120" height="120"><strong>Letters from the Shadows</strong><span>Open the one you need</span></a>
+      <a class="door c-blue" href="songs.html"><img src="assets/img/icons/songs.svg" alt="" width="120" height="120"><strong>A Song for the Moment</strong><span>Choose how it feels</span></a>
     </div>
-    <div data-view="letters"></div>
-  </div>
-</section>
-
-<section class="stage sec" id="songs" style="padding-top:clamp(64px,10vw,136px);padding-bottom:clamp(260px,34vw,420px)">
-  <div class="scene" data-storm="0.8" data-people="1" style="--horizon:.14;--fig:min(210px,44vw)"></div>
-  <div class="wrap">
-    <div class="head reveal">
-      <div><h2>A Song for the Moment</h2><p>Choose how it feels. The weather changes with you.</p></div>
-    </div>
-    <div data-view="songs"></div>
   </div>
 </section>
 
@@ -100,6 +90,10 @@
     <div data-view="blog-topic" data-topic="Mental Health Awareness"></div>
   </div>
 </section>
+
+<a class="next-page c-blue" href="projects.html">
+  <span class="wrap"><span><small>Next page</small>Projects</span><img src="assets/img/icons/projects.svg" alt="" width="120" height="120"></span>
+</a>
 </main>
 
 <footer class="foot">

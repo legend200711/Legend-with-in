@@ -107,6 +107,7 @@
     this.crowd = document.createElement("div"); this.crowd.className = "scene-people";
     el.setAttribute("aria-hidden", "true");
     el.append(this.sky, this.crowd, this.fxc);
+    if (el.dataset.prop) { var pr = new Image(); pr.className = "scene-prop"; pr.alt = ""; pr.src = "assets/img/icons/" + el.dataset.prop + ".svg"; el.append(pr); el.classList.add(+el.dataset.people > 1 ? "prop-over" : "prop-side"); }
     this.draw = makeGL(this.sky);
     if (!this.draw) el.classList.add("no-gl");
     this.ctx = this.fxc.getContext("2d");
@@ -140,9 +141,10 @@
     /* In a page header, the horizon sits just above the heading and the people fit the sky above it. */
     var h1 = this.el.parentElement.matches(".hero,.page-head") && this.el.parentElement.querySelector("h1,h2");
     if (h1) {
-      var gap = small ? 26 : 34, sky = h1.getBoundingClientRect().top - b.top - gap;
+      var gap = small ? 26 : 34, sky = h1.getBoundingClientRect().top - b.top - gap, over = this.el.classList.contains("prop-over"), bar = (document.querySelector(".top") || h1).offsetHeight + 20;
+      this.el.style.setProperty("--prop", (over ? Math.min(170, (sky - bar) * .36) : Math.min(230, (sky - bar) * .62, this.w * .34)).toFixed(0) + "px");
       this.el.style.setProperty("--horizon", (1 - sky / this.hh).toFixed(4));
-      this.el.style.setProperty("--fig", Math.max(110, Math.min(sky - 84, 520, this.w / (this.n * .34 + .1))).toFixed(0) + "px");
+      this.el.style.setProperty("--fig", Math.max(110, Math.min((sky - bar) * (over ? .62 : 1), 520, this.w / (this.n * .34 + .1))).toFixed(0) + "px");
     }
     this.hz = parseFloat(getComputedStyle(this.el).getPropertyValue("--horizon")) || .4;
   };

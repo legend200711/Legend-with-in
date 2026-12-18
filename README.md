@@ -99,7 +99,9 @@ It appears in the menu and footer of every page. A chat service would live in th
 
 ## What is where
 
-- `*.html`: one file per page, plus `article.html` (shows any blog article) and `404.html`
+- `index.html`: the front door, with a tile for every page. Each tile is one line starting `<a class="door`
+- `assets/img/icons`: the pictures on the tiles and in the page headers
+- `*.html`: one file per page, including `letters.html` and `songs.html`, plus `article.html` (shows any blog article) and `404.html`
 - `assets/css/site.css`: the whole design, with colours at the top
 - `assets/js/storm.js`: the lightning scene
 - `assets/js/app.js`: loads content, menus, gallery, blog, music player

@@ -18,17 +18,17 @@
 <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="assets/fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/site.css?v=4">
 <script>document.documentElement.classList.add("js")</script>
-<script src="assets/js/storm.js" defer></script>
-<script src="assets/js/app.js" defer></script>
+<script src="assets/js/storm.js?v=4" defer></script>
+<script src="assets/js/app.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><svg viewBox="0 0 20 28" aria-hidden="true"><path d="M12 0L1 16h7L5 28 19 10h-8z" fill="#39ff88"/></svg>The Legend Within</a>
-    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span>Menu</span><i></i><i></i></button>
     <nav class="nav" id="nav" aria-label="Main">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -49,7 +49,7 @@
 
 <main id="main" tabindex="-1">
 <section class="stage page-head">
-  <div class="scene" data-storm="1" data-people="1"></div>
+  <div class="scene" data-storm="1" data-people="1" data-prop="projects"></div>
   <div class="wrap">
     <h1>My work and projects</h1>
     <p class="lead">Every name has its own lightning. Open one to see what it is and where it stands.</p>
@@ -67,6 +67,10 @@
     <div class="split"><h2>Have a project in mind?</h2><div><p class="lead" style="color:inherit">Tell me what you are trying to build, or ask about something you saw here.</p><div class="btns"><a class="btn solid" href="contact.html#projects">Ask about a project</a><a class="btn" href="offer.html">See what I offer</a></div></div></div>
   </div>
 </section>
+
+<a class="next-page c-green" href="hobbies.html">
+  <span class="wrap"><span><small>Next page</small>Hobbies</span><img src="assets/img/icons/hobbies.svg" alt="" width="120" height="120"></span>
+</a>
 </main>
 
 <footer class="foot">
