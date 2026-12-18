@@ -1,0 +1,70 @@
+{
+  "categories": [
+    "My Life Experiences",
+    "Mental Health Awareness",
+    "Music and Creativity",
+    "AI and Technology",
+    "Gaming and Entertainment",
+    "Personal Thoughts",
+    "News and Announcements",
+    "Lessons I've Learned"
+  ],
+  "posts": [
+    {
+      "slug": "welcome-to-the-legend-within",
+      "title": "Welcome to The Legend Within",
+      "date": "2026-12-17",
+      "category": "News and Announcements",
+      "summary": "What this place is, what you will find here, and what it will never ask you for.",
+      "tags": [
+        "website",
+        "community"
+      ],
+      "image": "",
+      "imageAlt": "",
+      "draft": true
+    },
+    {
+      "slug": "how-to-be-there-for-someone",
+      "title": "How to be there for someone who is struggling",
+      "date": "2026-12-17",
+      "category": "Mental Health Awareness",
+      "summary": "You do not need perfect words. You need to ask, listen, and help them reach someone who can help.",
+      "tags": [
+        "support",
+        "listening"
+      ],
+      "image": "",
+      "imageAlt": "",
+      "draft": true
+    },
+    {
+      "slug": "peer-support-and-professional-care",
+      "title": "Peer support and professional care are different things",
+      "date": "2026-12-17",
+      "category": "Mental Health Awareness",
+      "summary": "What a friend or a community can give you, what it cannot, and when to bring in a professional.",
+      "tags": [
+        "support",
+        "community"
+      ],
+      "image": "",
+      "imageAlt": "",
+      "draft": true
+    },
+    {
+      "slug": "a-website-with-nothing-behind-it",
+      "title": "A website with nothing behind it",
+      "date": "2026-12-17",
+      "category": "AI and Technology",
+      "summary": "This site has no server code, no database and no accounts. Here is why that is a good thing for you.",
+      "tags": [
+        "website",
+        "technology"
+      ],
+      "image": "",
+      "imageAlt": "",
+      "draft": true
+    }
+  ]
+}

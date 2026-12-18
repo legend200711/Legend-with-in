@@ -1,0 +1,10 @@
+{
+  "checked": "2026-12-17",
+  "lines": [
+    { "action": "Call or text 988", "url": "https://988lifeline.org/", "detail": "988 Suicide & Crisis Lifeline, United States. Free, day and night, for any kind of emotional distress. You can also chat online. Veterans: call 988, then press 1." },
+    { "action": "Text HOME to 741741", "url": "https://www.crisistextline.org/", "detail": "Crisis Text Line, United States. Text with a trained volunteer counselor, day and night." },
+    { "action": "Call 911", "url": "", "detail": "When someone is in immediate danger in the United States. Elsewhere, use your local emergency number." },
+    { "action": "Call 1-800-662-4357", "url": "https://www.samhsa.gov/find-help/helplines/national-helpline", "detail": "SAMHSA National Helpline, United States. Referrals to local treatment and support groups for mental health and substance use." },
+    { "action": "Find a line in your country", "url": "https://findahelpline.com/", "detail": "Find A Helpline lists crisis lines around the world." }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "links": [
+    {
+      "platform": "TikTok",
+      "group": "social",
+      "url": "",
+      "handle": "",
+      "action": ""
+    },
+    {
+      "platform": "YouTube",
+      "group": "social",
+      "url": "",
+      "handle": "",
+      "action": ""
+    },
+    {
+      "platform": "Streaming channel",
+      "group": "social",
+      "url": "",
+      "handle": "",
+      "action": ""
+    },
+    {
+      "platform": "Spotify",
+      "group": "music",
+      "url": "",
+      "handle": "",
+      "action": ""
+    },
+    {
+      "platform": "YouTube Music",
+      "group": "music",
+      "url": "",
+      "handle": "",
+      "action": ""
+    },
+    {
+      "platform": "Apple Music",
+      "group": "music",
+      "url": "",
+      "handle": "",
+      "action": ""
+    },
+    {
+      "platform": "Community project",
+      "group": "community",
+      "url": "",
+      "handle": "",
+      "action": ""
+    }
+  ],
+  "greenHeartFamily": {
+    "body": []
+  }
+}
