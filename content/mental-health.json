@@ -1,0 +1,21 @@
+{
+  "chapters": [
+    { "id": "my-journey", "title": "My mental health journey", "body": [], "prompt": "Your story, at the depth you choose. It is fine to start with a few sentences and add more later." },
+    { "id": "why-it-matters", "title": "Why mental health awareness matters", "draft": true,
+      "body": ["People hide what hurts when they expect to be judged for it. Awareness changes what they expect. When struggling is something people can say out loud, they can ask for help sooner, and the people around them know how to answer.", "Talking about it will not fix everything. It opens the door to the things that can help: company, care, treatment and time."] },
+    { "id": "personal-experiences", "title": "Personal experiences", "body": [], "prompt": "Particular moments you want to share because they might help someone else feel less alone." },
+    { "id": "music-and-mental-health", "title": "Music and mental health", "draft": true,
+      "body": ["A song can say the thing you have not found words for. It can keep you company at three in the morning, and it can remind you that someone else has stood where you are standing.", "Music is support. It is not a replacement for care, and the two work well together."],
+      "prompt": "What music has done for you." },
+    { "id": "messages-of-hope", "title": "Messages of hope", "draft": true,
+      "points": ["A bad day, or a bad year, is not the whole story.", "Needing help does not make you weak or a burden.", "You can go slowly. Slowly still counts.", "You do not have to feel hopeful to take the next small step."] },
+    { "id": "if-you-are-struggling", "title": "If you are struggling", "draft": true,
+      "body": ["You do not have to explain it perfectly. \"I'm not okay and I don't want to be alone with it\" is enough to start a conversation."],
+      "points": ["Tell one person you trust how you are really doing.", "Contact a crisis line. You can do that even if you are not sure it is serious enough.", "Talk to a doctor, therapist or counselor about what has been going on.", "If you might act on thoughts of ending your life, or someone is in danger, call 911 or your local emergency number now."] },
+    { "id": "listening-sessions", "title": "Listening sessions", "body": [], "prompt": "What a listening session is, where and when it happens, and who it is for. Say clearly that it is peer support." },
+    { "id": "peer-support", "title": "Peer support and professional care", "draft": true,
+      "body": ["I'm not a licensed mental health professional. What I share here is peer support: one person speaking honestly with another.", "Peer support can offer company, understanding and encouragement. It cannot diagnose a condition, provide treatment, or keep someone safe in an emergency. Licensed professionals and crisis services do that work, and reaching out to them is a strong thing to do."] },
+    { "id": "help-others", "title": "Ways to help others", "draft": true,
+      "points": ["Ask directly how someone is, then let them answer without rushing to fix it.", "If you are worried about suicide, ask about it plainly. Asking does not put the idea in someone's head.", "Help them reach a crisis line or a professional, and offer to stay with them while they do.", "Check in again tomorrow, and next week.", "Look after yourself too. You can contact a crisis line for advice about someone else."] }
+  ]
+}

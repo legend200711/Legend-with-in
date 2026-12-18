@@ -1,0 +1,14 @@
+{
+  "featured": [
+    { "title": "", "note": "", "audio": "", "links": [{ "label": "Spotify", "url": "" }, { "label": "YouTube", "url": "" }] }
+  ],
+  "themes": [
+    { "id": "pain", "name": "Pain", "storm": 1, "line": "For when it hurts and you want someone to know it.", "songs": [{ "title": "", "note": "", "audio": "", "links": [{ "label": "Spotify", "url": "" }] }] },
+    { "id": "depression", "name": "Depression", "storm": 0.85, "line": "For the heavy days, when getting up is the whole achievement.", "songs": [] },
+    { "id": "anxiety", "name": "Anxiety", "storm": 0.7, "line": "For a mind that will not slow down.", "songs": [] },
+    { "id": "healing", "name": "Healing", "storm": 0.4, "line": "For getting better, at whatever speed it happens.", "songs": [] },
+    { "id": "hope", "name": "Hope", "storm": 0.05, "line": "For the first light after a long night.", "songs": [] },
+    { "id": "strength", "name": "Strength", "storm": 0.3, "line": "For standing back up.", "songs": [] },
+    { "id": "never-giving-up", "name": "Never giving up", "storm": 0.15, "line": "For the one who is still here.", "songs": [] }
+  ]
+}

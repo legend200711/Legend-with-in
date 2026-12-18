@@ -1,0 +1,90 @@
+{
+  "accomplishments": [
+    {
+      "title": "Music releases",
+      "when": "",
+      "body": [],
+      "prompt": "A release: title, date and where to hear it."
+    },
+    {
+      "title": "Creative milestones",
+      "when": "",
+      "body": [],
+      "prompt": "Something you made that you are proud of."
+    },
+    {
+      "title": "Spotify milestones",
+      "when": "",
+      "body": [],
+      "prompt": "A number you can show, with the date you reached it."
+    },
+    {
+      "title": "AI projects",
+      "when": "",
+      "body": [],
+      "prompt": "An AI project that reached a real stage, and which one."
+    },
+    {
+      "title": "Technology projects",
+      "when": "",
+      "body": [],
+      "prompt": "Something you built that works."
+    },
+    {
+      "title": "Website launches",
+      "when": "",
+      "body": [],
+      "prompt": "A site you put online, with its address."
+    },
+    {
+      "title": "Personal victories",
+      "when": "",
+      "body": [],
+      "prompt": "Something hard you got through."
+    },
+    {
+      "title": "Community milestones",
+      "when": "",
+      "body": [],
+      "prompt": "A moment your community shared."
+    }
+  ],
+  "goals": [
+    {
+      "title": "Music ambitions",
+      "when": "",
+      "body": [],
+      "prompt": "What you want to write, record or release next."
+    },
+    {
+      "title": "Mental health advocacy",
+      "when": "",
+      "body": [],
+      "prompt": "Who you want to reach, and how."
+    },
+    {
+      "title": "Creative development",
+      "when": "",
+      "body": [],
+      "prompt": "A skill or form you want to grow into."
+    },
+    {
+      "title": "Technology projects",
+      "when": "",
+      "body": [],
+      "prompt": "What you want to finish or launch."
+    },
+    {
+      "title": "Helping others",
+      "when": "",
+      "body": [],
+      "prompt": "What helping looks like in the next year."
+    },
+    {
+      "title": "Personal growth",
+      "when": "",
+      "body": [],
+      "prompt": "What you are working on in yourself."
+    }
+  ]
+}

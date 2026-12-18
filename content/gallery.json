@@ -1,0 +1,87 @@
+{
+  "categories": [
+    "Personal Life",
+    "Family and Friends",
+    "Music",
+    "Studio",
+    "Gaming",
+    "Technology",
+    "Special Moments",
+    "Accomplishments",
+    "Creative Projects"
+  ],
+  "photos": [
+    {
+      "src": "",
+      "alt": "",
+      "caption": "",
+      "date": "",
+      "category": "Personal Life",
+      "wide": true
+    },
+    {
+      "src": "",
+      "alt": "",
+      "caption": "",
+      "date": "",
+      "category": "Family and Friends",
+      "wide": false
+    },
+    {
+      "src": "",
+      "alt": "",
+      "caption": "",
+      "date": "",
+      "category": "Music",
+      "wide": false
+    },
+    {
+      "src": "",
+      "alt": "",
+      "caption": "",
+      "date": "",
+      "category": "Studio",
+      "wide": false
+    },
+    {
+      "src": "",
+      "alt": "",
+      "caption": "",
+      "date": "",
+      "category": "Gaming",
+      "wide": false
+    },
+    {
+      "src": "",
+      "alt": "",
+      "caption": "",
+      "date": "",
+      "category": "Technology",
+      "wide": true
+    },
+    {
+      "src": "",
+      "alt": "",
+      "caption": "",
+      "date": "",
+      "category": "Special Moments",
+      "wide": false
+    },
+    {
+      "src": "",
+      "alt": "",
+      "caption": "",
+      "date": "",
+      "category": "Accomplishments",
+      "wide": false
+    },
+    {
+      "src": "",
+      "alt": "",
+      "caption": "",
+      "date": "",
+      "category": "Creative Projects",
+      "wide": false
+    }
+  ]
+}

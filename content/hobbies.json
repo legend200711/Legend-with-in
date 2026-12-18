@@ -1,0 +1,108 @@
+{
+  "currentlyInto": [
+    {
+      "label": "Playing",
+      "value": "",
+      "prompt": "A game you are into right now."
+    },
+    {
+      "label": "Listening to",
+      "value": "",
+      "prompt": "An artist, album or song on repeat."
+    },
+    {
+      "label": "Building",
+      "value": "",
+      "prompt": "The project on your desk this week."
+    },
+    {
+      "label": "Learning",
+      "value": "",
+      "prompt": "A skill or tool you are picking up."
+    },
+    {
+      "label": "Watching",
+      "value": "",
+      "prompt": "A show, film or channel."
+    }
+  ],
+  "hobbies": [
+    {
+      "title": "Gaming",
+      "text": "",
+      "prompt": "The games you play, and who with.",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Livestreaming",
+      "text": "",
+      "prompt": "What you stream and where people can watch.",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Music",
+      "text": "",
+      "prompt": "What you listen to when you are not making it.",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "AI experimentation",
+      "text": "",
+      "prompt": "What you have been trying lately.",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Computer technology",
+      "text": "",
+      "prompt": "The hardware or setups you enjoy.",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Programming",
+      "text": "",
+      "prompt": "What you like building for its own sake.",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Website development",
+      "text": "",
+      "prompt": "Sites you have made or want to make.",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Photography",
+      "text": "",
+      "prompt": "What you like to photograph.",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Creative projects",
+      "text": "",
+      "prompt": "Side projects that do not fit anywhere else.",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Learning new things",
+      "text": "",
+      "prompt": "What you are teaching yourself.",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Friends and community",
+      "text": "",
+      "prompt": "How you like to spend time together.",
+      "image": "",
+      "imageAlt": ""
+    }
+  ]
+}
