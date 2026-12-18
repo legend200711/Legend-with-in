@@ -577,6 +577,17 @@
       ]
     },
     {
+      "id": "showcase-cards",
+      "type": "showcase",
+      "layout": "cards",
+      "title": "Neat cards",
+      "items": [
+        { "title": "One", "text": "Cards in an even grid.", "art": { "src": "assets/img/art/hobby-code.webp", "alt": "" } },
+        { "title": "Two", "text": "For services and short lists.", "art": { "src": "assets/img/art/story-facade.webp", "alt": "" } },
+        { "title": "Three", "text": "Each with a small picture.", "art": { "src": "assets/img/art/hobby-keyboard.webp", "alt": "" } }
+      ]
+    },
+    {
       "id": "chapters-stack",
       "type": "chapters",
       "layout": "stack",

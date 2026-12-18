@@ -64,6 +64,16 @@
       "image": "assets/img/art/hobby-turntable.webp"
     },
     {
+      "id": "ai-creativity",
+      "file": "ai-creativity.html",
+      "content": "ai-creativity.json",
+      "menu": "AI & creativity",
+      "headline": "My ideas. My imagination.",
+      "note": "AI brings them to life",
+      "image": "assets/img/art/hobby-network.webp",
+      "voice": "tech"
+    },
+    {
       "id": "services",
       "file": "offer.html",
       "content": "services.json",
