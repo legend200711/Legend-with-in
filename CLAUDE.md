@@ -1,6 +1,6 @@
 # The Legend Within: how to work on this site
 
-The personal website and blog of Chris Legend of Shadows. Chris edits it by telling you what to add. He often works from a tablet, so do the work yourself and explain it in plain words.
+The personal website and blog of Chris Legend of Shadows. It introduces Chris himself, built on four parts of who he is: **the person** (About), **mental health advocacy**, **his AI-assisted music**, and **website building** (people email him to have a site made). It is not a company site or a social network. Chris edits it by telling you what to add. He often works from a tablet, so do the work yourself and explain it in plain words.
 
 Every word, picture and link lives in `content/`. The pages build themselves from those files. Adding something almost never means touching HTML, CSS or JavaScript.
 
@@ -24,20 +24,25 @@ Every word, picture and link lives in `content/`. The pages build themselves fro
 | A goal | `content/achievements.json` | `goals` |
 | A number (streams, releases) | `content/achievements.json` | `numbers` |
 | A project, its status, a screenshot | `content/projects.json` | `projects` |
+| A website I built (portfolio) | `content/projects.json` | `projects`, with `"kind": "Website"`, `features` and a screenshot in `assets/img/projects/` |
 | A blog article | `content/blog/my-article.md` and `content/blog/index.json` | `articles` |
 | Photographs, a photo category | `content/memories.json` | `photos`, `categories` |
+| Website-building page words | `content/services.json` | `sections` |
 | A service I offer | `content/services.json` | `services` |
+| A reason to email me | `content/contact.json` | `reasons` |
 | A hobby, what I am into now | `content/hobbies.json` | `hobbies`, `currently` |
 | Mental health writing, crisis lines | `content/mental-health.json` | `sections`, `support` |
 | A letter | `content/letters.json` | `letters` |
-| A song | `content/songs.json` | `moods` (one per feeling), `featured` |
+| A song | `content/songs.json` | `featured`, and under one of the `moods` if it fits a feeling |
+| An album, EP or single | `content/songs.json` | `releases` |
+| A music milestone | `content/songs.json` | `milestones` |
 | TikTok, Spotify and other links, my email | `content/site-settings.json` | `social`, `email` |
 | The Green Heart Family | `content/community.json` | `sections`, `green-heart-family` |
 | My portrait | `content/home.json` | `sections`, `world`, `image` |
 | My character on the homepage cover | `content/home.json` | `opening`, `character` (tall, see-through PNG or WebP) |
 | Order or names in the menu | `content/site-settings.json` | `pages` |
 
-The page files are `home`, `about`, `mental-health`, `letters`, `songs`, `projects`, `hobbies`, `services`, `blog/index`, `memories`, `achievements`, `community` and `contact`. Three addresses have older names: `offer.html` is services, `gallery.html` is memories, `accomplishments.html` is achievements.
+The page files are `home`, `about`, `mental-health`, `letters`, `songs`, `projects`, `hobbies`, `services`, `blog/index`, `memories`, `achievements`, `community` and `contact`. Four addresses have older names: `offer.html` is Website building (services), `songs.html` is Music, `gallery.html` is memories, `accomplishments.html` is achievements.
 
 `content/GUIDE.md` has an example of every entry and every section to copy from.
 
@@ -70,6 +75,10 @@ A section, list entry, button or page with nothing in it is not shown, and the s
 - `"hidden": true` switches something off without deleting it.
 - `"prompt"` is a note about what belongs there. It is never shown. `node tools/check.js --questions` lists them all: use it to interview Chris when he wants to fill in his story.
 
+## Email
+
+Chris's address is `email` in `content/site-settings.json` (Nthntjrn@gmail.com). Never change it unless he asks. In any link, write `mailto:?subject=Website%20Building%20Inquiry` without the address: the site fills it in. Website-building buttons always use the subject `Website Building Inquiry`.
+
 ## Rules
 
 - **Never invent anything about Chris**: no experiences, dates, names, numbers, achievements, qualifications or project details. Use only what he tells you. If something is missing, ask, or leave the field empty.
@@ -78,6 +87,7 @@ A section, list entry, button or page with nothing in it is not shown, and the s
 - Ask before publishing photographs or names of other people. Phone photos can contain the exact place they were taken: the check warns you, and `node tools/check.js --clean-photos` removes it.
 - Never use a stock or generated picture as if it were Chris or his family. The scenes in `assets/img/art` are artwork, and the footer says so.
 - Never say a project is released or finished unless Chris says so.
+- His music is made with AI-assisted tools. Never describe it as traditionally recorded or performed.
 - No server, database, Firebase, Supabase, accounts, registration, login, comments, contact form or tracking. HTML, CSS, plain JavaScript and the files in `content/` only. No frameworks and no build step.
 - Do not rewrite or reformat files the request is not about.
 

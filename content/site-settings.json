@@ -18,8 +18,8 @@
       "file": "index.html",
       "content": "home.json",
       "menu": "Home",
-      "headline": "The Legend Within",
-      "note": "The entrance",
+      "headline": "Meet Chris",
+      "note": "Legend of Shadows",
       "image": "assets/img/art/home-storm-dark.webp",
       "next": false
     },
@@ -28,8 +28,8 @@
       "file": "about.html",
       "content": "about.json",
       "menu": "About",
-      "headline": "The human behind the legend",
-      "note": "My story",
+      "headline": "Meet the person",
+      "note": "My life, experiences and interests",
       "image": "assets/img/art/about-doorway.webp",
       "focus": "50% 66%"
     },
@@ -38,8 +38,8 @@
       "file": "mental-health.html",
       "content": "mental-health.json",
       "menu": "Mental health",
-      "headline": "You are not alone",
-      "note": "Support and honest talk",
+      "headline": "My mental health journey",
+      "note": "Why mental health awareness matters to me",
       "image": "assets/img/art/light-dock.webp"
     },
     {
@@ -52,49 +52,26 @@
       "image": "assets/img/art/letters-desk.webp",
       "place": "footer",
       "under": "mental-health",
-      "next": "songs"
+      "next": "mental-health"
     },
     {
       "id": "songs",
       "file": "songs.html",
       "content": "songs.json",
-      "menu": "Songs",
-      "headline": "A Song for the Moment",
-      "note": "Music",
-      "image": "assets/img/art/home-storm-lit.webp",
-      "place": "footer",
-      "under": "mental-health",
-      "next": "letters"
-    },
-    {
-      "id": "projects",
-      "file": "projects.html",
-      "content": "projects.json",
-      "menu": "Projects",
-      "headline": "The creator's laboratory",
-      "note": "AI and technology projects",
-      "image": "assets/img/art/lab-hall.webp",
-      "voice": "tech"
-    },
-    {
-      "id": "hobbies",
-      "file": "hobbies.html",
-      "content": "hobbies.json",
-      "menu": "Hobbies",
-      "headline": "Beyond the shadows",
-      "note": "Hobbies",
-      "image": "assets/img/art/hobby-controller.webp"
+      "menu": "Music",
+      "headline": "My music",
+      "note": "My life through song",
+      "image": "assets/img/art/hobby-turntable.webp"
     },
     {
       "id": "services",
       "file": "offer.html",
       "content": "services.json",
-      "menu": "What I offer",
-      "headline": "Let's create something",
-      "note": "What I offer",
-      "image": "assets/img/art/hobby-microphone.webp",
-      "voice": "tech",
-      "focus": "50% 25%"
+      "menu": "Website building",
+      "headline": "Need a website?",
+      "note": "Let's bring your idea to life",
+      "image": "assets/img/art/story-facade.webp",
+      "voice": "tech"
     },
     {
       "id": "blog",
@@ -102,26 +79,45 @@
       "content": "blog/index.json",
       "menu": "Blog",
       "headline": "Stories from the Shadows",
-      "note": "Articles",
+      "note": "My thoughts and experiences",
       "image": "assets/img/art/story-open-door.webp"
     },
     {
-      "id": "memories",
-      "file": "gallery.html",
-      "content": "memories.json",
-      "menu": "Memories",
-      "headline": "The visual vault",
-      "note": "Photographs and memories",
-      "image": "assets/img/art/memories-darkroom.webp"
+      "id": "projects",
+      "file": "projects.html",
+      "content": "projects.json",
+      "menu": "Projects",
+      "headline": "The creator's laboratory",
+      "note": "What I am building",
+      "image": "assets/img/art/lab-hall.webp",
+      "voice": "tech"
     },
     {
       "id": "achievements",
       "file": "accomplishments.html",
       "content": "achievements.json",
       "menu": "Achievements",
-      "headline": "The legacy",
-      "note": "Milestones and goals",
+      "headline": "Accomplishments and goals",
+      "note": "What I have done and where I am going",
       "image": "assets/img/art/legacy-stairs.webp"
+    },
+    {
+      "id": "hobbies",
+      "file": "hobbies.html",
+      "content": "hobbies.json",
+      "menu": "Hobbies",
+      "headline": "Beyond the shadows",
+      "note": "My other interests",
+      "image": "assets/img/art/hobby-controller.webp"
+    },
+    {
+      "id": "memories",
+      "file": "gallery.html",
+      "content": "memories.json",
+      "menu": "Memories",
+      "headline": "Photographs and memories",
+      "note": "Moments worth keeping",
+      "image": "assets/img/art/memories-darkroom.webp"
     },
     {
       "id": "community",
@@ -130,15 +126,16 @@
       "menu": "Community",
       "headline": "The people along the way",
       "note": "Community and social",
-      "image": "assets/img/art/community-table.webp"
+      "image": "assets/img/art/community-table.webp",
+      "place": "footer"
     },
     {
       "id": "contact",
       "file": "contact.html",
       "content": "contact.json",
       "menu": "Contact",
-      "headline": "Say hello",
-      "note": "Contact",
+      "headline": "Let's talk",
+      "note": "Email and social media",
       "image": "assets/img/art/contact-booth.webp",
       "focus": "50% 46%",
       "next": false

@@ -1,12 +1,14 @@
 /* WHAT I OFFER: an agency poster. Flat colour and heavy type. */
 .pitch{background:var(--electric);min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:var(--s5);padding:calc(var(--bar) + 4svh) var(--gut) var(--s4);view-transition-name:page-hero}
 .pitch h1{font-weight:900;font-stretch:125%;font-size:clamp(3rem,15.4vw,15.5rem);line-height:.8;letter-spacing:-.045em;margin-left:-.04em}
-/* each line is sized to fill the width of the poster */
+/* each line is sized to fill the width of the poster (app.js measures them); these are the sizes before it does */
 .pitch h1 span{display:block;white-space:nowrap;letter-spacing:-.02em}
-.pitch h1 span:nth-child(1){font-size:35.4vw}.pitch h1 span:nth-child(2){font-size:27.8vw}.pitch h1 span:nth-child(3){font-size:17.1vw}
+.pitch h1 span:nth-child(1){font-size:13.6vw}.pitch h1 span:nth-child(2){font-size:11.6vw}.pitch h1 span:nth-child(3){font-size:15.2vw}
+.pitch h1 span:nth-child(n+2){color:var(--black)}
+.pitch h1 span+span{margin-top:.08em}
 .pitch-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px 48px}
 .pitch-foot p{font:500 var(--t-l)/1.4 var(--sans);max-width:30ch;margin:0}
-@media(min-aspect-ratio:6/5){.pitch h1 span:nth-child(n){display:inline;font-size:min(14.6vw,30svh)}.pitch h1 span:nth-child(3){display:block;text-align:right}}
 .top::before{display:none}
 .top:not(.solid) .nav a::after{background:#fff}
 .pitch :focus-visible{outline-color:#fff}
+@media(max-aspect-ratio:6/5){.pitch{min-height:min(100svh,620px)}}

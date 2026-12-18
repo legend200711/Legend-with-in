@@ -5,7 +5,7 @@
   },
   "opening": {
     "title": ["Beyond", "the shadows"],
-    "text": "Games, streams, code for fun, and the people who make it better.",
+    "text": "My other interests: games, streams, technology, music, photography, and whatever I am learning next.",
     "image": {
       "src": "assets/img/art/hobby-controller.webp",
       "alt": "A game controller with glowing blue and green controls"
@@ -46,7 +46,7 @@
       "art": { "src": "assets/img/art/hobby-turntable.webp", "alt": "" }
     },
     {
-      "title": "AI experimentation",
+      "title": "AI development",
       "text": "",
       "prompt": "What you have been trying lately.",
       "image": { "src": "", "alt": "" },

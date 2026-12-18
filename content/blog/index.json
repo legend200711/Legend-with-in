@@ -1,26 +1,28 @@
 {
   "seo": {
     "title": "Stories from the Shadows",
-    "description": "Articles by Chris Legend of Shadows on life, mental health, music, AI and technology, gaming and lessons learned."
+    "description": "The blog of Chris Legend of Shadows: personal life, mental health, music, website building, AI and technology, gaming, life lessons and creative projects."
   },
   "opening": { "title": ["Stories from the Shadows"] },
   "sections": [{"id": "stories", "type": "articles", "layout": "front-page"}],
   "categories": [
-    "My Life Experiences",
-    "Mental Health Awareness",
-    "Music and Creativity",
+    "Personal Life",
+    "Mental Health",
+    "Music",
+    "Website Building",
     "AI and Technology",
-    "Gaming and Entertainment",
+    "Gaming",
     "Personal Thoughts",
-    "News and Announcements",
-    "Lessons I've Learned"
+    "Life Lessons",
+    "Announcements",
+    "Creative Projects"
   ],
   "articles": [
     {
       "slug": "welcome-to-the-legend-within",
       "title": "Welcome to The Legend Within",
       "date": "2026-12-17",
-      "category": "News and Announcements",
+      "category": "Announcements",
       "draft": true,
       "summary": "What this place is, what you will find here, and what it will never ask you for.",
       "tags": ["website", "community"],
@@ -34,7 +36,7 @@
       "slug": "how-to-be-there-for-someone",
       "title": "How to be there for someone who is struggling",
       "date": "2026-12-17",
-      "category": "Mental Health Awareness",
+      "category": "Mental Health",
       "draft": true,
       "summary": "You do not need perfect words. You need to ask, listen, and help them reach someone who can help.",
       "tags": ["support", "listening"],
@@ -48,7 +50,7 @@
       "slug": "peer-support-and-professional-care",
       "title": "Peer support and professional care are different things",
       "date": "2026-12-17",
-      "category": "Mental Health Awareness",
+      "category": "Mental Health",
       "draft": true,
       "summary": "What a friend or a community can give you, what it cannot, and when to bring in a professional.",
       "tags": ["support", "community"],

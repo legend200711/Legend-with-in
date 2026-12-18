@@ -1,11 +1,11 @@
 {
   "seo": {
     "title": "Memories",
-    "description": "Photographs and memories from Chris Legend of Shadows: music, studio, gaming, technology, family and special moments."
+    "description": "Photographs and memories from Chris Legend of Shadows: personal life, creative workspace, music, gaming and technology, and special memories."
   },
   "opening": {
     "title": ["The visual vault"],
-    "text": "Photographs and memories from along the way.",
+    "text": "Personal photographs, my creative workspace, music, gaming and technology, and special memories.",
     "image": {
       "src": "assets/img/art/memories-darkroom.webp",
       "alt": "Photographic prints hang on wires in a blue darkroom under a single bulb"
@@ -15,13 +15,11 @@
   "categories": [
     "Personal Life",
     "Family and Friends",
+    "Creative Workspace",
     "Music",
-    "Studio",
-    "Gaming",
-    "Technology",
-    "Special Moments",
-    "Accomplishments",
-    "Creative Projects"
+    "Gaming and Technology",
+    "Special Memories",
+    "Project Screenshots"
   ],
   "photos": []
 }

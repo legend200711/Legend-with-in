@@ -40,6 +40,8 @@ Run `node tools/check.js` after every change.
 }
 ```
 
+For a website Chris built, add `"kind": "Website"` and `"features": ["One thing it does", "Another"]`, and put a screenshot in `assets/img/projects/`. It then appears in the portfolio on the Website building page and the homepage. `"kind"` on a projects section shows only projects of that kind.
+
 It gets its own page at `project.html?id=my-new-project`. Without a picture, its first letters are set large on a blue plate. The progress bar reads the status: idea, building, testing or released. `"featured": true` gives it the whole screen at the top of the Projects page. `"video"` and `"sections"` add a video and any other sections to its page, such as a case study.
 
 ### A blog article: a text file, and an entry in `blog/index.json`, in `articles`
@@ -118,6 +120,14 @@ A category appears as a filter once a photograph uses it. For a new one, add its
 ```
 
 `projects` are project ids, shown as examples. `reason` is where "Ask about this" leads: an id from `reasons` in `contact.json`.
+
+### A reason to email: `contact.json`, in `reasons`
+
+```json contact.json#reasons
+{ "id": "music", "title": "Music collaboration", "text": "A line about it.", "subject": "Music collaboration", "body": ["Hi Chris,", "A prompt for the visitor:"], "button": "Email me about music" }
+```
+
+`body` pre-fills the email. Elsewhere, a button can email Chris with `"url": "mailto:?subject=Hello"`: the address comes from `site-settings.json`.
 
 ### A social link: `site-settings.json`, in `social`
 
