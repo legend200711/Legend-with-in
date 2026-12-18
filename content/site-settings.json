@@ -90,7 +90,8 @@
       "headline": "The creator's laboratory",
       "note": "What I am building",
       "image": "assets/img/art/lab-hall.webp",
-      "voice": "tech"
+      "voice": "tech",
+      "always": true
     },
     {
       "id": "achievements",
