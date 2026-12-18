@@ -1,6 +1,5 @@
 /* ONE PROJECT: a case study. Four arrangements, chosen by the project's place in the list. */
-body{background:#02050f}
-h1,h2{font-family:var(--tech);font-stretch:122%;letter-spacing:-.025em}
+body{--page:#02050f;background:#02050f}
 .case header{position:relative;isolation:isolate;min-height:88svh;display:flex;align-items:flex-end;padding:calc(var(--bar) + 30px) var(--gut) var(--s4);overflow:hidden}
 .case header figure{position:absolute;inset:0;z-index:-1}
 .case header figure img{width:100%;height:100%;object-fit:cover;view-transition-name:page-hero}
@@ -9,12 +8,11 @@ h1,h2{font-family:var(--tech);font-stretch:122%;letter-spacing:-.025em}
 .case h1{font-weight:900;font-size:clamp(2.4rem,9.4vw,9.6rem);line-height:.88;overflow-wrap:break-word;max-width:11ch}
 .case-body{display:grid;gap:var(--s4) 8%;padding:var(--s4) var(--gut) 0}
 .case h2{font-weight:750;font-size:1.25rem;line-height:1.2;margin-bottom:14px}
-.case-stage .btn{margin-top:28px}
+.case-body.one{grid-template-columns:minmax(0,1fr)!important;max-width:980px}
+.case>.draft{margin:20px var(--gut) 0}
+.case-stage .actions{margin-top:28px}.case-stage>.actions:first-child{margin-top:0}
 .case-facts section+section{margin-top:var(--s4)}
 .case-facts section p{font:400 var(--t-l)/1.5 var(--read)}
-.case-facts .todo{margin-top:var(--s3)}
-.case-shots{display:grid;gap:4px;margin-top:var(--s5);grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
-.case-shots a:first-child{grid-column:1/-1}.case-shots img{width:100%}
 @media(min-width:700px){
   .case-body{grid-template-columns:5fr 7fr}
   .case[data-v="1"] header{align-items:center;min-height:92svh}

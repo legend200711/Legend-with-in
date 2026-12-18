@@ -1,0 +1,658 @@
+{
+  "seo": { "title": "Section samples", "description": "Every section design, with its name." },
+  "opening": {
+    "title": ["Section samples"],
+    "text": "Every design a page can use, with its name. Visitors are never sent here."
+  },
+  "sections": [
+    {
+      "id": "text-split",
+      "type": "text",
+      "layout": "split",
+      "title": "Heading beside the words",
+      "text": [
+        "Use this for most writing. The heading sits on one side and the words on the other.",
+        "When two of these follow each other they swap sides, so a page of them never looks like a list."
+      ]
+    },
+    {
+      "id": "text-split-2",
+      "type": "text",
+      "layout": "split",
+      "title": "With a list of points",
+      "text": ["It can hold points as well as paragraphs."],
+      "points": [
+        "Short things are easier to take in as points.",
+        "Each one gets a line of its own.",
+        "**Bold**, *italic* and [links](contact.html) work everywhere."
+      ]
+    },
+    {
+      "id": "text-column",
+      "type": "text",
+      "layout": "column",
+      "title": "A large heading with the words set in below it",
+      "text": [
+        "The first paragraph is larger, to draw the reader in. Use this for longer writing that deserves the width of the page.",
+        "The paragraphs after it settle down to reading size. Add as many as you like."
+      ],
+      "links": [{"label": "A quiet link", "url": "contact.html"}]
+    },
+    {
+      "id": "text-minimal",
+      "type": "text",
+      "layout": "minimal",
+      "title": "Minimal",
+      "text": ["A few large words, and a lot of room around them."]
+    },
+    {
+      "id": "text-statement",
+      "type": "text",
+      "layout": "statement",
+      "text": ["One sentence that says it all, with somewhere to go next."],
+      "links": [{"label": "Somewhere to go", "url": "contact.html"}]
+    },
+    {
+      "id": "quote-featured",
+      "type": "quote",
+      "layout": "featured",
+      "quote": ["One quote, as large as the page can carry."],
+      "by": "Who said it"
+    },
+    {
+      "id": "quote-voices",
+      "type": "quote",
+      "layout": "voices",
+      "title": "Several voices",
+      "items": [
+        "Short quotes set left and right.",
+        { "quote": "Good for words of encouragement.", "by": "Or words from friends" },
+        "They need no pictures."
+      ]
+    },
+    {
+      "id": "image-text-split",
+      "type": "image-text",
+      "layout": "split",
+      "title": "Editorial split",
+      "text": ["The picture runs to the edge of the screen and the words sit beside it. Two in a row swap sides."],
+      "image": {
+        "src": "assets/img/art/project-ulas.webp",
+        "alt": "Rings of light around a blue sphere",
+        "caption": "An optional caption",
+        "credit": "Optional credit"
+      },
+      "links": [{"label": "Read more", "url": "projects.html"}]
+    },
+    {
+      "id": "image-text-split-2",
+      "type": "image-text",
+      "layout": "split",
+      "title": "And the other way around",
+      "text": ["This one swapped by itself. You can also fix the side with \"side\": \"left\" or \"right\"."],
+      "image": { "src": "assets/img/art/hobby-camera.webp", "alt": "A camera with a glowing lens" }
+    },
+    {
+      "id": "image-text-overlap",
+      "type": "image-text",
+      "layout": "overlap",
+      "title": "Breaking out of the picture",
+      "text": ["The heading crosses the lower edge of the picture. Use it once on a page, for the part that matters most."],
+      "image": { "src": "assets/img/art/story-two-lights.webp", "alt": "Two people near a tall street lamp" },
+      "links": [{"label": "A button", "url": "contact.html"}, {"label": "A quiet link", "url": "projects.html"}]
+    },
+    {
+      "id": "image-text-portrait",
+      "type": "image-text",
+      "layout": "portrait",
+      "title": "A tall picture",
+      "text": ["Made for portraits, with the heading large beside it."],
+      "image": { "src": "assets/img/art/contact-booth.webp", "alt": "A lit phone box at night" }
+    },
+    {
+      "id": "image-text-cinematic",
+      "type": "image-text",
+      "layout": "cinematic",
+      "title": "Full-width cinematic",
+      "text": ["The picture fills the screen and the words float on it."],
+      "image": { "src": "assets/img/art/home-storm-lit.webp", "alt": "Lightning over dark water" },
+      "links": [{"label": "A button", "url": "contact.html"}]
+    },
+    {
+      "id": "image-wide",
+      "type": "image",
+      "layout": "wide",
+      "image": {
+        "src": "assets/img/art/community-table.webp",
+        "alt": "A long table by the water at night",
+        "caption": "Edge to edge, with its caption below",
+        "credit": "Who took it"
+      }
+    },
+    {
+      "id": "image-inset",
+      "type": "image",
+      "layout": "inset",
+      "image": {
+        "src": "assets/img/art/lab-hall.webp",
+        "alt": "A hall of blue light",
+        "caption": "Set in from the edges, with its caption beside it like a note in the margin.",
+        "credit": "Who took it"
+      }
+    },
+    {
+      "id": "gallery-mosaic",
+      "type": "gallery",
+      "layout": "mosaic",
+      "title": "Asymmetric grid",
+      "intro": "Any number of pictures. It always closes up with no gaps.",
+      "images": [
+        {
+          "src": "assets/img/art/community-table.webp",
+          "alt": "A long table by the water",
+          "caption": "Captions go under the picture here",
+          "credit": "Who took it"
+        },
+        {
+          "src": "assets/img/art/about-doorway.webp",
+          "alt": "A doorway full of light",
+          "caption": "An upright picture"
+        },
+        { "src": "assets/img/art/hobby-turntable.webp", "alt": "A record player", "caption": "A shorter caption" },
+        { "src": "assets/img/art/project-hangout.webp", "alt": "Chairs around a blue fire" },
+        {
+          "src": "assets/img/art/legacy-stairs.webp",
+          "alt": "A long stair toward the clouds",
+          "caption": "Another upright one"
+        },
+        {
+          "src": "assets/img/art/memories-darkroom.webp",
+          "alt": "Prints drying on a line",
+          "caption": "A wide one"
+        }
+      ]
+    },
+    {
+      "id": "gallery-masonry",
+      "type": "gallery",
+      "layout": "masonry",
+      "title": "Masonry",
+      "intro": "Every picture keeps its own shape.",
+      "images": [
+        {
+          "src": "assets/img/art/community-table.webp",
+          "alt": "A long table by the water",
+          "caption": "Captions go under the picture here",
+          "credit": "Who took it"
+        },
+        {
+          "src": "assets/img/art/about-doorway.webp",
+          "alt": "A doorway full of light",
+          "caption": "An upright picture"
+        },
+        { "src": "assets/img/art/hobby-turntable.webp", "alt": "A record player", "caption": "A shorter caption" },
+        { "src": "assets/img/art/project-hangout.webp", "alt": "Chairs around a blue fire" },
+        {
+          "src": "assets/img/art/legacy-stairs.webp",
+          "alt": "A long stair toward the clouds",
+          "caption": "Another upright one"
+        },
+        {
+          "src": "assets/img/art/memories-darkroom.webp",
+          "alt": "Prints drying on a line",
+          "caption": "A wide one"
+        },
+        { "src": "assets/img/art/hobby-books.webp", "alt": "Books under a lantern" },
+        { "src": "assets/img/art/hobby-headphones.webp", "alt": "Headphones" },
+        { "src": "assets/img/art/letters-desk.webp", "alt": "A letter on a desk" }
+      ]
+    },
+    {
+      "id": "gallery-strip",
+      "type": "gallery",
+      "layout": "strip",
+      "title": "Film strip",
+      "images": [
+        {
+          "src": "assets/img/art/community-table.webp",
+          "alt": "A long table by the water",
+          "caption": "Captions go under the picture here",
+          "credit": "Who took it"
+        },
+        {
+          "src": "assets/img/art/about-doorway.webp",
+          "alt": "A doorway full of light",
+          "caption": "An upright picture"
+        },
+        { "src": "assets/img/art/hobby-turntable.webp", "alt": "A record player", "caption": "A shorter caption" },
+        { "src": "assets/img/art/project-hangout.webp", "alt": "Chairs around a blue fire" },
+        {
+          "src": "assets/img/art/legacy-stairs.webp",
+          "alt": "A long stair toward the clouds",
+          "caption": "Another upright one"
+        },
+        {
+          "src": "assets/img/art/memories-darkroom.webp",
+          "alt": "Prints drying on a line",
+          "caption": "A wide one"
+        }
+      ]
+    },
+    {
+      "id": "gallery-wall",
+      "type": "gallery",
+      "layout": "wall",
+      "title": "Wall",
+      "intro": "The layout on the Memories page.",
+      "images": [
+        {
+          "src": "assets/img/art/community-table.webp",
+          "alt": "A long table by the water",
+          "caption": "Captions go under the picture here",
+          "credit": "Who took it"
+        },
+        {
+          "src": "assets/img/art/about-doorway.webp",
+          "alt": "A doorway full of light",
+          "caption": "An upright picture"
+        },
+        { "src": "assets/img/art/hobby-turntable.webp", "alt": "A record player", "caption": "A shorter caption" },
+        { "src": "assets/img/art/project-hangout.webp", "alt": "Chairs around a blue fire" },
+        {
+          "src": "assets/img/art/legacy-stairs.webp",
+          "alt": "A long stair toward the clouds",
+          "caption": "Another upright one"
+        },
+        {
+          "src": "assets/img/art/memories-darkroom.webp",
+          "alt": "Prints drying on a line",
+          "caption": "A wide one"
+        }
+      ]
+    },
+    {
+      "id": "video-wide",
+      "type": "video",
+      "layout": "wide",
+      "title": "A video across the page",
+      "text": "It shows its own picture until someone presses play. Only then does anything load from YouTube.",
+      "video": {
+        "url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+        "title": "Big Buck Bunny, an open film by the Blender Foundation",
+        "image": { "src": "assets/img/art/hobby-code.webp", "alt": "Code on a screen" }
+      }
+    },
+    {
+      "id": "video-split",
+      "type": "video",
+      "layout": "split",
+      "title": "Beside the words",
+      "text": "YouTube, TikTok, Vimeo and Twitch addresses all work, and so does a video file of your own.",
+      "video": { "url": "https://youtu.be/aqz-KE-bpKQ", "title": "Big Buck Bunny" }
+    },
+    {
+      "id": "music-list",
+      "type": "music",
+      "layout": "list",
+      "title": "Track list",
+      "items": [
+        {
+          "title": "A song title",
+          "note": "A line about why it matters",
+          "links": [
+            { "label": "Spotify", "url": "https://open.spotify.com/" },
+            { "label": "YouTube", "url": "https://www.youtube.com/" }
+          ]
+        },
+        {
+          "title": "Another song",
+          "note": "With one place to hear it",
+          "links": [{"label": "Spotify", "url": "https://open.spotify.com/"}]
+        }
+      ]
+    },
+    {
+      "id": "music-records",
+      "type": "music",
+      "layout": "records",
+      "title": "With a picture",
+      "items": [
+        {
+          "title": "A song title",
+          "note": "A line about why it matters",
+          "links": [
+            { "label": "Spotify", "url": "https://open.spotify.com/" },
+            { "label": "YouTube", "url": "https://www.youtube.com/" }
+          ]
+        },
+        {
+          "title": "Another song",
+          "note": "With one place to hear it",
+          "links": [{"label": "Spotify", "url": "https://open.spotify.com/"}]
+        }
+      ],
+      "image": { "src": "assets/img/art/hobby-turntable.webp", "alt": "A record player in blue light" }
+    },
+    { "id": "projects-feature", "type": "projects", "layout": "feature", "only": ["monica-ai"], "title": "" },
+    {
+      "id": "projects-grid",
+      "type": "projects",
+      "layout": "grid",
+      "title": "An even grid",
+      "intro": "For when there are many."
+    },
+    {
+      "id": "projects-trio",
+      "type": "projects",
+      "layout": "trio",
+      "title": "Three at different heights",
+      "limit": 3
+    },
+    {
+      "id": "timeline-lights",
+      "type": "timeline",
+      "layout": "lights",
+      "title": "A string of lights",
+      "intro": "Choose a light to read about it.",
+      "items": [
+        { "when": "First", "title": "A beginning", "text": ["Each light opens its own words below."] },
+        { "when": "Then", "title": "Something changes", "text": ["Dates can be a year, a month or just a word."] },
+        {
+          "when": "Later",
+          "title": "A turning point",
+          "text": ["Add as many as you need. The string grows and slides sideways."]
+        },
+        { "when": "Now", "title": "Today", "text": ["The last light."] }
+      ]
+    },
+    {
+      "id": "timeline-spine",
+      "type": "timeline",
+      "layout": "spine",
+      "title": "Left and right of a line",
+      "items": [
+        { "when": "2024", "title": "The first one", "text": ["Opens when you tap it."] },
+        { "when": "2025", "title": "The second", "text": ["Only one stays open at a time."] },
+        { "when": "2026", "title": "Just a title and a date" }
+      ]
+    },
+    {
+      "id": "timeline-stairs",
+      "type": "timeline",
+      "layout": "stairs",
+      "title": "Climbing steps",
+      "intro": "Read from the bottom up. Made for goals.",
+      "items": [
+        { "title": "The first step", "text": ["Where you are now."] },
+        { "title": "The next", "text": ["What comes after."] },
+        { "title": "The top", "text": ["Where it leads."] }
+      ]
+    },
+    {
+      "id": "timeline-list",
+      "type": "timeline",
+      "layout": "list",
+      "title": "Plain list with dates",
+      "items": [
+        { "when": "Spring", "title": "One thing", "text": ["A sentence about it."] },
+        { "when": "Summer", "title": "Another", "text": ["A sentence about that."] }
+      ]
+    },
+    {
+      "id": "stats-figures",
+      "type": "stats",
+      "layout": "figures",
+      "title": "Enormous numbers",
+      "items": [
+        { "number": "128", "label": "of something", "note": "An optional note says where the number comes from." },
+        { "number": "7", "label": "of something else" }
+      ]
+    },
+    {
+      "id": "stats-ledger",
+      "type": "stats",
+      "layout": "ledger",
+      "title": "Numbers side by side",
+      "items": [
+        { "number": "12", "label": "of these" },
+        { "number": "48k", "label": "of those" },
+        { "number": "3", "label": "and these" }
+      ]
+    },
+    { "id": "articles-magazine", "type": "articles", "layout": "magazine", "title": "Magazine grid", "limit": 4 },
+    { "id": "articles-headlines", "type": "articles", "layout": "headlines", "title": "Titles only", "limit": 3 },
+    {
+      "id": "cta-plate",
+      "type": "call-to-action",
+      "layout": "plate",
+      "title": "Ask for one thing",
+      "text": ["A pale plate that stands out from the dark."],
+      "links": [{"label": "The thing to do", "url": "contact.html"}]
+    },
+    {
+      "id": "cta-band",
+      "type": "call-to-action",
+      "layout": "band",
+      "title": "A band of electric blue",
+      "text": ["Runs the full width of the page."],
+      "links": [{"label": "The thing to do", "url": "contact.html"}]
+    },
+    {
+      "id": "cta-quiet",
+      "type": "call-to-action",
+      "layout": "quiet",
+      "title": "Or ask quietly",
+      "text": ["Two calm columns between fine lines."],
+      "links": [{"label": "The thing to do", "url": "contact.html"}]
+    },
+    {
+      "id": "social-mosaic",
+      "type": "social",
+      "layout": "mosaic",
+      "title": "Blocks of colour",
+      "items": [
+        { "platform": "First place", "url": "https://example.com/", "handle": "@handle" },
+        { "platform": "Second place", "url": "https://example.com/", "handle": "@handle" },
+        { "platform": "Third", "url": "https://example.com/" }
+      ]
+    },
+    {
+      "id": "social-rows",
+      "type": "social",
+      "layout": "rows",
+      "title": "Names in rows",
+      "items": [
+        { "platform": "First place", "url": "https://example.com/", "handle": "@handle" },
+        { "platform": "Second place", "url": "https://example.com/", "handle": "@handle" },
+        { "platform": "Third", "url": "https://example.com/" }
+      ]
+    },
+    {
+      "id": "social-line",
+      "type": "social",
+      "layout": "line",
+      "title": "",
+      "items": [
+        { "platform": "First place", "url": "https://example.com/", "handle": "@handle" },
+        { "platform": "Second place", "url": "https://example.com/", "handle": "@handle" },
+        { "platform": "Third", "url": "https://example.com/" }
+      ]
+    },
+    {
+      "id": "links-rows",
+      "type": "links",
+      "layout": "rows",
+      "title": "Places to go",
+      "items": [
+        { "title": "One place", "text": "A line about it.", "url": "contact.html" },
+        { "title": "Another", "text": "A line about that.", "url": "projects.html" }
+      ]
+    },
+    {
+      "id": "doors",
+      "type": "doors",
+      "layout": "mosaic",
+      "title": "Doors to other pages",
+      "pages": ["hobbies", "projects", "about", "contact", "mental-health"]
+    },
+    {
+      "id": "list-giant",
+      "type": "list",
+      "layout": "giant",
+      "title": "A list, enormous",
+      "points": ["Short things", "One to a line", "Set left and right"]
+    },
+    {
+      "id": "list-columns",
+      "type": "list",
+      "layout": "columns",
+      "title": "A list in columns",
+      "points": [
+        "Quieter",
+        "For longer lists",
+        "With fine lines",
+        "In two or three columns",
+        "As many as you need",
+        "Like this"
+      ]
+    },
+    {
+      "id": "facts-strip",
+      "type": "facts",
+      "layout": "strip",
+      "title": "Pairs in a blue band",
+      "items": [
+        { "label": "Label", "value": "Its value" },
+        { "label": "Another", "value": "And its value" },
+        { "label": "A third", "value": "The same again" }
+      ]
+    },
+    {
+      "id": "facts-table",
+      "type": "facts",
+      "layout": "table",
+      "title": "Pairs in rows",
+      "items": [{"label": "Label", "value": "Its value"}, {"label": "Another", "value": "And its value"}]
+    },
+    {
+      "id": "showcase-magazine",
+      "type": "showcase",
+      "layout": "magazine",
+      "title": "Pictures at every size",
+      "items": [
+        {
+          "title": "One",
+          "text": "The layout on the Hobbies page.",
+          "image": { "src": "assets/img/art/hobby-keyboard.webp", "alt": "A keyboard" }
+        },
+        {
+          "title": "Two",
+          "text": "Each has a name and a few words.",
+          "image": { "src": "assets/img/art/hobby-network.webp", "alt": "A web of lights" }
+        },
+        {
+          "title": "Three",
+          "text": "No picture? Its first letters fill the plate.",
+          "image": "",
+          "art": { "src": "assets/img/art/project-chaos.webp", "alt": "A tangle of cable" }
+        }
+      ]
+    },
+    {
+      "id": "showcase-rows",
+      "type": "showcase",
+      "layout": "rows",
+      "title": "Picture, words, swap",
+      "items": [
+        {
+          "title": "One",
+          "text": "Wide pictures with words beside them.",
+          "image": { "src": "assets/img/art/hobby-microphone.webp", "alt": "A microphone" }
+        },
+        {
+          "title": "Two",
+          "text": "Sides swap all the way down.",
+          "image": { "src": "assets/img/art/hobby-books.webp", "alt": "Books under a lantern" }
+        }
+      ]
+    },
+    {
+      "id": "chapters-stack",
+      "type": "chapters",
+      "layout": "stack",
+      "title": "Chapters, all open",
+      "items": [
+        {
+          "id": "one",
+          "title": "The first",
+          "text": ["Every chapter one after another, for reading straight through."]
+        },
+        { "id": "two", "title": "The second", "text": ["The About page uses the book layout instead."] }
+      ]
+    },
+    {
+      "id": "rich-text-column",
+      "type": "rich-text",
+      "layout": "column",
+      "title": "A longer piece",
+      "markdown": [
+        "Written in Markdown, with its own structure.",
+        "## A heading inside it",
+        "Lists, quotes and pictures all work.",
+        "- One point\n- Another point",
+        "> A quote stands out like this."
+      ]
+    },
+    {
+      "id": "rich-text-split",
+      "type": "rich-text",
+      "layout": "split",
+      "title": "The heading stays beside you",
+      "markdown": [
+        "As you read down a long piece, the heading on the left stays in view.",
+        "## Part one",
+        "It is a good choice for a story with several parts, or for something people will want to come back to.",
+        "## Part two",
+        "Keep the words in their own file if they are long: use \"file\" instead of \"markdown\"."
+      ]
+    },
+    {
+      "id": "background",
+      "type": "quote",
+      "layout": "featured",
+      "quote": ["Any section can stand in front of a picture."],
+      "background": { "src": "assets/img/art/light-dock.webp", "alt": "Two figures on a dock at night" }
+    },
+    {
+      "id": "look-navy",
+      "type": "text",
+      "layout": "split",
+      "look": "navy",
+      "title": "Look: navy",
+      "text": ["A deep blue glow that fades in and out."]
+    },
+    {
+      "id": "look-electric",
+      "type": "text",
+      "layout": "statement",
+      "look": "electric",
+      "text": ["Look: electric. Flat blue, for one loud moment on a page."],
+      "links": [{"label": "A link", "url": "contact.html"}]
+    },
+    {
+      "id": "look-ice",
+      "type": "quote",
+      "layout": "featured",
+      "look": "ice",
+      "quote": ["Look: ice. Pale, with dark words."]
+    },
+    {
+      "id": "look-grid",
+      "type": "text",
+      "layout": "column",
+      "look": "grid",
+      "title": "Look: grid",
+      "text": ["The fine lines from the laboratory."]
+    }
+  ]
+}

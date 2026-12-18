@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Contact",
+    "description": "Contact Chris Legend of Shadows about business, creative collaborations and projects."
+  },
+  "opening": {
+    "title": ["Connect with Chris"],
+    "text": "Write to me by ordinary email. There are no forms here, and nothing about you is collected.",
+    "image": {
+      "src": "assets/img/art/contact-booth.webp",
+      "alt": "A lit phone box stands in the rain at night while a hooded figure with a lantern walks up to it"
+    }
+  },
+  "sections": [
+    { "id": "write", "type": "contact", "layout": "ways", "from": "reasons" },
+    {
+      "id": "urgent",
+      "type": "call-to-action",
+      "layout": "quiet",
+      "title": "Need support today?",
+      "text": [
+        "I may not see a message in time. If you are in crisis in the US, call or text [988](tel:988) now. Trained counselors answer day and night."
+      ],
+      "links": [{"label": "See all support lines", "url": "mental-health.html#support"}]
+    },
+    { "id": "elsewhere", "type": "social", "layout": "rows", "title": "Find me elsewhere" }
+  ],
+  "reasons": [
+    {
+      "id": "business",
+      "title": "Business inquiries",
+      "text": "Opportunities, partnerships and professional questions.",
+      "subject": "Business inquiry",
+      "email": ""
+    },
+    {
+      "id": "creative",
+      "title": "Creative collaborations",
+      "text": "Music, writing, visuals, or an idea that needs a second mind.",
+      "subject": "Creative collaboration",
+      "email": ""
+    },
+    {
+      "id": "projects",
+      "title": "Project inquiries",
+      "text": "Questions about something in the portfolio, or a project you want to start.",
+      "subject": "Project inquiry",
+      "email": ""
+    }
+  ]
+}

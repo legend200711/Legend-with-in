@@ -1,10 +1,55 @@
 {
+  "seo": {
+    "title": "Letters from the Shadows",
+    "description": "Letters of encouragement from Chris Legend of Shadows for hard nights, for hiding how you feel, and for starting over."
+  },
+  "opening": {
+    "title": ["Letters from the Shadows"],
+    "text": "For the nights when you need one.",
+    "image": {
+      "src": "assets/img/art/letters-desk.webp",
+      "alt": "A handwritten letter on a dark desk, lit by a green lantern"
+    }
+  },
+  "sections": [
+    { "id": "read", "type": "letters", "layout": "reader", "from": "letters" },
+    {
+      "id": "person",
+      "type": "call-to-action",
+      "layout": "quiet",
+      "title": "Need a person, not a page?",
+      "text": ["In the US, call or text [988](tel:988) at any hour. Trained counselors answer."],
+      "links": [{"label": "See all support lines", "url": "mental-health.html#support"}]
+    }
+  ],
   "letters": [
-    { "title": "To the one who is still awake", "draft": true, "signature": "Chris",
-      "body": ["It's late, and everything sounds louder at this hour. I won't tell you it's all in your head, or that you should be over it by now.", "You don't have to solve your whole life tonight. You only have to get through tonight, and you can do that with help. Put a light on. Message someone. If nobody comes to mind, call or text 988. There is a person on the other end at any hour.", "I'm glad you're still here."] },
-    { "title": "To the one who says \"I'm fine\"", "draft": true, "signature": "Chris",
-      "body": ["Maybe you say it because it's easier. Maybe you say it because the last time you told the truth, someone didn't know what to do with it.", "You deserve at least one place where you don't have to perform. Pick one person and tell them one true thing. It can be small. \"Today was hard\" is a whole sentence."] },
-    { "title": "To the one starting over", "draft": true, "signature": "Chris",
-      "body": ["Starting over can look like failure from the inside. You know everything that didn't work.", "You're also carrying everything you learned. Take the next step, then rest, then take another. Nobody gets to tell you that you're moving too slowly."] }
+    {
+      "title": "To the one who is still awake",
+      "draft": true,
+      "text": [
+        "It's late, and everything sounds louder at this hour. I won't tell you it's all in your head, or that you should be over it by now.",
+        "You don't have to solve your whole life tonight. You only have to get through tonight, and you can do that with help. Put a light on. Message someone. If nobody comes to mind, call or text 988. There is a person on the other end at any hour.",
+        "I'm glad you're still here."
+      ],
+      "signature": "Chris"
+    },
+    {
+      "title": "To the one who says \"I'm fine\"",
+      "draft": true,
+      "text": [
+        "Maybe you say it because it's easier. Maybe you say it because the last time you told the truth, someone didn't know what to do with it.",
+        "You deserve at least one place where you don't have to perform. Pick one person and tell them one true thing. It can be small. \"Today was hard\" is a whole sentence."
+      ],
+      "signature": "Chris"
+    },
+    {
+      "title": "To the one starting over",
+      "draft": true,
+      "text": [
+        "Starting over can look like failure from the inside. You know everything that didn't work.",
+        "You're also carrying everything you learned. Take the next step, then rest, then take another. Nobody gets to tell you that you're moving too slowly."
+      ],
+      "signature": "Chris"
+    }
   ]
 }

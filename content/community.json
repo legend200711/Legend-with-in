@@ -1,0 +1,61 @@
+{
+  "seo": {
+    "title": "Community",
+    "description": "Find Chris Legend of Shadows on TikTok, YouTube, Spotify and streaming, and meet the Green Heart Family community."
+  },
+  "opening": {
+    "title": ["The people along the way"],
+    "text": "Pull up a chair.",
+    "image": {
+      "src": "assets/img/art/community-table.webp",
+      "alt": "A long table by the water at night, set with lanterns and cups under string lights, with one chair pulled out",
+      "tall": "assets/img/art/community-table-tall.webp"
+    }
+  },
+  "sections": [
+    {
+      "id": "welcome",
+      "type": "text",
+      "layout": "statement",
+      "supporting": true,
+      "text": ["This is where to find me, and the people who walk this road with me."],
+      "links": [{"label": "Meet the Green Heart Family", "url": "#green-heart-family"}]
+    },
+    { "id": "listen", "type": "social", "layout": "mosaic", "groups": ["social", "music"] },
+    {
+      "id": "green-heart-family",
+      "type": "image-text",
+      "layout": "portrait",
+      "title": "The Green Heart Family",
+      "text": [],
+      "image": { "src": "assets/img/art/light-dock.webp", "alt": "A green lantern glowing between two people" },
+      "prompt": "The approved public description of the Green Heart Family: what it is, who it is for, and how someone can join."
+    },
+    {
+      "id": "community-projects",
+      "type": "social",
+      "layout": "rows",
+      "title": "Community projects",
+      "groups": ["community"]
+    },
+    {
+      "id": "connect",
+      "type": "links",
+      "layout": "rows",
+      "title": "Ways to connect",
+      "items": [
+        {
+          "title": "Write to me",
+          "text": "Email, for anything from a quick hello to a big idea.",
+          "url": "contact.html"
+        },
+        {
+          "title": "Share a letter",
+          "text": "Pass one on to a person who needs it tonight.",
+          "url": "letters.html"
+        },
+        { "title": "Read along", "text": "New stories about life, music and machines.", "url": "blog.html" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+/* The private page of section samples (tools/samples.html) */
+.sample-top{padding:calc(var(--bar) + 6vh) var(--gut) var(--s4)}.sample-top h1{font-size:calc(var(--t-2xl)*var(--head-k)*1.4);line-height:.9;margin-bottom:18px}.sample-top .actions{margin-top:22px}
+.draft{display:none}
+.label{margin:0;max-width:none;padding:14px var(--gut);border-block:1px dashed rgba(150,180,255,.45);background:var(--black);color:#a3b5dd;font:400 1rem/1.5 var(--sans)}.label b{color:var(--ice)}

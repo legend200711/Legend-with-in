@@ -18,13 +18,15 @@
 <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="assets/fonts/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=7">
-<link rel="stylesheet" href="assets/css/community.css?v=7">
+<link rel="stylesheet" href="assets/css/site.css?v=60b64486">
+<link rel="stylesheet" href="assets/css/sections.css?v=0523489f">
+<link rel="stylesheet" href="assets/css/pages/community.css?v=214f4ea1">
 <script>document.documentElement.classList.add("js")</script>
-<script src="assets/js/storm.js?v=7" defer></script>
-<script src="assets/js/app.js?v=7" defer></script>
+<script src="assets/js/storm.js?v=44eac7ed" defer></script>
+<script src="assets/js/sections.js?v=a7c989b2" defer></script>
+<script src="assets/js/app.js?v=8fb8ac49" defer></script>
 </head>
-<body>
+<body data-page="community" data-files="home.json about.json mental-health.json letters.json songs.json projects.json hobbies.json services.json blog/index.json memories.json achievements.json community.json contact.json">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-in">
@@ -32,17 +34,14 @@
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <ul>
-        <li><a href="index.html"><span>Home</span><img src="assets/img/art/home-storm-dark-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="about.html"><span>About</span><img src="assets/img/art/about-doorway-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="mental-health.html"><span>Mental health</span><img src="assets/img/art/light-dock-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="projects.html"><span>Projects</span><img src="assets/img/art/lab-hall-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="hobbies.html"><span>Hobbies</span><img src="assets/img/art/hobby-controller-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="offer.html"><span>What I offer</span><img src="assets/img/art/hobby-microphone-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="blog.html"><span>Blog</span><img src="assets/img/art/story-open-door-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="gallery.html"><span>Memories</span><img src="assets/img/art/memories-darkroom-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="accomplishments.html"><span>Achievements</span><img src="assets/img/art/legacy-stairs-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="community.html" aria-current="page"><span>Community</span><img src="assets/img/art/community-table-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="contact.html"><span>Contact</span><img src="assets/img/art/contact-booth-800.webp" alt="" loading="lazy"></a></li>
+        <!-- menu -->
+        <li><a href="index.html"><span>Home</span><img src="assets/img/art/home-storm-dark-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="about.html"><span>About</span><img src="assets/img/art/about-doorway-800.webp" width="800" height="1091" alt="" loading="lazy" decoding="async" style="object-position:50% 66%"></a></li>
+        <li><a href="mental-health.html"><span>Mental health</span><img src="assets/img/art/light-dock-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="projects.html"><span>Projects</span><img src="assets/img/art/lab-hall-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="hobbies.html"><span>Hobbies</span><img src="assets/img/art/hobby-controller-800.webp" width="800" height="514" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="contact.html"><span>Contact</span><img src="assets/img/art/contact-booth-800.webp" width="800" height="1067" alt="" loading="lazy" decoding="async" style="object-position:50% 46%"></a></li>
+        <!-- /menu -->
       </ul>
     </nav>
   </div>
@@ -50,60 +49,27 @@
 
 <main id="main" tabindex="-1">
 <section class="table">
-  <figure><picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/art/community-table-tall-800.webp 800w, assets/img/art/community-table-tall.webp 850w" sizes="100vw"><img src="assets/img/art/community-table.webp" srcset="assets/img/art/community-table-800.webp 800w, assets/img/art/community-table.webp 1920w" sizes="100vw" alt="A long table by the water at night, set with lanterns and cups under string lights, with one chair pulled out" fetchpriority="high" decoding="async"></picture></figure>
+  <figure data-picture="image" data-sizes="100vw"><picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/art/community-table-tall-800.webp 800w, assets/img/art/community-table-tall.webp 850w" sizes="100vw"><img src="assets/img/art/community-table.webp" srcset="assets/img/art/community-table-800.webp 800w, assets/img/art/community-table.webp 1920w" sizes="100vw" width="1920" height="1080" alt="A long table by the water at night, set with lanterns and cups under string lights, with one chair pulled out" fetchpriority="high" decoding="async"></picture></figure>
   <div>
-    <h1>The people along the way</h1>
-    <p class="lede">Pull up a chair.</p>
+    <h1 data-text="title">The people along the way</h1>
+    <p class="lede" data-text="text">Pull up a chair.</p>
   </div>
 </section>
-<section class="welcome">
-  <p>This is where to find me, and the people who walk this road with me.</p>
-  <p><a class="link" href="#green-heart-family">Meet the Green Heart Family</a></p>
-</section>
-<section aria-labelledby="follow"><h2 class="vh" id="follow">Follow and listen</h2><div id="listen"><div class="channels" data-view="social" data-group="social music"></div></div></section>
-<section class="green-heart" id="green-heart-family">
-  <figure class="lit"><img src="assets/img/art/light-dock.webp" srcset="assets/img/art/light-dock-800.webp 800w, assets/img/art/light-dock.webp 1920w" sizes="(min-width:700px) 80vw, 170vw" alt="A green lantern glowing between two people" loading="lazy" decoding="async"></figure>
-  <div>
-    <h2>The Green Heart Family</h2>
-    <div class="lede" data-view="family"></div>
-  </div>
-</section>
-<section class="joining">
-  <h2>Community projects</h2>
-  <div data-view="social" data-group="community"></div>
-</section>
-<section class="joining">
-  <h2>Ways to connect</h2>
-  <ul>
-    <li><a href="contact.html"><strong>Write to me</strong><span>Email, for anything from a quick hello to a big idea.</span></a></li>
-    <li><a href="letters.html"><strong>Share a letter</strong><span>Pass one on to a person who needs it tonight.</span></a></li>
-    <li><a href="blog.html"><strong>Read along</strong><span>New stories about life, music and machines.</span></a></li>
-  </ul>
-</section>
+<!-- Everything below the opening comes from content/community.json. Add, change or remove sections there. -->
 </main>
-
-<a class="next" data-morph href="contact.html">
-  <img src="assets/img/art/contact-booth.webp" srcset="assets/img/art/contact-booth-800.webp 800w, assets/img/art/contact-booth.webp 1020w" sizes="100vw" alt="" loading="lazy" decoding="async">
-  <span><small>Next: contact</small>Say hello</span>
-</a>
 
 <footer class="foot">
   <div class="foot-in">
     <nav aria-label="Footer">
       <ul class="foot-links">
+        <!-- footer -->
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="mental-health.html">Mental health</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="hobbies.html">Hobbies</a></li>
-        <li><a href="offer.html">What I offer</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="gallery.html">Memories</a></li>
-        <li><a href="accomplishments.html">Achievements</a></li>
-        <li><a href="community.html">Community</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="letters.html">Letters</a></li>
-        <li><a href="songs.html">Songs</a></li>
+        <!-- /footer -->
       </ul>
     </nav>
     <div class="foot-help">

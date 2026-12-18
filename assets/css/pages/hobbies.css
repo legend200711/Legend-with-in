@@ -1,0 +1,17 @@
+/* HOBBIES, beyond the shadows: objects floating in the dark */
+.play-table{position:relative;min-height:100svh;overflow:hidden;background:var(--black);isolation:isolate;view-transition-name:page-hero}
+/* feathered edges, so the objects float */
+.play-table figure{position:absolute;-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 80%,transparent),linear-gradient(transparent,#000 14%,#000 78%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 16%,#000 80%,transparent),linear-gradient(transparent,#000 14%,#000 78%,transparent);mask-composite:intersect}
+.play-table .pad{width:122%;left:-11%;top:33%}
+.play-table .mic{width:64%;right:-14%;top:-1%}
+.play-table figure img{width:100%}
+.play-table h1{z-index:1;position:absolute;left:var(--gut);top:calc(var(--bar) + 3svh);font-size:clamp(4.4rem,18.6vw,17rem);line-height:.74}
+.play-table h1 span{display:block}.play-table h1 span+span{padding-left:.36em}
+.play-table .lede{z-index:2;position:absolute;left:var(--gut);bottom:clamp(28px,6svh,70px);max-width:24ch}
+@media(min-width:900px){
+  .play-table{min-height:max(100svh,760px)}
+  .play-table .pad{width:74%;left:-9%;top:auto;bottom:-15%}
+  .play-table .mic{width:min(48%,88svh);right:-4%;top:-3%}
+  .play-table h1{top:calc(var(--bar) + 2svh);font-size:min(15.2vw,32svh)}
+  .play-table .lede{left:auto;right:var(--gut);bottom:9svh}
+}

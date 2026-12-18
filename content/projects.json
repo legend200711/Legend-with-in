@@ -1,4 +1,21 @@
 {
+  "seo": {
+    "title": "Projects",
+    "description": "AI and technology projects by Chris Legend of Shadows, including Shadow Reaper Desktop, ULAS, Monica AI and Legends Hangout."
+  },
+  "opening": {
+    "title": ["The creator's laboratory"],
+    "text": "AI and technology projects.",
+    "hint": "Choose one to open its file.",
+    "image": {
+      "src": "assets/img/art/lab-hall.webp",
+      "alt": "A hooded figure with a lantern walks down a hall of glowing blue gateways toward a ring of light"
+    }
+  },
+  "sections": [
+    { "id": "featured", "type": "projects", "layout": "feature", "only": "featured" },
+    { "id": "all", "type": "projects", "layout": "rooms", "only": "others" }
+  ],
   "projects": [
     {
       "id": "shadow-reaper-desktop",
@@ -8,22 +25,14 @@
       "purpose": "",
       "technologies": [],
       "goals": "",
-      "image": "",
-      "imageAlt": "",
-      "screenshots": [
-        {
-          "src": "",
-          "alt": ""
-        }
-      ],
-      "links": [
-        {
-          "label": "Visit the project",
-          "url": ""
-        }
-      ],
-      "art": "assets/img/art/project-shadow-reaper.webp",
-      "artAlt": "Concept artwork: a dark monitor with a glowing scythe on its screen"
+      "progress": [],
+      "image": { "src": "", "alt": "" },
+      "screenshots": [],
+      "links": [],
+      "art": {
+        "src": "assets/img/art/project-shadow-reaper.webp",
+        "alt": "Concept artwork: a dark monitor with a glowing scythe on its screen"
+      }
     },
     {
       "id": "ulas",
@@ -33,22 +42,14 @@
       "purpose": "",
       "technologies": [],
       "goals": "",
-      "image": "",
-      "imageAlt": "",
-      "screenshots": [
-        {
-          "src": "",
-          "alt": ""
-        }
-      ],
-      "links": [
-        {
-          "label": "Visit the project",
-          "url": ""
-        }
-      ],
-      "art": "assets/img/art/project-ulas.webp",
-      "artAlt": "Concept artwork: rings of light circling a glowing blue sphere"
+      "progress": [],
+      "image": { "src": "", "alt": "" },
+      "screenshots": [],
+      "links": [],
+      "art": {
+        "src": "assets/img/art/project-ulas.webp",
+        "alt": "Concept artwork: rings of light circling a glowing blue sphere"
+      }
     },
     {
       "id": "legendary-12",
@@ -58,22 +59,14 @@
       "purpose": "",
       "technologies": [],
       "goals": "",
-      "image": "",
-      "imageAlt": "",
-      "screenshots": [
-        {
-          "src": "",
-          "alt": ""
-        }
-      ],
-      "links": [
-        {
-          "label": "Visit the project",
-          "url": ""
-        }
-      ],
-      "art": "assets/img/art/project-legendary-12.webp",
-      "artAlt": "Concept artwork: twelve lit pillars standing in a circle"
+      "progress": [],
+      "image": { "src": "", "alt": "" },
+      "screenshots": [],
+      "links": [],
+      "art": {
+        "src": "assets/img/art/project-legendary-12.webp",
+        "alt": "Concept artwork: twelve lit pillars standing in a circle"
+      }
     },
     {
       "id": "fallen",
@@ -83,22 +76,14 @@
       "purpose": "",
       "technologies": [],
       "goals": "",
-      "image": "",
-      "imageAlt": "",
-      "screenshots": [
-        {
-          "src": "",
-          "alt": ""
-        }
-      ],
-      "links": [
-        {
-          "label": "Visit the project",
-          "url": ""
-        }
-      ],
-      "art": "assets/img/art/project-fallen.webp",
-      "artAlt": "Concept artwork: dark shards falling around one green light"
+      "progress": [],
+      "image": { "src": "", "alt": "" },
+      "screenshots": [],
+      "links": [],
+      "art": {
+        "src": "assets/img/art/project-fallen.webp",
+        "alt": "Concept artwork: dark shards falling around one green light"
+      }
     },
     {
       "id": "monica-ai",
@@ -108,22 +93,11 @@
       "purpose": "",
       "technologies": [],
       "goals": "",
-      "image": "",
-      "imageAlt": "",
-      "screenshots": [
-        {
-          "src": "",
-          "alt": ""
-        }
-      ],
-      "links": [
-        {
-          "label": "Visit the project",
-          "url": ""
-        }
-      ],
-      "art": "assets/img/art/project-monica.webp",
-      "artAlt": "Concept artwork: a sound wave built from metal bars"
+      "progress": [],
+      "image": { "src": "", "alt": "" },
+      "screenshots": [],
+      "links": [],
+      "art": { "src": "assets/img/art/project-monica.webp", "alt": "Concept artwork: a sound wave built from metal bars" }
     },
     {
       "id": "chaos-ai",
@@ -133,22 +107,14 @@
       "purpose": "",
       "technologies": [],
       "goals": "",
-      "image": "",
-      "imageAlt": "",
-      "screenshots": [
-        {
-          "src": "",
-          "alt": ""
-        }
-      ],
-      "links": [
-        {
-          "label": "Visit the project",
-          "url": ""
-        }
-      ],
-      "art": "assets/img/art/project-chaos.webp",
-      "artAlt": "Concept artwork: a tangle of glowing cable around a green core"
+      "progress": [],
+      "image": { "src": "", "alt": "" },
+      "screenshots": [],
+      "links": [],
+      "art": {
+        "src": "assets/img/art/project-chaos.webp",
+        "alt": "Concept artwork: a tangle of glowing cable around a green core"
+      }
     },
     {
       "id": "shadow-nexus-social",
@@ -158,22 +124,11 @@
       "purpose": "",
       "technologies": [],
       "goals": "",
-      "image": "",
-      "imageAlt": "",
-      "screenshots": [
-        {
-          "src": "",
-          "alt": ""
-        }
-      ],
-      "links": [
-        {
-          "label": "Visit the project",
-          "url": ""
-        }
-      ],
-      "art": "assets/img/art/project-nexus.webp",
-      "artAlt": "Concept artwork: a web of connected spheres"
+      "progress": [],
+      "image": { "src": "", "alt": "" },
+      "screenshots": [],
+      "links": [],
+      "art": { "src": "assets/img/art/project-nexus.webp", "alt": "Concept artwork: a web of connected spheres" }
     },
     {
       "id": "legends-hangout",
@@ -183,22 +138,11 @@
       "purpose": "",
       "technologies": [],
       "goals": "",
-      "image": "",
-      "imageAlt": "",
-      "screenshots": [
-        {
-          "src": "",
-          "alt": ""
-        }
-      ],
-      "links": [
-        {
-          "label": "Visit the project",
-          "url": ""
-        }
-      ],
-      "art": "assets/img/art/project-hangout.webp",
-      "artAlt": "Concept artwork: eight chairs around a blue fire"
+      "progress": [],
+      "image": { "src": "", "alt": "" },
+      "screenshots": [],
+      "links": [],
+      "art": { "src": "assets/img/art/project-hangout.webp", "alt": "Concept artwork: eight chairs around a blue fire" }
     }
   ]
 }

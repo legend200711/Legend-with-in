@@ -1,0 +1,126 @@
+{
+  "seo": {
+    "title": "What I offer",
+    "description": "Ways to work with Chris Legend of Shadows: music collaboration, AI-assisted creative projects, website prototyping, brainstorming and more."
+  },
+  "opening": {
+    "title": ["Let's", "create", "something"],
+    "text": "Skills, ideas and time for the right project.",
+    "links": [{"label": "Let's create something together", "url": "contact.html"}]
+  },
+  "sections": [
+    {
+      "id": "services",
+      "type": "services",
+      "layout": "accordion",
+      "title": "Ways we can work together",
+      "from": "services"
+    },
+    {
+      "id": "work",
+      "type": "projects",
+      "layout": "trio",
+      "supporting": true,
+      "title": "Things I am building",
+      "limit": 3,
+      "links": [{"label": "Visit the laboratory", "url": "projects.html"}]
+    },
+    {
+      "id": "start",
+      "type": "call-to-action",
+      "layout": "plate",
+      "title": "Start with a sentence or two",
+      "text": ["Not sure where your idea fits? Describe it in your own words. That is enough to begin."],
+      "links": [{"label": "Let's create something together", "url": "contact.html"}]
+    }
+  ],
+  "services": [
+    {
+      "id": "ai-creative",
+      "title": "AI-assisted creative projects",
+      "draft": true,
+      "description": "Using AI tools as part of making something, with a person making the decisions.",
+      "help": [
+        "Exploring an idea quickly in several directions",
+        "Working out where AI helps a project and where it gets in the way"
+      ],
+      "experience": "",
+      "projects": [],
+      "reason": "creative",
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/project-ulas.webp", "alt": "" }
+    },
+    {
+      "id": "music",
+      "title": "Music collaboration",
+      "draft": true,
+      "description": "Working on a song together, from a first idea onward.",
+      "help": ["Talking through themes and direction", "Sharing ideas and feedback on a track"],
+      "experience": "",
+      "projects": [],
+      "reason": "creative",
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-microphone.webp", "alt": "" }
+    },
+    {
+      "id": "websites",
+      "title": "Website ideas and prototyping",
+      "draft": true,
+      "description": "Turning a rough idea for a website into something you can click through.",
+      "help": ["Planning pages and content", "Building a first version to react to"],
+      "experience": "",
+      "projects": [],
+      "reason": "projects",
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/story-facade.webp", "alt": "" }
+    },
+    {
+      "id": "tech-sharing",
+      "title": "Technology knowledge sharing",
+      "draft": true,
+      "description": "Plain conversations about the tools I use and what I have learned from them.",
+      "help": ["Answering questions without jargon", "Pointing you to a good place to start"],
+      "experience": "",
+      "projects": [],
+      "reason": "business",
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/hobby-keyboard.webp", "alt": "" }
+    },
+    {
+      "id": "brainstorming",
+      "title": "Creative brainstorming",
+      "draft": true,
+      "description": "A second mind for names, concepts, stories and stuck projects.",
+      "help": ["Getting an idea unstuck", "Choosing between too many ideas"],
+      "experience": "",
+      "projects": [],
+      "reason": "creative",
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/project-nexus.webp", "alt": "" }
+    },
+    {
+      "id": "advocacy",
+      "title": "Community support and advocacy",
+      "draft": true,
+      "description": "Peer encouragement and honest conversation about mental health. This is not therapy or treatment.",
+      "help": ["Taking part in awareness projects", "Sharing messages of encouragement with a community"],
+      "experience": "",
+      "projects": [],
+      "reason": "business",
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/story-two-chairs.webp", "alt": "" }
+    },
+    {
+      "id": "digital",
+      "title": "Digital project development",
+      "draft": true,
+      "description": "Helping a digital project get from an idea to a plan, and from a plan to a first version.",
+      "help": ["Breaking a big idea into steps", "Building and testing early versions"],
+      "experience": "",
+      "projects": [],
+      "reason": "projects",
+      "image": { "src": "", "alt": "" },
+      "art": { "src": "assets/img/art/project-legendary-12.webp", "alt": "" }
+    }
+  ]
+}

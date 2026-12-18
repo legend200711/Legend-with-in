@@ -1,0 +1,6 @@
+/* COMMUNITY, the people along the way: a long table with a chair pulled out */
+.table{position:relative;min-height:100svh;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;padding:0 var(--gut) var(--s4)}
+.table>figure{position:absolute;inset:0;z-index:-2;view-transition-name:page-hero}.table>figure img{width:100%;height:100%;object-fit:cover;object-position:52% 50%}
+.table::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 48%,rgba(1,2,7,.78) 78%,var(--black))}
+.table h1{font-size:clamp(3.7rem,13.2vw,12.6rem);max-width:11ch}
+.table .lede{margin-top:20px}

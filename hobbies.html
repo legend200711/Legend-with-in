@@ -18,13 +18,15 @@
 <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="assets/fonts/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=7">
-<link rel="stylesheet" href="assets/css/hobbies.css?v=7">
+<link rel="stylesheet" href="assets/css/site.css?v=60b64486">
+<link rel="stylesheet" href="assets/css/sections.css?v=0523489f">
+<link rel="stylesheet" href="assets/css/pages/hobbies.css?v=f679c795">
 <script>document.documentElement.classList.add("js")</script>
-<script src="assets/js/storm.js?v=7" defer></script>
-<script src="assets/js/app.js?v=7" defer></script>
+<script src="assets/js/storm.js?v=44eac7ed" defer></script>
+<script src="assets/js/sections.js?v=a7c989b2" defer></script>
+<script src="assets/js/app.js?v=8fb8ac49" defer></script>
 </head>
-<body>
+<body data-page="hobbies" data-files="home.json about.json mental-health.json letters.json songs.json projects.json hobbies.json services.json blog/index.json memories.json achievements.json community.json contact.json">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-in">
@@ -32,17 +34,14 @@
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <ul>
-        <li><a href="index.html"><span>Home</span><img src="assets/img/art/home-storm-dark-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="about.html"><span>About</span><img src="assets/img/art/about-doorway-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="mental-health.html"><span>Mental health</span><img src="assets/img/art/light-dock-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="projects.html"><span>Projects</span><img src="assets/img/art/lab-hall-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="hobbies.html" aria-current="page"><span>Hobbies</span><img src="assets/img/art/hobby-controller-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="offer.html"><span>What I offer</span><img src="assets/img/art/hobby-microphone-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="blog.html"><span>Blog</span><img src="assets/img/art/story-open-door-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="gallery.html"><span>Memories</span><img src="assets/img/art/memories-darkroom-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="accomplishments.html"><span>Achievements</span><img src="assets/img/art/legacy-stairs-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="community.html"><span>Community</span><img src="assets/img/art/community-table-800.webp" alt="" loading="lazy"></a></li>
-        <li><a href="contact.html"><span>Contact</span><img src="assets/img/art/contact-booth-800.webp" alt="" loading="lazy"></a></li>
+        <!-- menu -->
+        <li><a href="index.html"><span>Home</span><img src="assets/img/art/home-storm-dark-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="about.html"><span>About</span><img src="assets/img/art/about-doorway-800.webp" width="800" height="1091" alt="" loading="lazy" decoding="async" style="object-position:50% 66%"></a></li>
+        <li><a href="mental-health.html"><span>Mental health</span><img src="assets/img/art/light-dock-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="projects.html"><span>Projects</span><img src="assets/img/art/lab-hall-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="hobbies.html" aria-current="page"><span>Hobbies</span><img src="assets/img/art/hobby-controller-800.webp" width="800" height="514" alt="" loading="lazy" decoding="async"></a></li>
+        <li><a href="contact.html"><span>Contact</span><img src="assets/img/art/contact-booth-800.webp" width="800" height="1067" alt="" loading="lazy" decoding="async" style="object-position:50% 46%"></a></li>
+        <!-- /menu -->
       </ul>
     </nav>
   </div>
@@ -50,40 +49,26 @@
 
 <main id="main" tabindex="-1">
 <section class="play-table">
-  <figure class="mic"><img src="assets/img/art/hobby-microphone.webp" srcset="assets/img/art/hobby-microphone-800.webp 800w, assets/img/art/hobby-microphone.webp 850w" sizes="50vw" alt="" fetchpriority="high" decoding="async"></figure>
-  <h1><span>Beyond</span> <span>the shadows</span></h1>
-  <figure class="pad"><img src="assets/img/art/hobby-controller.webp" srcset="assets/img/art/hobby-controller-800.webp 800w, assets/img/art/hobby-controller.webp 1360w" sizes="(min-width:900px) 66vw, 104vw" alt="A game controller with glowing blue and green controls" fetchpriority="high" decoding="async"></figure>
-  <p class="lede">Games, streams, code for fun, and the people who make it better.</p>
+  <figure class="mic" data-picture="second" data-sizes="50vw"><img src="assets/img/art/hobby-microphone.webp" srcset="assets/img/art/hobby-microphone-800.webp 800w, assets/img/art/hobby-microphone.webp 850w" sizes="50vw" width="850" height="1190" alt="" fetchpriority="high" decoding="async"></figure>
+  <h1 data-text="title"><span>Beyond</span> <span>the shadows</span></h1>
+  <figure class="pad" data-picture="image" data-sizes="(min-width:900px) 66vw, 104vw"><img src="assets/img/art/hobby-controller.webp" srcset="assets/img/art/hobby-controller-800.webp 800w, assets/img/art/hobby-controller.webp 1190w" sizes="(min-width:900px) 66vw, 104vw" width="1190" height="765" alt="A game controller with glowing blue and green controls" fetchpriority="high" decoding="async"></figure>
+  <p class="lede" data-text="text">Games, streams, code for fun, and the people who make it better.</p>
 </section>
-<section class="now-strip" id="now">
-  <h2>Currently into</h2>
-  <dl data-view="currently-into"></dl>
-</section>
-<div class="feature" data-view="hobbies"></div>
+<!-- Everything below the opening comes from content/hobbies.json. Add, change or remove sections there. -->
 </main>
-
-<a class="next tech" data-morph href="offer.html">
-  <img src="assets/img/art/hobby-microphone.webp" srcset="assets/img/art/hobby-microphone-800.webp 800w, assets/img/art/hobby-microphone.webp 850w" sizes="100vw" alt="" loading="lazy" decoding="async">
-  <span><small>Next: what I offer</small>Let's create something</span>
-</a>
 
 <footer class="foot">
   <div class="foot-in">
     <nav aria-label="Footer">
       <ul class="foot-links">
+        <!-- footer -->
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="mental-health.html">Mental health</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="hobbies.html">Hobbies</a></li>
-        <li><a href="offer.html">What I offer</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="gallery.html">Memories</a></li>
-        <li><a href="accomplishments.html">Achievements</a></li>
-        <li><a href="community.html">Community</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="letters.html">Letters</a></li>
-        <li><a href="songs.html">Songs</a></li>
+        <!-- /footer -->
       </ul>
     </nav>
     <div class="foot-help">
