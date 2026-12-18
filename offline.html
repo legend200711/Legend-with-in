@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Offline | The Legend Within</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#010207">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<!-- Shown by the app (sw.js) when a page has never been opened on this device and there is no connection.
+     Everything it needs is inside this file, so it works with nothing else downloaded. -->
+<style>
+  html{background:#010207;color:#e8efff;font:400 1.1rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+  body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:radial-gradient(60% 50% at 50% 30%,#0a1738,transparent 70%)}
+  main{max-width:34rem}
+  svg{width:48px;height:62px;display:block;margin-bottom:28px}
+  h1{font:400 clamp(2.4rem,9vw,3.6rem)/1 Georgia,serif;margin:0 0 18px}
+  p{margin:0 0 16px;color:#a3b5dd}
+  a{color:#e8efff;text-decoration-color:#2a66ff;text-decoration-thickness:2px;text-underline-offset:.2em}
+  .help{margin-top:32px;padding-top:20px;border-top:1px solid rgba(150,180,255,.22);color:#e8efff}
+  .help a{text-decoration-color:#2dff86}
+  button{font:inherit;font-weight:600;color:#010207;background:#e8efff;border:0;padding:12px 22px;min-height:44px;cursor:pointer;margin:8px 0 0}
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 24 31" aria-hidden="true"><circle cx="12" cy="3.3" r="2.3" fill="none" stroke="#e8efff" stroke-width="1.5"/><path d="M12 5.4L20.4 12.6H3.6z" fill="#e8efff"/><path d="M6 12.6V27M18 12.6V27" stroke="#e8efff" stroke-width="1.6"/><path d="M12 14.2c3 3.3 4 5.3 4 7.2a4 4 0 01-8 0c0-1.9 1-3.9 4-7.2z" fill="#2dff86"/><path d="M4.2 26.4h15.6V30H4.2z" fill="#e8efff"/></svg>
+  <h1>You are offline</h1>
+  <p>This page has not been saved on your device yet. Pages you have already visited still open without a connection.</p>
+  <p><a href="index.html">Go to the homepage</a></p>
+  <button type="button" onclick="location.reload()">Try again</button>
+  <p class="help">In crisis? In the US, call or text <a href="tel:988">988</a> at any hour, even without internet. If someone is in immediate danger, call <a href="tel:911">911</a> or your local emergency number.</p>
+</main>
+</body>
+</html>

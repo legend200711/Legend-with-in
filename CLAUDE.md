@@ -103,6 +103,10 @@ Chris's address is `email` in `content/site-settings.json` (Nthntjrn@gmail.com).
 - Each page has its own look. Keep it that way.
 - Look at the result at 390, 800 and 1440 pixels wide.
 
+## The app
+
+The site installs as an app on phones and computers (`manifest.webmanifest`, `sw.js`, icons in `assets/img/icon-*.png`). Pages and `content/` always load fresh when there is a connection, and pages already visited open offline. Changing words or pictures needs nothing here. A new page copied from `community.html` already has the app's tags in its `<head>`.
+
 ## Putting it online
 
 GitHub Pages publishes the `main` branch. Work on a branch, open a pull request, and let Chris merge it.

@@ -239,6 +239,21 @@
   up.onclick = function () { scrollTo({ top: 0 }); $(".brand").focus({ preventScroll: true }); };
   function fxLabel() { $$(".fx-toggle").forEach(function (b) { b.textContent = still() ? "Turn the storm effects on" : "Turn the storm effects off"; }); }
   $$(".fx-toggle").forEach(function (b) { b.onclick = function () { TLW_storm.setStill(!still()); fxLabel(); }; }); fxLabel();
+
+  /* The app: sw.js keeps the site's own files on the visitor's device so it can be installed and opened offline.
+     "Install the app" appears in the footer only where the browser offers it, and goes once it is installed. */
+  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+  var install = null, unoffer = function () { install = null; $$(".install").forEach(function (x) { x.hidden = true; }); };
+  addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault(); install = e;
+    $$(".foot-note").forEach(function (n) {
+      var b = $(".install", n);
+      if (!b) { b = document.createElement("button"); b.type = "button"; b.className = "linkish install"; b.textContent = "Install the app"; n.append(b); }
+      b.hidden = false;
+      b.onclick = function () { if (!install) return; install.prompt(); install.userChoice.then(unoffer); };
+    });
+  });
+  addEventListener("appinstalled", unoffer);
   function centre() { var here = $(".nav [aria-current]"), row = $(".nav ul"); if (here && row.scrollWidth > row.clientWidth) row.scrollLeft = here.offsetLeft - row.clientWidth / 2 + here.offsetWidth / 2; }
   centre();
 
