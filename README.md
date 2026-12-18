@@ -5,11 +5,11 @@ Plain HTML, CSS and JavaScript. No server, no database, no accounts, no build st
 
 ## Put it online with GitHub Pages
 
-1. On GitHub, create a new public repository named `the-legend-within`.
+1. The site lives in the public repository `legend200711/Legend-with-in`.
 2. Choose **Add file > Upload files** and upload everything in this folder, keeping the folders as they are. `index.html` must sit at the top level. Include the file named `.nojekyll`; without it, blog posts may not load. Phones and Macs often hide files that start with a dot. If you cannot see it, choose **Add file > Create new file**, type `.nojekyll` as the name, and save it empty.
 3. Open **Settings > Pages**. Under **Branch**, choose `main` and `/ (root)`, then **Save**.
-4. After a minute or two the site is at `https://YOUR-USERNAME.github.io/the-legend-within/`.
-5. Replace `https://YOUR-USERNAME.github.io/the-legend-within/` with your real address in every `.html` file, `sitemap.xml` and `robots.txt`. Search engines and link previews use it. On a computer, press `.` on your repository page to open an editor with find-and-replace across all files.
+4. After a minute or two the site is at `https://legend200711.github.io/Legend-with-in/`.
+5. That address is already set in every `.html` file, `sitemap.xml` and `robots.txt`, because search engines and link previews use it. If the repository is ever renamed, replace it everywhere. On a computer, press `.` on your repository page to open an editor with find-and-replace across all files.
 
 Opening `index.html` by double-clicking will not work, because browsers block pages from reading files that way. To test on a computer, run `python3 -m http.server` in this folder and open `http://localhost:8000`.
 
