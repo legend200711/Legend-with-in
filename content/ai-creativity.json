@@ -1,0 +1,118 @@
+{
+  "seo": {
+    "title": "AI & My Creativity",
+    "description": "My ideas. My imagination. AI brings them to life. How Chris Legend of Shadows uses artificial intelligence for music, artwork, websites and creative experiments."
+  },
+  "opening": {
+    "title": ["My ideas.", "My imagination.", "AI brings them to life."],
+    "text": "The ideas, the vision and the creative direction start with me. AI is the tool that helps turn them into real creations.",
+    "links": [{"label": "From idea to reality", "url": "#idea-to-reality"}, {"label": "Hear my music", "url": "songs.html"}],
+    "image": {
+      "src": "assets/img/art/hobby-network.webp",
+      "alt": "Glowing blue and green nodes joined by lines of light, floating in the dark"
+    }
+  },
+  "sections": [
+    {
+      "id": "imagination",
+      "type": "text",
+      "layout": "minimal",
+      "text": [
+        "I'm someone who has a mind full of ideas. Sometimes I imagine things that I wish I could see, hear, build, or experience. Artificial intelligence gives me another way to bring those ideas into reality. From music and artwork to websites and creative experiments, I enjoy exploring what is possible when imagination meets technology."
+      ]
+    },
+    {
+      "id": "music",
+      "type": "image-text",
+      "layout": "split",
+      "title": "AI-assisted music",
+      "points": [
+        "Creating songs inspired by real-life experiences and emotions.",
+        "Exploring different musical styles.",
+        "Turning personal stories into music.",
+        "Album artwork and music visuals."
+      ],
+      "image": { "src": "assets/img/art/hobby-headphones.webp", "alt": "Headphones resting in blue light" },
+      "links": [{"label": "Discover my music", "url": "songs.html"}]
+    },
+    {
+      "id": "featured-songs",
+      "type": "music",
+      "layout": "list",
+      "title": "Featured songs",
+      "from": "songs.json#featured",
+      "limit": 4,
+      "links": [{"label": "All my music", "url": "songs.html"}],
+      "prompt": "Shown once songs are added to featured in songs.json."
+    },
+    {
+      "id": "artwork",
+      "type": "text",
+      "layout": "column",
+      "look": "grid",
+      "title": "AI artwork and visual creativity",
+      "points": [
+        "Bringing imagined characters and scenes to life.",
+        "Creating cinematic artwork.",
+        "Exploring different visual styles."
+      ]
+    },
+    {
+      "id": "artwork-gallery",
+      "type": "showcase",
+      "layout": "magazine",
+      "title": "My artwork",
+      "from": "artwork",
+      "prompt": "Artwork you made: the picture in assets/img/photos/, a title, and a sentence about it."
+    },
+    {
+      "id": "websites",
+      "type": "image-text",
+      "layout": "overlap",
+      "title": "AI and website creation",
+      "points": [
+        "Exploring website concepts.",
+        "Turning website ideas into designs.",
+        "Using AI to help write and develop code.",
+        "Creating interactive experiences."
+      ],
+      "image": { "src": "assets/img/art/hobby-code.webp", "alt": "Lines of code glowing blue on a dark screen" },
+      "links": [{"label": "Website building with Chris", "url": "offer.html"}]
+    },
+    {
+      "id": "experiments",
+      "type": "list",
+      "layout": "giant",
+      "title": "AI experiments and technology",
+      "points": [
+        "Exploring new AI tools.",
+        "Testing creative possibilities.",
+        "Learning through experimentation.",
+        "Sharing interesting results."
+      ]
+    },
+    {
+      "id": "idea-to-reality",
+      "type": "timeline",
+      "layout": "lights",
+      "title": "From idea to reality",
+      "intro": "Choose a light to follow an idea.",
+      "items": [
+        { "when": "01", "title": "The idea", "text": ["Where the inspiration begins."] },
+        { "when": "02", "title": "The vision", "text": ["Imagining what it should become."] },
+        { "when": "03", "title": "The creation", "text": ["Using AI and other tools to develop it."] },
+        { "when": "04", "title": "The result", "text": ["Bringing the original idea to life."] }
+      ]
+    },
+    {
+      "id": "showcase",
+      "type": "showcase",
+      "layout": "rows",
+      "title": "My creative showcase",
+      "from": "showcase",
+      "prompt": "Your own creations: a picture, a title, a few words, and links to a song or video."
+    }
+  ],
+  "artwork": [],
+  "showcase": []
+}

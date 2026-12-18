@@ -1,14 +1,31 @@
-/* WHAT I OFFER: an agency poster. Flat colour and heavy type. */
-.pitch{background:var(--electric);min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:var(--s5);padding:calc(var(--bar) + 4svh) var(--gut) var(--s4);view-transition-name:page-hero}
-.pitch h1{font-weight:900;font-stretch:125%;font-size:clamp(3rem,15.4vw,15.5rem);line-height:.8;letter-spacing:-.045em;margin-left:-.04em}
-/* each line is sized to fill the width of the poster (app.js measures them); these are the sizes before it does */
-.pitch h1 span{display:block;white-space:nowrap;letter-spacing:-.02em}
-.pitch h1 span:nth-child(1){font-size:13.6vw}.pitch h1 span:nth-child(2){font-size:11.6vw}.pitch h1 span:nth-child(3){font-size:15.2vw}
-.pitch h1 span:nth-child(n+2){color:var(--black)}
-.pitch h1 span+span{margin-top:.08em}
-.pitch-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px 48px}
-.pitch-foot p{font:500 var(--t-l)/1.4 var(--sans);max-width:30ch;margin:0}
-.top::before{display:none}
-.top:not(.solid) .nav a::after{background:#fff}
+/* WEBSITE BUILDING WITH CHRIS: a dark, polished studio. Clean engineered type beside a website taking shape. */
+.pitch{position:relative;isolation:isolate;overflow:hidden;min-height:100svh;display:grid;align-items:center;gap:var(--s4);padding:calc(var(--bar) + 5svh) var(--gut) var(--s4);view-transition-name:page-hero;background:radial-gradient(70% 60% at 85% 40%,rgba(42,102,255,.22),transparent 70%),linear-gradient(180deg,var(--night),var(--black))}
+.pitch::before{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,rgba(120,160,255,.5),transparent)}
+/* each line is sized to fill its column (app.js measures them); these are the sizes before it does */
+.pitch h1{font-weight:900;font-stretch:125%;line-height:.9;letter-spacing:-.035em;margin:0 0 0 -.03em}
+.pitch h1 span{display:block;white-space:nowrap;font-size:8.4vw}
+.pitch h1 span+span{margin-top:.1em;background:linear-gradient(90deg,#9dbcff,var(--electric));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pitch-foot{margin-top:var(--s3);display:grid;gap:24px}
+.pitch-foot p{font:500 var(--t-l)/1.45 var(--sans);max-width:36ch;margin:0;color:var(--mist)}
+/* a website being built: a browser window, drawn, not a picture of a real site */
+.pitch-screen{justify-self:center;width:min(100%,620px);aspect-ratio:4/3;border-radius:14px;background:rgba(10,23,56,.72);border:1px solid rgba(130,165,255,.28);box-shadow:0 40px 120px -30px rgba(42,102,255,.55),inset 0 1px 0 rgba(255,255,255,.06);display:flex;flex-direction:column;overflow:hidden;transform:perspective(1400px) rotateY(-9deg) rotateX(3deg);animation:pitch-float 9s ease-in-out infinite}
+.pitch-screen .bar{display:flex;align-items:center;gap:7px;padding:12px 14px;border-bottom:1px solid rgba(130,165,255,.18)}
+.pitch-screen .bar i{width:10px;height:10px;border-radius:50%;background:rgba(160,185,240,.35)}.pitch-screen .bar i:first-child{background:var(--green);opacity:.75}
+.pitch-screen .bar b{flex:1;height:18px;margin-left:12px;border-radius:9px;background:rgba(160,185,240,.12)}
+.pitch-screen .page{flex:1;display:grid;grid-template-rows:auto auto 1fr;gap:16px;padding:20px}
+.pitch-screen s,.pitch-screen u,.pitch-screen em{display:block;text-decoration:none;border-radius:6px}
+.pitch-screen .hero{padding:22px;border-radius:10px;background:linear-gradient(120deg,rgba(42,102,255,.55),rgba(19,39,95,.6));display:grid;gap:10px}
+.pitch-screen .hero s{height:14px;width:62%;background:rgba(232,239,255,.85)}.pitch-screen .hero s+s{height:8px;width:44%;background:rgba(232,239,255,.45)}
+.pitch-screen .hero u{width:96px;height:24px;margin-top:6px;background:var(--ice)}
+.pitch-screen .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pitch-screen .cards em{aspect-ratio:4/3;background:rgba(160,185,240,.12);border:1px solid rgba(130,165,255,.16);animation:pitch-build 6s ease-in-out infinite}
+.pitch-screen .cards em:nth-child(2){animation-delay:.6s}.pitch-screen .cards em:nth-child(3){animation-delay:1.2s}
+.pitch-screen .rows{display:grid;gap:9px;align-content:start}.pitch-screen .rows s{height:7px;background:rgba(160,185,240,.16)}.pitch-screen .rows s:nth-child(2){width:84%}.pitch-screen .rows s:nth-child(3){width:58%}
+@keyframes pitch-float{50%{transform:perspective(1400px) rotateY(-6deg) rotateX(2deg) translateY(-10px)}}
+@keyframes pitch-build{0%,100%{background:rgba(160,185,240,.1)}40%{background:rgba(42,102,255,.32)}}
+@media(min-width:1000px){.pitch{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.pitch h1 span{font-size:5vw}}
+@media(max-width:999px){.pitch{align-content:center}.pitch-screen{width:min(100%,460px);transform:none;animation:none}}
+@media(max-width:600px){.pitch-screen{display:none}.pitch{min-height:min(100svh,640px)}}
+@media(prefers-reduced-motion:reduce){.pitch-screen,.pitch-screen .cards em{animation:none}}
+.still .pitch-screen,.still .pitch-screen .cards em{animation:none}
 .pitch :focus-visible{outline-color:#fff}
-@media(max-aspect-ratio:6/5){.pitch{min-height:min(100svh,620px)}}

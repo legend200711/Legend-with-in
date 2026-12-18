@@ -275,6 +275,8 @@ Layouts: `plate`, `band`, `quiet`. Hidden if its link leads nowhere.
 { "id": "my-things", "type": "showcase", "layout": "magazine", "title": "A heading", "items": [{ "title": "One", "text": "A sentence.", "image": { "src": "assets/img/photos/photo.jpg", "alt": "What it shows" } }] }
 ```
 
+Layouts: `magazine`, `rows`, `cards` (a neat grid, for services).
+
 ### Others
 
 `list` (short things, enormous or in columns), `facts` (pairs such as "Playing: a game"), `chapters`, `links`, `doors` (pictures that open other pages), `services`, `letters`, `moods`, `support`, `contact`.

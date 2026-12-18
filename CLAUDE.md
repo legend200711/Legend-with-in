@@ -24,7 +24,9 @@ Every word, picture and link lives in `content/`. The pages build themselves fro
 | A goal | `content/achievements.json` | `goals` |
 | A number (streams, releases) | `content/achievements.json` | `numbers` |
 | A project, its status, a screenshot | `content/projects.json` | `projects` |
-| A website I built (portfolio) | `content/projects.json` | `projects`, with `"kind": "Website"`, `features` and a screenshot in `assets/img/projects/` |
+| A website I built (Website showcase) | `content/services.json` | `websites`: `title`, `text`, `image` (screenshot in `assets/img/projects/`), `links`. Only real sites |
+| AI artwork | `content/ai-creativity.json` | `artwork`: `title`, `text`, `image` |
+| A creation for the AI & creativity showcase (picture, song or video link) | `content/ai-creativity.json` | `showcase`: `title`, `text`, `image`, `links` |
 | A blog article | `content/blog/my-article.md` and `content/blog/index.json` | `articles` |
 | Photographs, a photo category | `content/memories.json` | `photos`, `categories` |
 | Website-building page words | `content/services.json` | `sections` |
@@ -42,7 +44,7 @@ Every word, picture and link lives in `content/`. The pages build themselves fro
 | My character on the homepage cover | `content/home.json` | `opening`, `character` (tall, see-through PNG or WebP) |
 | Order or names in the menu | `content/site-settings.json` | `pages` |
 
-The page files are `home`, `about`, `mental-health`, `letters`, `songs`, `projects`, `hobbies`, `services`, `blog/index`, `memories`, `achievements`, `community` and `contact`. Four addresses have older names: `offer.html` is Website building (services), `songs.html` is Music, `gallery.html` is memories, `accomplishments.html` is achievements.
+The page files are `home`, `about`, `mental-health`, `letters`, `songs`, `ai-creativity`, `projects`, `hobbies`, `services`, `blog/index`, `memories`, `achievements`, `community` and `contact`. Four addresses have older names: `offer.html` is Website building (services), `songs.html` is Music, `gallery.html` is memories, `accomplishments.html` is achievements.
 
 `content/GUIDE.md` has an example of every entry and every section to copy from.
 

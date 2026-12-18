@@ -1,62 +1,68 @@
 {
   "seo": {
-    "title": "Website building",
-    "description": "Need a website? Chris Legend of Shadows builds personal, business, artist, portfolio, blog, community and creative project websites. Email him to talk about your idea."
+    "title": "Website Building With Chris",
+    "description": "Have a website idea? Chris Legend of Shadows builds personal, small business, artist and musician, portfolio, blog, community and custom websites. Email him to talk about your idea."
   },
   "opening": {
-    "title": ["Need a website?", "Let's bring your", "idea to life."],
-    "text": "Personal, business, artist, portfolio, blog, community and creative websites.",
-    "links": [{"label": "Email me about your website", "url": "mailto:?subject=Website%20Building%20Inquiry&body=Hi%20Chris%2C%0A%0AWhat%20kind%20of%20website%20I%20want%3A%0A%0AWhat%20I%20want%20it%20to%20accomplish%3A%0A%0AFeatures%20I%20need%3A%0A%0AIdeas%20or%20examples%20I%20want%20to%20share%3A%0A"}, {"label": "See websites I have built", "url": "#portfolio"}]
+    "title": ["Have a website idea?", "Let's bring it to life."],
+    "text": "Website building with Chris. Personal, business, music, portfolio, blog, community and custom websites.",
+    "links": [{"label": "Email Chris about your website", "url": "mailto:?subject=Website%20Building%20Inquiry&body=Hi%20Chris%2C%0A%0AWhat%20kind%20of%20website%20I%20want%3A%0A%0AWhat%20I%20want%20it%20to%20accomplish%3A%0A%0AFeatures%20I%20need%3A%0A%0AIdeas%20or%20examples%20I%20want%20to%20share%3A%0A"}, {"label": "How it works", "url": "#how-it-works"}]
   },
   "sections": [
     {
       "id": "idea",
       "type": "text",
-      "layout": "split",
-      "title": "Have an idea for a website?",
+      "layout": "minimal",
       "text": [
-        "Have an idea for a website but don't know where to start? I enjoy building websites and helping people turn their ideas into something real.",
-        "Whether you're looking for a personal website, business website, portfolio, blog, or another creative online project, you can reach out to me and discuss what you're looking for.",
-        "Send me an email and tell me about your idea. Let's talk about what we can create together."
+        "Have you ever wanted your own website but didn't know where to start? I enjoy taking ideas and turning them into something people can actually visit and experience. Whether you need a personal website, a website for your business, a music website, a portfolio, a blog, or something completely different, let's talk about your idea."
       ]
     },
     {
-      "id": "kinds",
-      "type": "list",
-      "layout": "columns",
-      "title": "Websites I can help build",
-      "points": [
-        "Personal websites",
-        "Business websites",
-        "Artist and music websites",
-        "Portfolio websites",
-        "Blogs",
-        "Community websites",
-        "Creative project websites",
-        "Custom website ideas"
+      "id": "what-i-can-build",
+      "type": "showcase",
+      "layout": "cards",
+      "title": "What I can build",
+      "items": [
+        { "id": "personal", "title": "Personal websites", "text": "A home on the internet for your story, your interests and what you do.", "art": { "src": "assets/img/art/about-doorway.webp", "alt": "" } },
+        { "id": "small-business", "title": "Small business websites", "text": "Show people what your business offers and how to reach you.", "art": { "src": "assets/img/art/story-facade.webp", "alt": "" } },
+        { "id": "artist", "title": "Artist and musician websites", "text": "A place for your music, your art and where people can find it.", "art": { "src": "assets/img/art/hobby-microphone.webp", "alt": "" } },
+        { "id": "portfolio", "title": "Portfolio websites", "text": "Your best work, presented so it speaks for itself.", "art": { "src": "assets/img/art/memories-darkroom.webp", "alt": "" } },
+        { "id": "blog", "title": "Blog websites", "text": "Somewhere to write and share, with a page for every article.", "art": { "src": "assets/img/art/story-open-door.webp", "alt": "" } },
+        { "id": "community", "title": "Community websites", "text": "A shared place for a group, a cause or a community.", "art": { "src": "assets/img/art/community-table.webp", "alt": "" } },
+        { "id": "custom", "title": "Custom website ideas", "text": "Something completely different. Tell me what you have in mind.", "art": { "src": "assets/img/art/hobby-code.webp", "alt": "" } }
       ]
     },
     {
-      "id": "portfolio",
-      "type": "projects",
-      "layout": "grid",
-      "title": "Websites I have built",
-      "intro": "Each one opens its own page, with what it does and a link to visit it.",
-      "kind": "Website"
+      "id": "your-idea",
+      "type": "image-text",
+      "layout": "split",
+      "title": "Your idea, my creativity",
+      "text": [
+        "Every website begins with an idea. I work with people to understand what they want and help turn that vision into a website."
+      ],
+      "image": { "src": "assets/img/art/hobby-keyboard.webp", "alt": "A keyboard lit in blue in a dark room" }
     },
     {
-      "id": "what-to-send",
-      "type": "text",
-      "layout": "column",
-      "look": "ice",
-      "title": "What to tell me in your email",
-      "text": ["A few sentences is enough to start. If you can, tell me:"],
-      "points": [
-        "What kind of website you want.",
-        "What you want your website to accomplish.",
-        "What features you need.",
-        "Any ideas or examples you want to share."
+      "id": "how-it-works",
+      "type": "timeline",
+      "layout": "list",
+      "look": "navy",
+      "title": "How it works",
+      "items": [
+        { "when": "Step 1", "title": "Tell me your idea" },
+        { "when": "Step 2", "title": "Discuss your website" },
+        { "when": "Step 3", "title": "Plan the design and features" },
+        { "when": "Step 4", "title": "Bring your website to life" }
       ]
+    },
+    {
+      "id": "showcase",
+      "type": "showcase",
+      "layout": "rows",
+      "title": "Website showcase",
+      "intro": "Websites I have built.",
+      "from": "websites",
+      "prompt": "Only websites you have really built: a screenshot in assets/img/projects/, the name, a few words, and a link to visit it."
     },
     {
       "id": "services",
@@ -66,14 +72,15 @@
       "from": "services"
     },
     {
-      "id": "start",
+      "id": "lets-talk",
       "type": "call-to-action",
-      "layout": "band",
-      "title": "Email me about your website",
-      "text": ["Your email app opens with the subject already filled in. Nothing is collected on this site."],
-      "links": [{"label": "Email me about your website", "url": "mailto:?subject=Website%20Building%20Inquiry&body=Hi%20Chris%2C%0A%0AWhat%20kind%20of%20website%20I%20want%3A%0A%0AWhat%20I%20want%20it%20to%20accomplish%3A%0A%0AFeatures%20I%20need%3A%0A%0AIdeas%20or%20examples%20I%20want%20to%20share%3A%0A"}]
+      "layout": "plate",
+      "title": "Your idea deserves a place on the internet.",
+      "text": ["Ready to discuss your website idea? Send me an email and tell me what you have in mind. I'd love to hear what you're looking to create."],
+      "links": [{"label": "Email Chris about your website", "url": "mailto:?subject=Website%20Building%20Inquiry&body=Hi%20Chris%2C%0A%0AWhat%20kind%20of%20website%20I%20want%3A%0A%0AWhat%20I%20want%20it%20to%20accomplish%3A%0A%0AFeatures%20I%20need%3A%0A%0AIdeas%20or%20examples%20I%20want%20to%20share%3A%0A"}]
     }
   ],
+  "websites": [],
   "services": [
     {
       "id": "ai-creative",

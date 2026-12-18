@@ -476,12 +476,12 @@
   };
   T.showcase = {
     says: "Pictures with a name and a few words each, such as hobbies.",
-    layouts: { magazine: "every picture a different size and place", rows: "picture and words, swapping sides" },
+    layouts: { magazine: "every picture a different size and place", rows: "picture and words, swapping sides", cards: "a neat grid of cards, a small picture on each, for things like services" },
     fields: { items: "items", from: "from", limit: "number", links: LINKS },
     item: { "title!": "line", text: "text", image: "image", art: "image", links: LINKS, id: "id", draft: "flag", hidden: "flag", prompt: "note" }, wants: ["text"],
     draw: function (s, c, L) {
       var H = under(s), l = cut(taken(s, c, "showcase").filter(function (x) { return has(x.title) && (has(x.text) || img(x.image, c) || img(x.art, c)); }), s);
-      return l.length ? top(s, c) + '<div class="' + (L === "rows" ? "pastimes" : "feature") + '">' + l.map(function (x) { return '<article class="pastime"' + (has(x.id) ? ' id="' + esc(x.id) + '"' : "") + '><span class="shot lit">' + cover(x, c, { sizes: "(min-width:700px) 60vw, 100vw" }) + "</span><div><" + H + ">" + esc(x.title) + "</" + H + ">" + mark(x, c) + words(x.text, c) + actions(x.links, c, true) + "</div></article>"; }).join("") + "</div>" + actions(s.links, c, true) : no("nothing to show yet");
+      return l.length ? top(s, c) + '<div class="' + (L === "rows" ? "pastimes" : L === "cards" ? "offers" : "feature") + '">' + l.map(function (x) { return '<article class="pastime"' + (has(x.id) ? ' id="' + esc(x.id) + '"' : "") + '><span class="shot lit">' + cover(x, c, { sizes: "(min-width:700px) 60vw, 100vw" }) + "</span><div><" + H + ">" + esc(x.title) + "</" + H + ">" + mark(x, c) + words(x.text, c) + actions(x.links, c, true) + "</div></article>"; }).join("") + "</div>" + actions(s.links, c, true) : no("nothing to show yet");
     }
   };
   T.chapters = {
