@@ -4,7 +4,9 @@
     "description": "Why Chris Legend of Shadows speaks out about mental health: personal experience, encouragement, Letters from the Shadows, music, and crisis lines you can reach right now."
   },
   "opening": {
-    "title": ["You are not alone."],
+    "title": [
+      "You are not alone."
+    ],
     "text": "Why I speak out about mental health. I am an advocate and a supportive listener, not a licensed mental health professional.",
     "image": {
       "src": "assets/img/art/light-dock.webp",
@@ -13,13 +15,97 @@
   },
   "sections": [
     {
+      "id": "my-journey",
+      "type": "text",
+      "layout": "split",
+      "title": "My mental health journey",
+      "text": [
+        "This is my story. This is my reality. And I'm still fighting.",
+        "My mental health journey didn't just start yesterday. I've been fighting battles inside my own head since I was a teenager. For years, I've struggled with depression, anxiety, and thoughts that sometimes became too difficult to handle.",
+        "I've struggled with self-harm. There were times when I didn't know how to deal with everything I was feeling or how to explain what was happening inside my head. I spent so much of my life trying to figure out how to handle my mental health, and honestly, I haven't figured it all out.",
+        "I'm 38 years old now, and I'm still fighting those battles.",
+        "I wish I could say that growing older made everything easier, but that's not how life works. Some days are better than others. Some days I can smile, laugh, make music, and help somebody else through their struggles while quietly fighting battles of my own.",
+        "And that's something I want people to understand:"
+      ]
+    },
+    {
+      "id": "smiling",
+      "type": "quote",
+      "layout": "featured",
+      "quote": [
+        "Just because somebody is smiling doesn't mean they're okay."
+      ]
+    },
+    {
+      "id": "family-and-loss",
+      "type": "text",
+      "layout": "column",
+      "title": "Family, loss, and learning to keep going",
+      "text": [
+        "One of the hardest things my sister and I have experienced is being cut out of our parents' lives because they couldn't control us anymore.",
+        "That's something that hurts in ways I can't always put into words. Family is supposed to be there for you, but sometimes the people you expect to stand beside you are the ones who walk away.",
+        "It's been hard on both of us. We've had to face things we never thought we'd have to face.",
+        "But we still have each other.",
+        "My sister has been my rock, and we've had to learn how to keep going even when life hasn't made it easy. We've leaned on each other through some incredibly difficult moments.",
+        "Sometimes having just one person who understands what you're going through makes all the difference."
+      ]
+    },
+    {
+      "id": "year-that-tested-me",
+      "type": "text",
+      "layout": "split",
+      "title": "2026: a year that tested me",
+      "text": [
+        "If I thought the previous struggles were difficult, 2026 brought a whole different kind of battle.",
+        "Along with everything I've already been dealing with mentally, my physical health took a serious hit.",
+        "I've dealt with infection after infection. I experienced gangrene, and I lost a toe along with part of my foot.",
+        "That's not something you just wake up from and move on like nothing happened.",
+        "It's been physically and emotionally difficult. Having to face those health issues while already struggling with my mental health has tested me in ways I never expected.",
+        "There are days when it feels like one thing happens after another. Just when I think I can catch my breath, something else comes along.",
+        "But I'm still here.",
+        "I'm still trying. I'm still creating. I'm still finding reasons to keep moving forward."
+      ]
+    },
+    {
+      "id": "music-and-mental-health",
+      "type": "text",
+      "layout": "column",
+      "title": "Music became another way to tell my story",
+      "text": [
+        "One thing I've learned is that sometimes you can't explain your pain in a regular conversation.",
+        "For me, music has become a way to express things I've carried for years. I've used AI as a creative tool to help bring my ideas, feelings, and stories into songs.",
+        "The ideas and the emotions come from me. The music gives me another way to let people hear what I sometimes struggle to say out loud.",
+        "I want people to hear those songs and realize they're not the only ones fighting battles nobody else can see.",
+        "I don't make music because I've got everything figured out. I make it because I'm still figuring things out myself."
+      ],
+      "links": [
+        {
+          "label": "Discover my music",
+          "url": "songs.html"
+        }
+      ]
+    },
+    {
       "id": "why-i-speak-out",
       "type": "text",
       "layout": "split",
-      "title": "Why I speak out",
+      "title": "Why I speak about mental health",
       "text": [
-        "I have experienced difficult times myself. I use my voice, my experiences, and my music to encourage other people who are going through difficult times, so they know they are not alone.",
+        "I know what it's like to struggle silently. I know what it's like to feel misunderstood, overwhelmed, abandoned, and exhausted from fighting battles inside your own head.",
+        "That's why I want this space to be somewhere people can talk without feeling judged.",
+        "You don't have to pretend you're okay here.",
+        "You don't have to hide your struggles.",
+        "You don't have to have the perfect words to explain what you're going through.",
+        "Sometimes you just need somebody willing to listen, somebody who will answer the phone, even when it's late, and somebody who won't judge you for what you're feeling.",
+        "I want people to know that asking for help isn't weakness. Talking about mental health isn't something to be ashamed of.",
+        "And if you're struggling with self-harm or thoughts of hurting yourself, you deserve support and someone who will take you seriously. You don't have to face that alone.",
         "I am a mental health advocate and a supportive listener. I am not a licensed mental health professional. If you need care or are in crisis, the [support lines below](#support) have trained people ready to help."
+      ],
+      "links": [
+        {
+          "label": "Support you can reach right now",
+          "url": "#support"
+        }
       ]
     },
     {
@@ -36,6 +122,31 @@
       }
     },
     {
+      "id": "not-finished",
+      "type": "text",
+      "layout": "column",
+      "title": "I'm not finished writing my story",
+      "text": [
+        "I'm not going to sit here and tell you that I've beaten every battle. I haven't.",
+        "I'm 38, and I'm still learning how to take care of my mental health. I'm still dealing with physical health challenges. I'm still working through things from my past.",
+        "But my struggles don't get to decide that my story is over.",
+        "I have my sister. I have music. I have people who have become family. I have reasons to keep creating, keep speaking, and keep trying.",
+        "If sharing even a little of my story helps one person feel less alone, then I'm glad I opened up.",
+        "Because I know what it feels like to think nobody understands.",
+        "And I don't want anybody else to feel like they have to fight alone.",
+        "This is my journey. This is my truth. I'm still here, and I'm still fighting."
+      ]
+    },
+    {
+      "id": "you-are-not-alone",
+      "type": "quote",
+      "layout": "featured",
+      "quote": [
+        "You are not alone. Your story matters. And you deserve to be heard."
+      ],
+      "by": "Chris | Legend of Shadows"
+    },
+    {
       "id": "messages-of-hope",
       "type": "quote",
       "layout": "voices",
@@ -47,14 +158,6 @@
         "You can go slowly. Slowly still counts.",
         "You do not have to feel hopeful to take the next small step."
       ]
-    },
-    {
-      "id": "my-journey",
-      "type": "text",
-      "layout": "split",
-      "title": "My mental health journey",
-      "text": [],
-      "prompt": "Your story, at the depth you choose. It is fine to start with a few sentences and add more later."
     },
     {
       "id": "why-it-matters",
@@ -106,7 +209,10 @@
       "type": "letters",
       "layout": "desk",
       "title": "Letters from the Shadows",
-      "image": { "src": "assets/img/art/letters-desk.webp", "alt": "A handwritten letter on a desk, lit by a green lantern" }
+      "image": {
+        "src": "assets/img/art/letters-desk.webp",
+        "alt": "A handwritten letter on a desk, lit by a green lantern"
+      }
     },
     {
       "id": "if-you-are-struggling",
@@ -125,18 +231,12 @@
       ]
     },
     {
-      "id": "music-and-mental-health",
-      "type": "text",
-      "layout": "split",
-      "title": "Music and mental health",
-      "draft": true,
-      "text": [
-        "A song can say the thing you have not found words for. It can keep you company at three in the morning, and it can remind you that someone else has stood where you are standing.",
-        "Music is support. It is not a replacement for care, and the two work well together."
-      ],
-      "prompt": "What music has done for you."
+      "id": "songs",
+      "type": "moods",
+      "layout": "words",
+      "title": "A Song for the Moment",
+      "intro": "Music connected to mental health."
     },
-    { "id": "songs", "type": "moods", "layout": "words", "title": "A Song for the Moment", "intro": "Music connected to mental health." },
     {
       "id": "featured-music",
       "type": "music",
@@ -144,7 +244,12 @@
       "title": "Featured music",
       "from": "songs.json#featured",
       "limit": 3,
-      "links": [{"label": "Discover my music", "url": "songs.html"}]
+      "links": [
+        {
+          "label": "Discover my music",
+          "url": "songs.html"
+        }
+      ]
     },
     {
       "id": "listening-sessions",
